@@ -1,0 +1,1256 @@
+{
+  "updated": "2026-11-30",
+  "total": 125,
+  "terms": [
+    {
+      "id": "alcoa-plus",
+      "acronym": "ALCOA+",
+      "term": "Attributable, Legible, Contemporaneous, Original, Accurate (+ Complete, Consistent, Enduring, Available)",
+      "category": "Quality & QMS",
+      "definition": "Core regulatory data-integrity principles governing paper and electronic GMP records across FDA, MHRA, EMA, WHO and PIC/S inspections.",
+      "regulatoryBasis": "21 CFR Part 11; EU GMP Annex 11; PIC/S PI 041-1",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#alcoa-plus",
+      "guideUrl": "https://seal.run/learn/alcoa-plus"
+    },
+    {
+      "id": "apqr",
+      "acronym": "APQR / APR",
+      "term": "Annual Product Quality Review",
+      "category": "Quality & QMS",
+      "definition": "Mandatory annual evaluation of every commercial drug product’s batches, OOS results, deviations, CAPAs, stability trends, complaints and recalls to verify process consistency.",
+      "regulatoryBasis": "21 CFR 211.180(e); EU GMP Part I Chapter 1 (1.10)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#apqr",
+      "guideUrl": "https://seal.run/blueprints/annual-product-quality-review"
+    },
+    {
+      "id": "audit-trail",
+      "acronym": "Audit Trail",
+      "term": "Electronic Audit Trail",
+      "category": "Quality & QMS",
+      "definition": "Secure, computer-generated, time-stamped record logging every creation, modification or deletion of GMP electronic records without obscuring prior entries.",
+      "regulatoryBasis": "21 CFR 11.10(e); EU GMP Annex 11 Section 9",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#audit-trail",
+      "guideUrl": "https://seal.run/learn/audit-trail-requirements"
+    },
+    {
+      "id": "capa",
+      "acronym": "CAPA",
+      "term": "Corrective and Preventive Action",
+      "category": "Quality & QMS",
+      "definition": "Structured quality workflow investigating root causes of nonconformances or trends, implementing corrective/preventive actions and verifying measurable effectiveness.",
+      "regulatoryBasis": "21 CFR 211.192; ISO 13485 Clause 8.5.2 & 8.5.3",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#capa",
+      "guideUrl": "https://seal.run/learn/what-is-capa"
+    },
+    {
+      "id": "change-control",
+      "acronym": "CC",
+      "term": "Change Control",
+      "category": "Quality & QMS",
+      "definition": "Formal Quality Unit review and approval process assessing regulatory, validation, stability and product-quality impact before altering facilities, equipment, materials, methods or software.",
+      "regulatoryBasis": "21 CFR 211.100; EU GMP Annex 15; ICH Q10",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#change-control",
+      "guideUrl": "https://seal.run/blueprints/qms-change-control"
+    },
+    {
+      "id": "deviation",
+      "acronym": "DEV",
+      "term": "Deviation",
+      "category": "Quality & QMS",
+      "definition": "Any unplanned departure from an approved instruction, procedure, batch record, specification or environmental limit requiring impact assessment, investigation and QA closure.",
+      "regulatoryBasis": "21 CFR 211.100(b) & 211.192; EU GMP Chapter 1",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#deviation",
+      "guideUrl": "https://seal.run/learn/deviation-investigation-report"
+    },
+    {
+      "id": "dms",
+      "acronym": "DMS / EDMS",
+      "term": "Document Management System",
+      "category": "Quality & QMS",
+      "definition": "Controlled repository governing SOP, specification, protocol and master-record authoring, review, e-signature approval, revision versioning, distribution and periodic review.",
+      "regulatoryBasis": "21 CFR Part 11; EU GMP Part I Chapter 4",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#dms",
+      "guideUrl": "https://seal.run/blueprints/qms-document-control"
+    },
+    {
+      "id": "eqms",
+      "acronym": "eQMS",
+      "term": "Electronic Quality Management System",
+      "category": "Quality & QMS",
+      "definition": "Validated software managing core quality processes (document control, training, deviations, CAPA, change control, complaints, audits and supplier quality) under Part 11 / Annex 11 controls.",
+      "regulatoryBasis": "21 CFR Part 11; ISO 13485; ICH Q10",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#eqms",
+      "guideUrl": "https://seal.run/compare/best/eqms-software"
+    },
+    {
+      "id": "fmea",
+      "acronym": "FMEA",
+      "term": "Failure Modes and Effects Analysis",
+      "category": "Quality & QMS",
+      "definition": "Proactive quality risk management tool scoring potential failure modes by Severity, Occurrence and Detectability (RPN) to prioritize engineering and procedural mitigations.",
+      "regulatoryBasis": "ICH Q9(R1); ISO 14971",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#fmea",
+      "guideUrl": "https://seal.run/tools/fmea-rpn"
+    },
+    {
+      "id": "gdp",
+      "acronym": "GDP",
+      "term": "Good Documentation Practice / Good Distribution Practice",
+      "category": "Quality & QMS",
+      "definition": "Refers either to recording rules ensuring contemporaneous, indelible, attributable entries on GMP records, or to supply-chain rules governing pharmaceutical warehousing and transport.",
+      "regulatoryBasis": "EU GMP Chapter 4; EU GDP Guidelines (2013/C 343/01)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#gdp",
+      "guideUrl": "https://seal.run/learn/alcoa-plus"
+    },
+    {
+      "id": "gxp",
+      "acronym": "GxP",
+      "term": "Good ‘x’ Practices (GMP, GLP, GCP, GDP, GVP)",
+      "category": "Quality & QMS",
+      "definition": "Umbrella term for regulated quality standards governing life-sciences manufacturing (GMP), non-clinical labs (GLP), clinical trials (GCP), distribution (GDP) and pharmacovigilance (GVP).",
+      "regulatoryBasis": "21 CFR Parts 11, 58, 210/211, 312, 820; EudraLex Vol. 4",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#gxp",
+      "guideUrl": "https://seal.run/learn"
+    },
+    {
+      "id": "ncr",
+      "acronym": "NCR",
+      "term": "Nonconformance Report",
+      "category": "Quality & QMS",
+      "definition": "Quality record documenting a material, component, in-process unit or finished device/drug that fails to meet a specified requirement, triggering containment and disposition.",
+      "regulatoryBasis": "ISO 13485 Clause 8.3; 21 CFR 211.192",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ncr",
+      "guideUrl": "https://seal.run/learn/deviation-vs-nonconformance"
+    },
+    {
+      "id": "pqs",
+      "acronym": "PQS",
+      "term": "Pharmaceutical Quality System",
+      "category": "Quality & QMS",
+      "definition": "Lifecycle-wide management system aligning process performance monitoring, CAPA, change management and management review from pharmaceutical development through commercial discontinuation.",
+      "regulatoryBasis": "ICH Q10; EU GMP Part I Chapter 1",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#pqs",
+      "guideUrl": "https://seal.run/learn/ich-q10-pharmaceutical-quality-system"
+    },
+    {
+      "id": "qa-qcu",
+      "acronym": "QA / QCU",
+      "term": "Quality Assurance / Quality Control Unit",
+      "category": "Quality & QMS",
+      "definition": "Independent organizational unit holding legal authority to approve or reject components, batch records, procedures, investigations, changes and finished drug product.",
+      "regulatoryBasis": "21 CFR 211.22; EU GMP Part I Chapter 2",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#qa-qcu",
+      "guideUrl": "https://seal.run/learn/21-cfr-211-22"
+    },
+    {
+      "id": "qp",
+      "acronym": "QP",
+      "term": "Qualified Person",
+      "category": "Quality & QMS",
+      "definition": "Statutorily authorized EU/UK quality professional personally responsible for certifying that each commercial or clinical batch was manufactured and tested in compliance with GMP and the marketing authorization.",
+      "regulatoryBasis": "EU GMP Annex 16; Directive 2001/83/EC",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#qp",
+      "guideUrl": "https://seal.run/blueprints/batch-release"
+    },
+    {
+      "id": "qrm",
+      "acronym": "QRM",
+      "term": "Quality Risk Management",
+      "category": "Quality & QMS",
+      "definition": "Systematic scientific process for the assessment, control, communication and review of risks to drug or medical device quality across the product lifecycle.",
+      "regulatoryBasis": "ICH Q9(R1); ISO 14971",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#qrm",
+      "guideUrl": "https://seal.run/learn/quality-risk-management"
+    },
+    {
+      "id": "bpdr",
+      "acronym": "BPDR",
+      "term": "Biological Product Deviation Report",
+      "category": "FDA inspections & enforcement",
+      "definition": "Mandatory Form FDA 3486 report filed by licensed biologics manufacturers as soon as possible (max 45 calendar days) for distributed-product deviations affecting safety, purity or potency.",
+      "regulatoryBasis": "21 CFR 600.14",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#bpdr",
+      "guideUrl": "https://seal.run/tools/fda-483-response-deadline"
+    },
+    {
+      "id": "cber",
+      "acronym": "CBER",
+      "term": "Center for Biologics Evaluation and Research",
+      "category": "FDA inspections & enforcement",
+      "definition": "FDA center regulating vaccines, blood products, allergenics and cellular/gene therapies (ATMPs / CGTs).",
+      "regulatoryBasis": "FDA / PHS Act Section 351",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#cber",
+      "guideUrl": "https://seal.run/tools/fda-warning-letters"
+    },
+    {
+      "id": "cder",
+      "acronym": "CDER",
+      "term": "Center for Drug Evaluation and Research",
+      "category": "FDA inspections & enforcement",
+      "definition": "FDA center overseeing small-molecule drugs, OTC drugs, generic drugs, therapeutic biologics (mAbs/proteins) and 503B compounding oversight.",
+      "regulatoryBasis": "FD&C Act; 21 CFR Parts 210, 211, 314",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#cder",
+      "guideUrl": "https://seal.run/tools/fda-warning-letters"
+    },
+    {
+      "id": "cdrh",
+      "acronym": "CDRH",
+      "term": "Center for Devices and Radiological Health",
+      "category": "FDA inspections & enforcement",
+      "definition": "FDA center regulating medical devices, in-vitro diagnostics and radiation-emitting products under 21 CFR Part 820 (QMSR).",
+      "regulatoryBasis": "21 CFR Part 820 (QMSR); 21 CFR Part 803",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#cdrh",
+      "guideUrl": "https://seal.run/tools/qmsr-crosswalk"
+    },
+    {
+      "id": "class-1-recall",
+      "acronym": "Class I Recall",
+      "term": "FDA Class I Product Recall",
+      "category": "FDA inspections & enforcement",
+      "definition": "Highest-severity recall classification where there is a reasonable probability that use of or exposure to a violative product will cause serious adverse health consequences or death.",
+      "regulatoryBasis": "21 CFR 7.3(m)(1)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#class-1-recall",
+      "guideUrl": "https://seal.run/tools/fda-recall-explorer"
+    },
+    {
+      "id": "class-2-3-recall",
+      "acronym": "Class II / III Recall",
+      "term": "FDA Class II and Class III Recalls",
+      "category": "FDA inspections & enforcement",
+      "definition": "Class II involves temporary or medically reversible adverse health consequences; Class III covers violative products unlikely to cause adverse health consequences.",
+      "regulatoryBasis": "21 CFR 7.3(m)(2)–(3)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#class-2-3-recall",
+      "guideUrl": "https://seal.run/tools/fda-recall-explorer"
+    },
+    {
+      "id": "consent-decree",
+      "acronym": "Consent Decree",
+      "term": "Consent Decree of Permanent Injunction",
+      "category": "FDA inspections & enforcement",
+      "definition": "Federal court-enforced settlement halting or restricting distribution until a manufacturer resolves systemic CGMP violations and passes independent third-party audits.",
+      "regulatoryBasis": "FD&C Act Section 302 (21 U.S.C. 332)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#consent-decree",
+      "guideUrl": "https://seal.run/tools/fda-enforcement-report-2026"
+    },
+    {
+      "id": "eir",
+      "acronym": "EIR",
+      "term": "Establishment Inspection Report",
+      "category": "FDA inspections & enforcement",
+      "definition": "Detailed narrative report authored by FDA investigators after closing an inspection, recording facility scope, discussions, evidence reviewed and final inspection classification.",
+      "regulatoryBasis": "FDA Investigations Operations Manual (IOM) Ch. 5",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#eir",
+      "guideUrl": "https://seal.run/learn/fda-inspection-what-to-expect"
+    },
+    {
+      "id": "far",
+      "acronym": "FAR",
+      "term": "Field Alert Report",
+      "category": "FDA inspections & enforcement",
+      "definition": "Mandatory FDA notification submitted within 3 working days by an NDA or ANDA holder upon learning of contamination, labeling mix-ups or specification failures in distributed drug batches.",
+      "regulatoryBasis": "21 CFR 314.81(b)(1)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#far",
+      "guideUrl": "https://seal.run/tools/oos-investigation-workflow"
+    },
+    {
+      "id": "fda-483",
+      "acronym": "Form FDA 483",
+      "term": "FDA Form 483 (Inspectional Observations)",
+      "category": "FDA inspections & enforcement",
+      "definition": "Written list of objectionable CGMP/QMSR conditions issued by FDA investigators at the close of an inspection; firms have 15 US federal business days to submit a timely written response.",
+      "regulatoryBasis": "FD&C Act Section 704(b); 74 FR 40211",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#fda-483",
+      "guideUrl": "https://seal.run/tools/fda-483-explorer"
+    },
+    {
+      "id": "fei",
+      "acronym": "FEI",
+      "term": "FDA Establishment Identifier",
+      "category": "FDA inspections & enforcement",
+      "definition": "Unique numeric facility identifier assigned by FDA to track inspections, registrations, Form 483s, warning letters and recalls at a specific manufacturing or testing site.",
+      "regulatoryBasis": "FDA Data Dashboard / Facility Registration",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#fei",
+      "guideUrl": "https://seal.run/tools/fda-503b-directory"
+    },
+    {
+      "id": "import-alert",
+      "acronym": "Import Alert",
+      "term": "FDA Import Alert (DWPE)",
+      "category": "FDA inspections & enforcement",
+      "definition": "Enforcement mechanism authorizing Detention Without Physical Examination (DWPE) at US ports of entry for foreign sites failing CGMP inspections (such as Import Alert 66-40).",
+      "regulatoryBasis": "FD&C Act Section 801(a)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#import-alert",
+      "guideUrl": "https://seal.run/tools/fda-warning-letters"
+    },
+    {
+      "id": "nai-vai-oai",
+      "acronym": "NAI / VAI / OAI",
+      "term": "No Action / Voluntary Action / Official Action Indicated",
+      "category": "FDA inspections & enforcement",
+      "definition": "FDA’s three inspection outcomes: NAI (no objectionable conditions), VAI (objectionable conditions found, no formal regulatory action), and OAI (regulatory/administrative action recommended, blocking approvals).",
+      "regulatoryBasis": "FDA Inspection Classification Database",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#nai-vai-oai",
+      "guideUrl": "https://seal.run/learn/nai-vai-oai"
+    },
+    {
+      "id": "oii",
+      "acronym": "OII (formerly ORA)",
+      "term": "Office of Inspections and Investigations",
+      "category": "FDA inspections & enforcement",
+      "definition": "FDA’s reorganized field inspection force (replacing ORA’s inspection units) conducting domestic and international drug, biologic, device, BIMO and compounding inspections.",
+      "regulatoryBasis": "FDA Unified Field Operations Reorganization",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#oii",
+      "guideUrl": "https://seal.run/tools/fda-enforcement-report-2026"
+    },
+    {
+      "id": "pai",
+      "acronym": "PAI",
+      "term": "Pre-Approval Inspection",
+      "category": "FDA inspections & enforcement",
+      "definition": "Targeted FDA inspection verifying commercial manufacturing readiness, conformance to NDA/ANDA application commitments and raw data integrity prior to drug approval.",
+      "regulatoryBasis": "FDA Compliance Program 7346.832",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#pai",
+      "guideUrl": "https://seal.run/learn/pre-approval-inspection"
+    },
+    {
+      "id": "pli",
+      "acronym": "PLI",
+      "term": "Pre-License Inspection",
+      "category": "FDA inspections & enforcement",
+      "definition": "Comprehensive FDA inspection of a biologics facility prior to approving a Biologics License Application (BLA), covering aseptic controls, viral safety and analytical data integrity.",
+      "regulatoryBasis": "FDA Compliance Program 7346.832M",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#pli",
+      "guideUrl": "https://seal.run/learn/pre-approval-inspection"
+    },
+    {
+      "id": "warning-letter",
+      "acronym": "WL",
+      "term": "FDA Warning Letter",
+      "category": "FDA inspections & enforcement",
+      "definition": "Public formal advisory notice issued when FDA determines a facility has significant regulatory violations (typically after an OAI inspection or inadequate Form 483 response), requiring reply within 15 working days.",
+      "regulatoryBasis": "FDA Regulatory Procedures Manual (RPM) Chapter 4",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#warning-letter",
+      "guideUrl": "https://seal.run/tools/fda-warning-letters"
+    },
+    {
+      "id": "ade-pde",
+      "acronym": "ADE / PDE",
+      "term": "Acceptable / Permitted Daily Exposure",
+      "category": "Manufacturing & eBR",
+      "definition": "Toxicology-derived substance-specific daily dose unlikely to cause adverse effects over a lifetime, used as the primary health-based input to cleaning validation MACO limits.",
+      "regulatoryBasis": "EMA HBEL Guideline (2014); ISPE Risk-MaPP",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ade-pde",
+      "guideUrl": "https://seal.run/tools/maco"
+    },
+    {
+      "id": "bpr",
+      "acronym": "BPR / eBR",
+      "term": "Batch Production Record / Electronic Batch Record",
+      "category": "Manufacturing & eBR",
+      "definition": "Complete contemporaneous manufacturing history for a single lot capturing component lots, weights, equipment IDs, process parameters, in-process checks, yields and signatures.",
+      "regulatoryBasis": "21 CFR 211.188; EU GMP Part I Chapter 4 (4.20)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#bpr",
+      "guideUrl": "https://seal.run/learn/batch-record-contents-211-188"
+    },
+    {
+      "id": "cgmp",
+      "acronym": "CGMP / cGMP",
+      "term": "Current Good Manufacturing Practice",
+      "category": "Manufacturing & eBR",
+      "definition": "Legally enforceable minimum manufacturing, facility, equipment, laboratory and recordkeeping standards ensuring drugs consistently meet identity, strength, quality and purity requirements.",
+      "regulatoryBasis": "FD&C Act Section 501(a)(2)(B); 21 CFR Parts 210 & 211",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#cgmp",
+      "guideUrl": "https://seal.run/tools/regulatory-clauses"
+    },
+    {
+      "id": "cleaning-validation",
+      "acronym": "CV",
+      "term": "Cleaning Validation",
+      "category": "Manufacturing & eBR",
+      "definition": "Documented scientific evidence that cleaning procedures consistently remove previous product residues, cleaning agents and bioburden below calculated safety carryover limits.",
+      "regulatoryBasis": "21 CFR 211.67; EU GMP Annex 15 Section 10",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#cleaning-validation",
+      "guideUrl": "https://seal.run/learn/cleaning-validation"
+    },
+    {
+      "id": "coa",
+      "acronym": "CoA",
+      "term": "Certificate of Analysis",
+      "category": "Manufacturing & eBR",
+      "definition": "Signed quality document summarizing test methods, specifications and observed lot results confirming a raw material, API or finished batch meets release criteria.",
+      "regulatoryBasis": "21 CFR 211.84(d) & 211.165; ICH Q7 Section 11.4",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#coa",
+      "guideUrl": "https://seal.run/blueprints/coa-review"
+    },
+    {
+      "id": "cpv",
+      "acronym": "CPV",
+      "term": "Continued Process Verification",
+      "category": "Manufacturing & eBR",
+      "definition": "Stage 3 of the FDA process validation lifecycle providing ongoing statistical assurance (Cpk/Ppk, control charts) that commercial manufacturing remains in a state of control.",
+      "regulatoryBasis": "FDA Process Validation Guidance (2011), Stage 3",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#cpv",
+      "guideUrl": "https://seal.run/tools/cpk-ppk"
+    },
+    {
+      "id": "cpk-ppk",
+      "acronym": "Cpk / Ppk",
+      "term": "Process Capability / Process Performance Index",
+      "category": "Manufacturing & eBR",
+      "definition": "Statistical indices measuring how tightly a manufacturing process stays centered inside specification limits using within-subgroup (Cpk) or overall (Ppk) standard deviation.",
+      "regulatoryBasis": "FDA Process Validation Guidance (2011); ASTM E2281",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#cpk-ppk",
+      "guideUrl": "https://seal.run/tools/cpk-ppk"
+    },
+    {
+      "id": "hbel",
+      "acronym": "HBEL",
+      "term": "Health-Based Exposure Limit",
+      "category": "Manufacturing & eBR",
+      "definition": "Umbrella term for toxicologically derived carryover limits (PDE / ADE) required by EMA, PIC/S and FDA risk-based cleaning validation frameworks for shared facilities.",
+      "regulatoryBasis": "EMA HBEL Guideline; EU GMP Annex 15 Section 10.6",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#hbel",
+      "guideUrl": "https://seal.run/learn/maco-hbel-cleaning-limits"
+    },
+    {
+      "id": "hold-time",
+      "acronym": "DHT / CHT",
+      "term": "Dirty Hold Time / Clean Hold Time",
+      "category": "Manufacturing & eBR",
+      "definition": "Validated maximum time equipment may remain dirty before cleaning (DHT) or clean before reuse (CHT) without compromising cleanability or microbiological control.",
+      "regulatoryBasis": "21 CFR 211.67 & 211.111; EU GMP Annex 15",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#hold-time",
+      "guideUrl": "https://seal.run/learn/sterile-hold-time-study"
+    },
+    {
+      "id": "ipc",
+      "acronym": "IPC",
+      "term": "In-Process Control",
+      "category": "Manufacturing & eBR",
+      "definition": "Measurements and tests performed during manufacturing (weight, hardness, fill volume, pH, bioburden) to monitor and adjust process performance and ensure lot uniformity.",
+      "regulatoryBasis": "21 CFR 211.110; EU GMP Part I Chapter 5",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ipc",
+      "guideUrl": "https://seal.run/tools/acceptance-value"
+    },
+    {
+      "id": "line-clearance",
+      "acronym": "Line Clearance",
+      "term": "Manufacturing & Packaging Line Clearance",
+      "category": "Manufacturing & eBR",
+      "definition": "Documented pre-run inspection verifying that all materials, labels, documents and residues from the previous batch have been removed to prevent mix-ups and cross-contamination.",
+      "regulatoryBasis": "21 CFR 211.67(b) & 211.130; EU GMP Chapter 5 (5.49)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#line-clearance",
+      "guideUrl": "https://seal.run/blueprints/pharmaceutical-packaging-line-clearance"
+    },
+    {
+      "id": "maco",
+      "acronym": "MACO",
+      "term": "Maximum Allowable Carryover",
+      "category": "Manufacturing & eBR",
+      "definition": "Calculated upper residue limit of Product A permitted to transfer into subsequent Product B on shared equipment, derived from HBEL/PDE, 1/1,000th therapeutic dose or 10 ppm criteria.",
+      "regulatoryBasis": "EU GMP Annex 15 Section 10; ISPE Risk-MaPP",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#maco",
+      "guideUrl": "https://seal.run/tools/maco"
+    },
+    {
+      "id": "mbr-mpr",
+      "acronym": "MBR / MPR",
+      "term": "Master Batch Record / Master Production Record",
+      "category": "Manufacturing & eBR",
+      "definition": "QA-approved master template specifying formulation, equipment, exact step instructions, operating ranges, sampling plans and expected yields from which each batch record is issued.",
+      "regulatoryBasis": "21 CFR 211.186; EU GMP Part I Chapter 4 (4.17)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#mbr-mpr",
+      "guideUrl": "https://seal.run/blueprints/recipe-management"
+    },
+    {
+      "id": "mes",
+      "acronym": "MES",
+      "term": "Manufacturing Execution System",
+      "category": "Manufacturing & eBR",
+      "definition": "Shop-floor software enforcing master recipes, weigh-and-dispense verification, equipment status checks, electronic batch records and real-time exception flags during production.",
+      "regulatoryBasis": "21 CFR 211.68 & 211.188; 21 CFR Part 11",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#mes",
+      "guideUrl": "https://seal.run/compare/best/mes-software"
+    },
+    {
+      "id": "ppq",
+      "acronym": "PPQ",
+      "term": "Process Performance Qualification",
+      "category": "Manufacturing & eBR",
+      "definition": "Stage 2 of process validation demonstrating through consecutive commercial-scale batches under enhanced sampling that the manufacturing process reproducibly meets quality attributes.",
+      "regulatoryBasis": "FDA Process Validation Guidance (2011), Stage 2",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ppq",
+      "guideUrl": "https://seal.run/blueprints/process-validation"
+    },
+    {
+      "id": "rbe",
+      "acronym": "RBE",
+      "term": "Review by Exception",
+      "category": "Manufacturing & eBR",
+      "definition": "Electronic batch release practice in which QA focuses human review on flagged deviations, out-of-limit entries, manual overrides and audit-trail exceptions rather than re-reading compliant steps.",
+      "regulatoryBasis": "ISPE GAMP; 21 CFR 211.192",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#rbe",
+      "guideUrl": "https://seal.run/tools/batch-review-time"
+    },
+    {
+      "id": "swab-recovery",
+      "acronym": "Swab Recovery",
+      "term": "Cleaning Validation Swab Recovery Factor",
+      "category": "Manufacturing & eBR",
+      "definition": "Experimentally determined percentage of spiked residue recovered from representative equipment surfaces (e.g., 316L stainless steel, PTFE) used to correct measured cleaning-validation swab values.",
+      "regulatoryBasis": "FDA Cleaning Validation Guide; PDA TR 29",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#swab-recovery",
+      "guideUrl": "https://seal.run/tools/swab-recovery"
+    },
+    {
+      "id": "aql",
+      "acronym": "AQL",
+      "term": "Acceptable Quality Limit",
+      "category": "Laboratory & QC",
+      "definition": "Statistical quality level representing the worst tolerable process average in attribute acceptance sampling plans (ANSI/ASQ Z1.4, ISO 2859-1) for components and packaging.",
+      "regulatoryBasis": "ANSI/ASQ Z1.4; ISO 2859-1; 21 CFR 211.84",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#aql",
+      "guideUrl": "https://seal.run/tools/sampling-plan"
+    },
+    {
+      "id": "av-usp-905",
+      "acronym": "AV (USP <905>)",
+      "term": "Acceptance Value (Uniformity of Dosage Units)",
+      "category": "Laboratory & QC",
+      "definition": "Pharmacopeial statistic combining sample mean deviation from label claim and standard deviation (L1 ≤ 15.0) to assess content or weight uniformity of solid dosage units.",
+      "regulatoryBasis": "USP <905>; Ph. Eur. 2.9.40",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#av-usp-905",
+      "guideUrl": "https://seal.run/tools/acceptance-value"
+    },
+    {
+      "id": "eln",
+      "acronym": "ELN",
+      "term": "Electronic Laboratory Notebook",
+      "category": "Laboratory & QC",
+      "definition": "Software capturing R&D, process development and analytical experiment narratives, protocols, formulas, raw attachments and e-signatures for IP protection and tech transfer.",
+      "regulatoryBasis": "21 CFR Part 11; EU GMP Annex 11",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#eln",
+      "guideUrl": "https://seal.run/compare/best/eln-software"
+    },
+    {
+      "id": "endotoxin-mvd",
+      "acronym": "BET / MVD",
+      "term": "Bacterial Endotoxins Test & Maximum Valid Dilution",
+      "category": "Laboratory & QC",
+      "definition": "Quantitative pyrogen test (LAL / rFC) verifying parenteral products stay below K/M endotoxin limits, where MVD defines the maximum dilution that still detects the limit.",
+      "regulatoryBasis": "USP <85>; Ph. Eur. 2.6.14; 21 CFR 211.167",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#endotoxin-mvd",
+      "guideUrl": "https://seal.run/tools/endotoxin-limit"
+    },
+    {
+      "id": "hplc",
+      "acronym": "HPLC / UPLC",
+      "term": "High-Performance Liquid Chromatography",
+      "category": "Laboratory & QC",
+      "definition": "Primary analytical separation method for drug assay, potency, related substances and stability testing, tightly audited for chromatography data system (CDS) audit trails and reintegration rules.",
+      "regulatoryBasis": "USP <621>; 21 CFR 211.160 & 211.194",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#hplc",
+      "guideUrl": "https://seal.run/tools/hplc-assay"
+    },
+    {
+      "id": "lims",
+      "acronym": "LIMS",
+      "term": "Laboratory Information Management System",
+      "category": "Laboratory & QC",
+      "definition": "Validated system managing sample lifecycle, chain of custody, test assignments, instrument data capture, specification checks, OOS flags, stability pulls and Certificate of Analysis generation.",
+      "regulatoryBasis": "21 CFR 211.160, 211.194 & Part 11",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#lims",
+      "guideUrl": "https://seal.run/compare/best/lims-software"
+    },
+    {
+      "id": "method-validation",
+      "acronym": "AMV",
+      "term": "Analytical Method Validation",
+      "category": "Laboratory & QC",
+      "definition": "Documented evaluation proving an analytical procedure is suitable for its intended purpose across specificity, linearity, accuracy, precision, range, detection/quantitation limits and robustness.",
+      "regulatoryBasis": "ICH Q2(R2); 21 CFR 211.165(e)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#method-validation",
+      "guideUrl": "https://seal.run/learn/ich-q2-r2-method-validation"
+    },
+    {
+      "id": "mkt",
+      "acronym": "MKT",
+      "term": "Mean Kinetic Temperature",
+      "category": "Laboratory & QC",
+      "definition": "Single derived temperature expressing cumulative thermal stress experienced by a drug product over varying storage temperatures using the Arrhenius equation (USP <1079.2> / ICH Q1A).",
+      "regulatoryBasis": "USP <1079.2> & <1160>; ICH Q1A(R2)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#mkt",
+      "guideUrl": "https://seal.run/tools/mean-kinetic-temperature"
+    },
+    {
+      "id": "ooe",
+      "acronym": "OOE",
+      "term": "Out of Expectation",
+      "category": "Laboratory & QC",
+      "definition": "Atypical analytical or process result that still falls inside specification limits and historical trends but deviates unexpectedly from normal run behavior.",
+      "regulatoryBasis": "MHRA OOS/OOT Guidance",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ooe",
+      "guideUrl": "https://seal.run/learn/oos-oot-ooe"
+    },
+    {
+      "id": "oos",
+      "acronym": "OOS",
+      "term": "Out of Specification",
+      "category": "Laboratory & QC",
+      "definition": "Any test result falling outside established specifications or acceptance criteria, triggering mandatory Phase I laboratory assessment and (if no lab fault is proved) Phase II manufacturing investigation.",
+      "regulatoryBasis": "21 CFR 211.192; FDA May 2022 Final OOS Guidance",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#oos",
+      "guideUrl": "https://seal.run/tools/oos-investigation-workflow"
+    },
+    {
+      "id": "oot",
+      "acronym": "OOT",
+      "term": "Out of Trend",
+      "category": "Laboratory & QC",
+      "definition": "Passing stability or QC result that diverges significantly from historical batch profiles or expected degradation slopes, acting as an early warning prior to an OOS failure.",
+      "regulatoryBasis": "EU GMP Chapter 6 (6.35); MHRA OOS/OOT Guidance",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#oot",
+      "guideUrl": "https://seal.run/learn/oos-oot-ooe"
+    },
+    {
+      "id": "reserve-sample",
+      "acronym": "Reserve Sample",
+      "term": "GMP Reserve / Retention Sample",
+      "category": "Laboratory & QC",
+      "definition": "Representative sample of each active ingredient and finished drug lot (at least 2x full testing quantity) stored for 1 year past expiration with annual visual inspection.",
+      "regulatoryBasis": "21 CFR 211.170; EU GMP Annex 19",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#reserve-sample",
+      "guideUrl": "https://seal.run/tools/regulatory-clauses/21-cfr-211-170-reserve-samples"
+    },
+    {
+      "id": "sdms",
+      "acronym": "SDMS",
+      "term": "Scientific Data Management System",
+      "category": "Laboratory & QC",
+      "definition": "Centralized, immutable repository automatically capturing raw instrument files, metadata and audit trails from standalone laboratory equipment for long-term Part 11 / Annex 11 retention.",
+      "regulatoryBasis": "21 CFR 11.10(b)–(c); EU GMP Annex 11 Section 7 & 17",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#sdms",
+      "guideUrl": "https://seal.run/blueprints/sdms"
+    },
+    {
+      "id": "shelf-life-q1e",
+      "acronym": "ICH Q1E",
+      "term": "Shelf-Life Estimation (Statistical Stability Regression)",
+      "category": "Laboratory & QC",
+      "definition": "Statistical linear-regression method computing the 95% confidence bound intersection with specification limits across stability lots to establish supported drug expiration dating.",
+      "regulatoryBasis": "ICH Q1E; 21 CFR 211.137 & 211.166",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#shelf-life-q1e",
+      "guideUrl": "https://seal.run/tools/shelf-life"
+    },
+    {
+      "id": "sst",
+      "acronym": "SST",
+      "term": "System Suitability Testing",
+      "category": "Laboratory & QC",
+      "definition": "Mandatory pre-run and bracketing chromatographic checks (retention time, tailing factor, theoretical plates, injection %RSD, resolution) proving the analytical system is fit before testing samples.",
+      "regulatoryBasis": "USP <621>; FDA May 2022 OOS Guidance III.A",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#sst",
+      "guideUrl": "https://seal.run/learn/hplc-system-suitability"
+    },
+    {
+      "id": "stability-study",
+      "acronym": "Stability Study",
+      "term": "ICH Q1A(R2) Stability Program",
+      "category": "Laboratory & QC",
+      "definition": "Long-term, intermediate and accelerated chamber testing program tracking physical, chemical and microbiological quality attributes over time to justify storage labels and shelf life.",
+      "regulatoryBasis": "21 CFR 211.166; ICH Q1A(R2)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#stability-study",
+      "guideUrl": "https://seal.run/tools/stability-pull-schedule"
+    },
+    {
+      "id": "ach",
+      "acronym": "ACH",
+      "term": "Air Changes Per Hour",
+      "category": "Sterile & cleanroom",
+      "definition": "Number of times per hour cleanroom HVAC airflow replaces room air volume, governing particulate clean-up recovery time and ISO cleanroom classification performance.",
+      "regulatoryBasis": "ISO 14644-4; EU GMP Annex 1 Section 4",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ach",
+      "guideUrl": "https://seal.run/tools/cleanroom-air-changes"
+    },
+    {
+      "id": "alert-action",
+      "acronym": "Alert / Action Limits",
+      "term": "Environmental Monitoring Alert and Action Levels",
+      "category": "Sterile & cleanroom",
+      "definition": "Statistically derived early-warning (alert) and mandatory-investigation (action) thresholds for cleanroom viable/non-viable counts and pharmaceutical water monitoring.",
+      "regulatoryBasis": "EU GMP Annex 1 Section 9; USP <1116>",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#alert-action",
+      "guideUrl": "https://seal.run/tools/alert-action-limits"
+    },
+    {
+      "id": "annex-1",
+      "acronym": "EU GMP Annex 1",
+      "term": "EudraLex Volume 4, Annex 1 (2022 Sterile Manufacturing)",
+      "category": "Sterile & cleanroom",
+      "definition": "Global benchmark guideline governing sterile medicinal products, introducing mandatory Contamination Control Strategies (CCS), barrier technologies, PUPSIT and stricter Grade A/B monitoring.",
+      "regulatoryBasis": "European Commission (2022 Revision, in force Aug 2023/2024)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#annex-1",
+      "guideUrl": "https://seal.run/tools/regulatory-clauses/eu-gmp-annex-1-2-1-ccs"
+    },
+    {
+      "id": "aps-media-fill",
+      "acronym": "APS",
+      "term": "Aseptic Process Simulation (Media Fill)",
+      "category": "Sterile & cleanroom",
+      "definition": "Validation run substituting sterile microbiological growth medium for drug product under worst-case aseptic filling interventions to verify contamination control (zero-growth target).",
+      "regulatoryBasis": "EU GMP Annex 1 Section 9.32; 21 CFR 211.113(b)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#aps-media-fill",
+      "guideUrl": "https://seal.run/learn/media-fill"
+    },
+    {
+      "id": "ccit",
+      "acronym": "CCIT",
+      "term": "Container-Closure Integrity Testing",
+      "category": "Sterile & cleanroom",
+      "definition": "Deterministic (HVLD, vacuum decay, helium leak, laser headspace) or probabilistic testing proving sterile vials, syringes or bags prevent microbial ingress through shelf life.",
+      "regulatoryBasis": "USP <1207>; 21 CFR 211.94; EU GMP Annex 1 Section 8.21",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ccit",
+      "guideUrl": "https://seal.run/learn/container-closure-integrity-testing"
+    },
+    {
+      "id": "ccs",
+      "acronym": "CCS",
+      "term": "Contamination Control Strategy",
+      "category": "Sterile & cleanroom",
+      "definition": "Facility-wide, living risk-based plan integrating premises, utilities, raw materials, barrier systems, disinfection, personnel and monitoring to prevent microbial, particulate and endotoxin contamination.",
+      "regulatoryBasis": "EU GMP Annex 1 Section 2.1",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ccs",
+      "guideUrl": "https://seal.run/learn/contamination-control-strategy"
+    },
+    {
+      "id": "d-value",
+      "acronym": "D-Value",
+      "term": "Decimal Reduction Time",
+      "category": "Sterile & cleanroom",
+      "definition": "Time (minutes) at a specified sterilization temperature required to reduce a microbial biological-indicator population by 90% (one log10), anchoring moist-heat and dry-heat validation.",
+      "regulatoryBasis": "ISO 11138; USP <1229.5>",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#d-value",
+      "guideUrl": "https://seal.run/tools/d-value"
+    },
+    {
+      "id": "em",
+      "acronym": "EM",
+      "term": "Environmental Monitoring",
+      "category": "Sterile & cleanroom",
+      "definition": "Routine viable (active air, settle plates, contact plates, personnel gloves) and non-viable airborne particle monitoring verifying cleanroom state of control.",
+      "regulatoryBasis": "EU GMP Annex 1 Section 9; 21 CFR 211.42(c)(10)(iv)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#em",
+      "guideUrl": "https://seal.run/learn/annex-1-environmental-monitoring"
+    },
+    {
+      "id": "f0-value",
+      "acronym": "F0 Value",
+      "term": "Equivalent Sterilization Time at 121.1 °C (z = 10 °C)",
+      "category": "Sterile & cleanroom",
+      "definition": "Integrated moist-heat thermal lethality delivered across an autoclave or SIP cycle expressed as equivalent minutes at 121.1 °C, verifying overkill (typically F0 ≥ 12–15 min) or bioburden cycles.",
+      "regulatoryBasis": "ISO 17665; USP <1229.1>; EU GMP Annex 1 Section 8",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#f0-value",
+      "guideUrl": "https://seal.run/tools/f0"
+    },
+    {
+      "id": "grade-a-b-c-d",
+      "acronym": "Grades A/B/C/D",
+      "term": "EU GMP Cleanroom Classification Grades",
+      "category": "Sterile & cleanroom",
+      "definition": "Four-tier sterile cleanroom hierarchy: Grade A (ISO 5 critical aseptic filling), Grade B (ISO 5 at rest / ISO 7 in operation background), Grade C (ISO 7/8 prep) and Grade D (ISO 8 support).",
+      "regulatoryBasis": "EU GMP Annex 1 Section 4; ISO 14644-1",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#grade-a-b-c-d",
+      "guideUrl": "https://seal.run/learn/cleanroom-grades"
+    },
+    {
+      "id": "hepa",
+      "acronym": "HEPA",
+      "term": "High-Efficiency Particulate Air Filter",
+      "category": "Sterile & cleanroom",
+      "definition": "Terminal cleanroom air filter retaining ≥99.97% (or ≥99.995% H14) of 0.3 µm airborne particulates, subject to semi-annual or annual DOP/PAO in-situ integrity leak testing.",
+      "regulatoryBasis": "ISO 14644-3; EU GMP Annex 1 Section 4.27",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#hepa",
+      "guideUrl": "https://seal.run/tools/cleanroom-air-changes"
+    },
+    {
+      "id": "isolator-rabs",
+      "acronym": "RABS / Isolator",
+      "term": "Restricted Access Barrier System & Aseptic Isolator",
+      "category": "Sterile & cleanroom",
+      "definition": "Physical barrier enclosures separating operators from Grade A aseptic zones via glove ports; closed isolators achieve automated bio-decontamination (VHP) inside Grade C/D backgrounds.",
+      "regulatoryBasis": "EU GMP Annex 1 Section 4.3 & 4.18–4.22",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#isolator-rabs",
+      "guideUrl": "https://seal.run/tools/regulatory-clauses/eu-gmp-annex-1-4-3-barrier-technologies"
+    },
+    {
+      "id": "pupsit",
+      "acronym": "PUPSIT",
+      "term": "Pre-Use Post-Sterilization Integrity Testing",
+      "category": "Sterile & cleanroom",
+      "definition": "Integrity test performed on a sterilizing-grade 0.22 µm filter AFTER sterilization and BEFORE product filtration to detect filter flaws that product fouling might later mask.",
+      "regulatoryBasis": "EU GMP Annex 1 Section 8.87",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#pupsit",
+      "guideUrl": "https://seal.run/learn/sterile-filter-validation"
+    },
+    {
+      "id": "sal",
+      "acronym": "SAL",
+      "term": "Sterility Assurance Level",
+      "category": "Sterile & cleanroom",
+      "definition": "Probability of a single viable microorganism surviving on or in a product unit after terminal sterilization; regulatory standard for sterile drugs is SAL ≤ 10⁻⁶ (one in a million).",
+      "regulatoryBasis": "ISO 17665; USP <1229>; EU GMP Annex 1",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#sal",
+      "guideUrl": "https://seal.run/tools/d-value"
+    },
+    {
+      "id": "smoke-study",
+      "acronym": "Smoke Study",
+      "term": "In-Situ Airflow Visualization Study",
+      "category": "Sterile & cleanroom",
+      "definition": "Video-recorded airflow test using visible fog under dynamic operating conditions to verify unidirectional Grade A airflow sweeps contaminants away from open sterile containers.",
+      "regulatoryBasis": "EU GMP Annex 1 Section 4.27; FDA 2004 Aseptic Guidance",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#smoke-study",
+      "guideUrl": "https://seal.run/tools/regulatory-clauses/eu-gmp-annex-1-4-27-cleanroom-qualification"
+    },
+    {
+      "id": "wfi",
+      "acronym": "WFI",
+      "term": "Water for Injection",
+      "category": "Sterile & cleanroom",
+      "definition": "Highest-purity compendial pharmaceutical water used as parenteral solvent and final sterile equipment rinse, strictly controlled for conductivity, TOC, bioburden (≤10 CFU/100 mL) and endotoxin (<0.25 EU/mL).",
+      "regulatoryBasis": "USP <1231>; Ph. Eur. 0169; EU GMP Annex 1 Section 6",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#wfi",
+      "guideUrl": "https://seal.run/learn/water-system-validation-phases"
+    },
+    {
+      "id": "21-cfr-part-11",
+      "acronym": "21 CFR Part 11",
+      "term": "Electronic Records; Electronic Signatures",
+      "category": "Validation, CSV & CSA",
+      "definition": "US FDA regulation establishing validation, audit-trail, access-control, accurate-copy, record-retention and legally binding two-component e-signature criteria for GxP computerized systems.",
+      "regulatoryBasis": "21 CFR Part 11 (eCFR)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#21-cfr-part-11",
+      "guideUrl": "https://seal.run/tools/part-11-readiness"
+    },
+    {
+      "id": "annex-11",
+      "acronym": "EU GMP Annex 11",
+      "term": "EudraLex Volume 4, Annex 11 (Computerised Systems)",
+      "category": "Validation, CSV & CSA",
+      "definition": "European and PIC/S guideline spanning 17 operational clauses for GxP software risk management, supplier assessment, validation, security, audit trails, e-signatures, periodic evaluation and archiving.",
+      "regulatoryBasis": "EU GMP Annex 11 (2011; consultation draft 2025)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#annex-11",
+      "guideUrl": "https://seal.run/learn/annex-11-requirements"
+    },
+    {
+      "id": "annex-22",
+      "acronym": "EU Draft Annex 22",
+      "term": "EU GMP Draft Annex 22 (Artificial Intelligence)",
+      "category": "Validation, CSV & CSA",
+      "definition": "European Commission draft GMP annex addressing AI and machine-learning models in regulated pharmaceutical manufacturing and quality, emphasizing deterministic intended use, dataset governance and human oversight.",
+      "regulatoryBasis": "European Commission Consultation (2025)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#annex-22",
+      "guideUrl": "https://seal.run/regulatory"
+    },
+    {
+      "id": "cqv",
+      "acronym": "CQV",
+      "term": "Commissioning, Qualification and Validation",
+      "category": "Validation, CSV & CSA",
+      "definition": "Lifecycle engineering and quality discipline verifying GMP facilities, cleanrooms, utilities and manufacturing equipment are properly installed, operate within limits and perform reproducibly.",
+      "regulatoryBasis": "EU GMP Annex 15; ASTM E2500",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#cqv",
+      "guideUrl": "https://seal.run/blueprints/pharmaceutical-cqv"
+    },
+    {
+      "id": "csa",
+      "acronym": "CSA",
+      "term": "Computer Software Assurance",
+      "category": "Validation, CSV & CSA",
+      "definition": "FDA’s modern risk-based approach to validating production and QMS software (final guidance reissued Feb 2026), scaling scripted vs unscripted testing directly to patient/product quality risk.",
+      "regulatoryBasis": "FDA Final CSA Guidance (3 Feb 2026)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#csa",
+      "guideUrl": "https://seal.run/tools/csa"
+    },
+    {
+      "id": "csv",
+      "acronym": "CSV",
+      "term": "Computer System Validation",
+      "category": "Validation, CSV & CSA",
+      "definition": "Documented lifecycle evidence demonstrating that a GxP computerized system consistently fulfills its intended regulatory use from requirements through retirement.",
+      "regulatoryBasis": "21 CFR 11.10(a) & 211.68; EU GMP Annex 11",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#csv",
+      "guideUrl": "https://seal.run/learn/csv-vs-csa"
+    },
+    {
+      "id": "gamp-5",
+      "acronym": "GAMP 5 (2nd Ed.)",
+      "term": "Good Automated Manufacturing Practice (ISPE GAMP 5)",
+      "category": "Validation, CSV & CSA",
+      "definition": "Industry-standard risk-based lifecycle guide classifying software into Category 1 (infrastructure), Category 3 (non-configured), Category 4 (configured) and Category 5 (custom) to tailor verification effort.",
+      "regulatoryBasis": "ISPE GAMP 5 Second Edition (2022)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#gamp-5",
+      "guideUrl": "https://seal.run/tools/gamp-category"
+    },
+    {
+      "id": "iq",
+      "acronym": "IQ",
+      "term": "Installation Qualification",
+      "category": "Validation, CSV & CSA",
+      "definition": "Documented verification that facilities, systems or equipment have been installed or modified in compliance with approved design specifications and manufacturer requirements.",
+      "regulatoryBasis": "EU GMP Annex 15 Section 3; 21 CFR 211.63",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#iq",
+      "guideUrl": "https://seal.run/learn/validation-verification-qualification"
+    },
+    {
+      "id": "oq",
+      "acronym": "OQ",
+      "term": "Operational Qualification",
+      "category": "Validation, CSV & CSA",
+      "definition": "Documented verification that installed systems and equipment operate as intended across all anticipated operating ranges, alarms, interlocks and worst-case boundaries.",
+      "regulatoryBasis": "EU GMP Annex 15 Section 3",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#oq",
+      "guideUrl": "https://seal.run/learn/validation-verification-qualification"
+    },
+    {
+      "id": "pq",
+      "acronym": "PQ",
+      "term": "Performance Qualification",
+      "category": "Validation, CSV & CSA",
+      "definition": "Documented verification that facilities, systems and equipment working together perform effectively and reproducibly under routine production conditions with actual or simulated product.",
+      "regulatoryBasis": "EU GMP Annex 15 Section 3",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#pq",
+      "guideUrl": "https://seal.run/learn/validation-verification-qualification"
+    },
+    {
+      "id": "periodic-review",
+      "acronym": "Periodic Review",
+      "term": "Computerized System Periodic Evaluation",
+      "category": "Validation, CSV & CSA",
+      "definition": "Scheduled review of validated GxP software assessing accumulated changes, deviations, security/access logs, backups and vendor patches to confirm continued validated state.",
+      "regulatoryBasis": "EU GMP Annex 11 Section 11; GAMP 5",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#periodic-review",
+      "guideUrl": "https://seal.run/tools/regulatory-clauses/eu-gmp-annex-11-11-periodic-evaluation"
+    },
+    {
+      "id": "rtm",
+      "acronym": "RTM",
+      "term": "Requirements Traceability Matrix",
+      "category": "Validation, CSV & CSA",
+      "definition": "Living verification matrix tracing every User Requirement (URS) through risk rating, functional/design specification and executed test evidence so zero high-risk functions go untested.",
+      "regulatoryBasis": "EU GMP Annex 11 Section 4.4; GAMP 5",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#rtm",
+      "guideUrl": "https://seal.run/validation"
+    },
+    {
+      "id": "urs",
+      "acronym": "URS",
+      "term": "User Requirements Specification",
+      "category": "Validation, CSV & CSA",
+      "definition": "Clear, testable specification authored by the regulated user defining exactly what a software system, instrument or piece of equipment must do for its GMP intended use.",
+      "regulatoryBasis": "EU GMP Annex 11 Section 4.4; Annex 15 Section 3.2",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#urs",
+      "guideUrl": "https://seal.run/validation"
+    },
+    {
+      "id": "vmp",
+      "acronym": "VMP",
+      "term": "Validation Master Plan",
+      "category": "Validation, CSV & CSA",
+      "definition": "High-level QA-approved governance document defining site validation policy, system inventory, roles, risk-assessment methodology, acceptance criteria and requalification schedules.",
+      "regulatoryBasis": "EU GMP Annex 15 Section 1",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#vmp",
+      "guideUrl": "https://seal.run/learn/validation-master-plan"
+    },
+    {
+      "id": "vsr",
+      "acronym": "VSR",
+      "term": "Validation Summary Report",
+      "category": "Validation, CSV & CSA",
+      "definition": "Final QA-approved report summarizing executed verification protocols, test deviations, open CAPAs, traceability closure and formal release authorization for GMP production use.",
+      "regulatoryBasis": "EU GMP Annex 11 Section 4; GAMP 5",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#vsr",
+      "guideUrl": "https://seal.run/learn/validation-summary-report"
+    },
+    {
+      "id": "21-cfr-820",
+      "acronym": "21 CFR Part 820",
+      "term": "FDA Quality Management System Regulation (QMSR)",
+      "category": "Medical devices & QMSR",
+      "definition": "US medical device QMS regulation; effective 2 February 2026 (89 FR 7496), Part 820 incorporates ISO 13485:2016 by reference alongside FDA-specific recordkeeping and labeling rules.",
+      "regulatoryBasis": "21 CFR Part 820 (89 FR 7496)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#21-cfr-820",
+      "guideUrl": "https://seal.run/tools/qmsr-crosswalk"
+    },
+    {
+      "id": "510k",
+      "acronym": "510(k)",
+      "term": "FDA Premarket Notification",
+      "category": "Medical devices & QMSR",
+      "definition": "Primary FDA premarket clearance pathway for Class II medical devices demonstrating substantial equivalence in safety and effectiveness to a legally marketed predicate device.",
+      "regulatoryBasis": "21 CFR Part 807 Subpart E",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#510k",
+      "guideUrl": "https://seal.run/blueprints/med-device"
+    },
+    {
+      "id": "design-controls",
+      "acronym": "Design Controls",
+      "term": "Medical Device Design & Development Controls",
+      "category": "Medical devices & QMSR",
+      "definition": "Structured lifecycle governance linking user needs, design inputs, design outputs, verification, validation, design reviews, risk management and design transfer into production.",
+      "regulatoryBasis": "ISO 13485 Clause 7.3 (legacy 21 CFR 820.30)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#design-controls",
+      "guideUrl": "https://seal.run/blueprints/qms-design-control"
+    },
+    {
+      "id": "dhf",
+      "acronym": "DHF",
+      "term": "Design History File",
+      "category": "Medical devices & QMSR",
+      "definition": "Compilation of records describing the complete design and development history of a finished medical device (aligned with ISO 13485 Clause 7.3.10 Design and Development File under QMSR).",
+      "regulatoryBasis": "ISO 13485 Clause 7.3.10; legacy 21 CFR 820.30(j)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#dhf",
+      "guideUrl": "https://seal.run/learn/dhf-dmr-dhr-qmsr"
+    },
+    {
+      "id": "dhr-edhr",
+      "acronym": "DHR / eDHR",
+      "term": "Device History Record / Electronic Device History Record",
+      "category": "Medical devices & QMSR",
+      "definition": "Lot- or serial-level manufacturing record demonstrating each medical device unit was produced, tested, labeled (including UDI) and released per specifications.",
+      "regulatoryBasis": "ISO 13485 Clause 7.5.1 & 7.5.9; 21 CFR 820.35",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#dhr-edhr",
+      "guideUrl": "https://seal.run/blueprints/electronic-device-history-records"
+    },
+    {
+      "id": "dmr-mdf",
+      "acronym": "DMR / MDF",
+      "term": "Device Master Record / Medical Device File",
+      "category": "Medical devices & QMSR",
+      "definition": "Controlled recipe and specification file containing drawings, bill of materials, manufacturing/packaging procedures, QC specs and servicing instructions for each device family.",
+      "regulatoryBasis": "ISO 13485 Clause 4.2.3 (Medical Device File)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#dmr-mdf",
+      "guideUrl": "https://seal.run/learn/dhf-dmr-dhr-qmsr"
+    },
+    {
+      "id": "iso-13485",
+      "acronym": "ISO 13485:2016",
+      "term": "Medical Devices: Quality Management Systems",
+      "category": "Medical devices & QMSR",
+      "definition": "International medical device QMS standard now directly incorporated by reference into FDA’s 21 CFR Part 820 (QMSR), EU MDR, MDSAP and global device inspections.",
+      "regulatoryBasis": "ISO 13485:2016; FDA QMSR (89 FR 7496)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#iso-13485",
+      "guideUrl": "https://seal.run/tools/qmsr-crosswalk"
+    },
+    {
+      "id": "iso-14971",
+      "acronym": "ISO 14971",
+      "term": "Application of Risk Management to Medical Devices",
+      "category": "Medical devices & QMSR",
+      "definition": "Global standard governing medical device hazard identification, risk estimation, risk control, residual risk evaluation and post-production risk monitoring across the full QMS.",
+      "regulatoryBasis": "ISO 14971:2019; ISO 13485 Clause 7.1",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#iso-14971",
+      "guideUrl": "https://seal.run/blueprints/qms-risk"
+    },
+    {
+      "id": "mdr-803",
+      "acronym": "MDR (21 CFR 803)",
+      "term": "Medical Device Reporting (Adverse Events)",
+      "category": "Medical devices & QMSR",
+      "definition": "Mandatory FDA reporting rule requiring manufacturers to report device-related deaths, serious injuries and reportable malfunctions within 30 calendar days (or 5 work days for urgent remedial action).",
+      "regulatoryBasis": "21 CFR Part 803; 21 CFR 820.35(a)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#mdr-803",
+      "guideUrl": "https://seal.run/learn/mdr-reporting"
+    },
+    {
+      "id": "part-806",
+      "acronym": "21 CFR Part 806",
+      "term": "Medical Device Reports of Corrections and Removals",
+      "category": "Medical devices & QMSR",
+      "definition": "Requires reporting medical device field corrections or removals initiated to reduce a risk to health within 10 working days and maintaining records of non-reportable field actions.",
+      "regulatoryBasis": "21 CFR Part 806",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#part-806",
+      "guideUrl": "https://seal.run/learn/device-correction-removal-806"
+    },
+    {
+      "id": "qmsr",
+      "acronym": "QMSR",
+      "term": "Quality Management System Regulation",
+      "category": "Medical devices & QMSR",
+      "definition": "FDA’s harmonized 21 CFR Part 820 rule effective 2 February 2026 replacing legacy QSR with ISO 13485:2016, removing legacy audit/management-review inspection exemptions and embedding risk across all clauses.",
+      "regulatoryBasis": "89 FR 7496 (effective 2 February 2026)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#qmsr",
+      "guideUrl": "https://seal.run/tools/qmsr-crosswalk"
+    },
+    {
+      "id": "udi",
+      "acronym": "UDI",
+      "term": "Unique Device Identifier",
+      "category": "Medical devices & QMSR",
+      "definition": "Standardized barcode/human-readable Device Identifier (DI) and Production Identifier (PI) printed on device labels and recorded in DHRs, complaints and MDRs for rapid traceability.",
+      "regulatoryBasis": "21 CFR Part 830; 21 CFR 820.35 & 820.45",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#udi",
+      "guideUrl": "https://seal.run/tools/qmsr-crosswalk"
+    },
+    {
+      "id": "503a",
+      "acronym": "503A",
+      "term": "Section 503A Compounding Pharmacy",
+      "category": "Compounding, USP & ICH",
+      "definition": "State-licensed pharmacy compounding drugs pursuant to patient-specific prescriptions; exempt from federal CGMP (Part 211) but governed by state pharmacy boards and USP <795>/<797>/<800>.",
+      "regulatoryBasis": "FD&C Act Section 503A (21 U.S.C. 353a)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#503a",
+      "guideUrl": "https://seal.run/learn/503a-vs-503b"
+    },
+    {
+      "id": "503b",
+      "acronym": "503B",
+      "term": "Section 503B Outsourcing Facility",
+      "category": "Compounding, USP & ICH",
+      "definition": "FDA-registered compounding facility permitted to distribute compounded sterile drugs to hospitals/clinics without patient-specific prescriptions; fully subject to federal CGMP (21 CFR Parts 210 & 211).",
+      "regulatoryBasis": "FD&C Act Section 503B (21 U.S.C. 353b)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#503b",
+      "guideUrl": "https://seal.run/tools/fda-503b-directory"
+    },
+    {
+      "id": "atmp-cgt",
+      "acronym": "ATMP / CGT",
+      "term": "Advanced Therapy Medicinal Products / Cell & Gene Therapy",
+      "category": "Compounding, USP & ICH",
+      "definition": "Cell therapies (CAR-T, autologous/allogeneic), gene therapies (viral vectors) and tissue-engineered products demanding vein-to-vein chain of identity (COI) and rapid sterility release controls.",
+      "regulatoryBasis": "EudraLex Vol. 4 Part IV (ATMP GMP); FDA CBER Guidance",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#atmp-cgt",
+      "guideUrl": "https://seal.run/blueprints/cgt"
+    },
+    {
+      "id": "bud",
+      "acronym": "BUD",
+      "term": "Beyond-Use Date",
+      "category": "Compounding, USP & ICH",
+      "definition": "Date or time after which a compounded preparation may not be administered: set via USP <797> Categories 1–3 for 503A pharmacies, or FDA Draft Table D / stability studies for 503B facilities.",
+      "regulatoryBasis": "USP <797> (2023); FDA 503B Draft Guidance III.K",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#bud",
+      "guideUrl": "https://seal.run/tools/usp-797-bud-calculator"
+    },
+    {
+      "id": "ema",
+      "acronym": "EMA",
+      "term": "European Medicines Agency",
+      "category": "Compounding, USP & ICH",
+      "definition": "European Union agency coordinating scientific evaluation, EudraGMDP inspection database, centralized marketing authorizations and GMP guidance across EU/EEA member states.",
+      "regulatoryBasis": "Regulation (EC) No 726/2004",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ema",
+      "guideUrl": "https://seal.run/regulatory"
+    },
+    {
+      "id": "ich-q7",
+      "acronym": "ICH Q7",
+      "term": "Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients",
+      "category": "Compounding, USP & ICH",
+      "definition": "Harmonized international GMP guideline governing API synthesis, fermentation, purification, validation, batch records, retest dating and contract manufacturing.",
+      "regulatoryBasis": "ICH Q7 (EU GMP Part II)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ich-q7",
+      "guideUrl": "https://seal.run/learn/ich-q7"
+    },
+    {
+      "id": "ich-q8-q9-q10",
+      "acronym": "ICH Q8 / Q9 / Q10",
+      "term": "Quality by Design, Quality Risk Management & PQS Triad",
+      "category": "Compounding, USP & ICH",
+      "definition": "Foundational ICH lifecycle guidelines connecting scientific process design (Q8), risk-based decision making (Q9(R1)) and pharmaceutical quality management (Q10).",
+      "regulatoryBasis": "ICH Q8(R2), Q9(R1), Q10",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ich-q8-q9-q10",
+      "guideUrl": "https://seal.run/learn/ich-q8-quality-by-design"
+    },
+    {
+      "id": "ich-q12",
+      "acronym": "ICH Q12",
+      "term": "Technical and Regulatory Considerations for Pharmaceutical Lifecycle Management",
+      "category": "Compounding, USP & ICH",
+      "definition": "Framework introducing Established Conditions (ECs) and Post-Approval Change Management Protocols (PACMP) to streamline predictable CMC post-approval changes.",
+      "regulatoryBasis": "ICH Q12",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ich-q12",
+      "guideUrl": "https://seal.run/learn/ich-q12-lifecycle-management"
+    },
+    {
+      "id": "ich-q14",
+      "acronym": "ICH Q14",
+      "term": "Analytical Procedure Development",
+      "category": "Compounding, USP & ICH",
+      "definition": "Modern guideline pairing with ICH Q2(R2) to introduce Analytical Target Profiles (ATP), method operable design regions and risk-based analytical lifecycle management.",
+      "regulatoryBasis": "ICH Q14",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#ich-q14",
+      "guideUrl": "https://seal.run/learn/ich-q14-analytical-procedure-development"
+    },
+    {
+      "id": "mhra",
+      "acronym": "MHRA",
+      "term": "Medicines and Healthcare products Regulatory Agency (UK)",
+      "category": "Compounding, USP & ICH",
+      "definition": "UK medicines and medical devices regulator widely cited globally for its data-integrity (GXP Data Integrity Guidance) and OOS/OOT laboratory investigation expectations.",
+      "regulatoryBasis": "UK Human Medicines Regulations 2012",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#mhra",
+      "guideUrl": "https://seal.run/learn/oos-investigation"
+    },
+    {
+      "id": "pics",
+      "acronym": "PIC/S",
+      "term": "Pharmaceutical Inspection Co-operation Scheme",
+      "category": "Compounding, USP & ICH",
+      "definition": "Global coalition of 56+ national GMP inspectorates (including FDA, MHRA, Health Canada, TGA and EU agencies) publishing harmonized PE 009 GMP standards and PI 041-1 Data Integrity guidance.",
+      "regulatoryBasis": "PIC/S PE 009 & PI 041-1",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#pics",
+      "guideUrl": "https://seal.run/regulatory"
+    },
+    {
+      "id": "usp-51",
+      "acronym": "USP <51>",
+      "term": "Antimicrobial Effectiveness Testing (AET)",
+      "category": "Compounding, USP & ICH",
+      "definition": "Compendial challenge test proving preservatives in multiple-dose drug products suppress microbial growth across product shelf life and in-use entry windows.",
+      "regulatoryBasis": "USP General Chapter <51>",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#usp-51",
+      "guideUrl": "https://seal.run/tools/usp-797-bud-calculator"
+    },
+    {
+      "id": "usp-71",
+      "acronym": "USP <71>",
+      "term": "Sterility Tests",
+      "category": "Compounding, USP & ICH",
+      "definition": "Compendial membrane-filtration or direct-inoculation 14-day incubation test required to demonstrate finished sterile product batches meet sterility requirements.",
+      "regulatoryBasis": "USP General Chapter <71>; 21 CFR 211.167",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#usp-71",
+      "guideUrl": "https://seal.run/learn/sterility-test-sample-size"
+    },
+    {
+      "id": "usp-797",
+      "acronym": "USP <797>",
+      "term": "Pharmaceutical Compounding: Sterile Preparations",
+      "category": "Compounding, USP & ICH",
+      "definition": "Compendial sterile compounding chapter (revised official 1 November 2023) establishing Category 1, 2 and 3 BUD limits, cleanroom ISO standards, garbing, EM and personnel competency.",
+      "regulatoryBasis": "USP General Chapter <797> (2023 Revision)",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#usp-797",
+      "guideUrl": "https://seal.run/tools/usp-797-bud-calculator"
+    },
+    {
+      "id": "usp-800",
+      "acronym": "USP <800>",
+      "term": "Hazardous Drugs: Handling in Healthcare Settings",
+      "category": "Compounding, USP & ICH",
+      "definition": "Compendial standard specifying negative-pressure containment, closed-system transfer devices, PPE and deactivation/decontamination rules when compounding hazardous drugs.",
+      "regulatoryBasis": "USP General Chapter <800>",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#usp-800",
+      "guideUrl": "https://seal.run/learn/usp-797-503b"
+    },
+    {
+      "id": "cdmo",
+      "acronym": "CDMO / CMO",
+      "term": "Contract Development and Manufacturing Organization",
+      "category": "Compounding, USP & ICH",
+      "definition": "External manufacturing partner executing clinical or commercial drug substance/drug product production under a mandatory Quality Agreement, while sponsor and CDMO share legal CGMP accountability.",
+      "regulatoryBasis": "FDA Quality Agreements Guidance (2016); EU GMP Ch. 7",
+      "sealUrl": "https://seal.run/tools/gxp-glossary#cdmo",
+      "guideUrl": "https://seal.run/compare/best/qms-for-cdmos"
+    }
+  ]
+}
