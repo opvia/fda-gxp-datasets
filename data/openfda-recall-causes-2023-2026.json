@@ -1,0 +1,183 @@
+{
+  "source": "openFDA Drug & Device Enforcement Reports via Seal",
+  "canonicalUrl": "https://seal.run/tools/fda-recall-explorer",
+  "lastUpdated": "2026-11-18",
+  "causes": [
+    {
+      "slug": "device-nonconforming-material",
+      "name": "Device Nonconforming Material & Manufacturing",
+      "area": "Devices",
+      "total": 10064,
+      "classI": 1306,
+      "classII": 8575,
+      "classIII": 183,
+      "linkedCfrSlug": "21-cfr-820-90-a",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/device-nonconforming-material"
+    },
+    {
+      "slug": "device-sterility-and-packaging",
+      "name": "Device Sterility & Packaging Integrity",
+      "area": "Devices",
+      "total": 1485,
+      "classI": 161,
+      "classII": 1323,
+      "classIII": 1,
+      "linkedCfrSlug": "21-cfr-820-75-a",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/device-sterility-and-packaging"
+    },
+    {
+      "slug": "device-labeling-and-udi",
+      "name": "Device Labeling, IFU & UDI Errors",
+      "area": "Devices",
+      "total": 1203,
+      "classI": 44,
+      "classII": 1033,
+      "classIII": 126,
+      "linkedCfrSlug": "21-cfr-820-70-a",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/device-labeling-and-udi"
+    },
+    {
+      "slug": "cgmp-deviations",
+      "name": "CGMP Deviations",
+      "area": "Drugs",
+      "total": 979,
+      "classI": 1,
+      "classII": 978,
+      "classIII": 0,
+      "linkedCfrSlug": "21-cfr-211-22-d",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/cgmp-deviations"
+    },
+    {
+      "slug": "lack-of-assurance-of-sterility",
+      "name": "Lack of Assurance of Sterility",
+      "area": "Drugs",
+      "total": 864,
+      "classI": 2,
+      "classII": 862,
+      "classIII": 0,
+      "linkedCfrSlug": "21-cfr-211-113-b",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/lack-of-assurance-of-sterility"
+    },
+    {
+      "slug": "device-design-and-component-failure",
+      "name": "Device Design & Component Failures",
+      "area": "Devices",
+      "total": 627,
+      "classI": 61,
+      "classII": 560,
+      "classIII": 6,
+      "linkedCfrSlug": "21-cfr-820-30-g",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/device-design-and-component-failure"
+    },
+    {
+      "slug": "device-software-defects",
+      "name": "Medical Device Software Defects",
+      "area": "Devices",
+      "total": 614,
+      "classI": 107,
+      "classII": 502,
+      "classIII": 5,
+      "linkedCfrSlug": "21-cfr-820-30-g",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/device-software-defects"
+    },
+    {
+      "slug": "device-calibration-and-measurement",
+      "name": "Device Calibration & Measurement Accuracy",
+      "area": "Devices",
+      "total": 463,
+      "classI": 32,
+      "classII": 426,
+      "classIII": 5,
+      "linkedCfrSlug": "21-cfr-820-72-a",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/device-calibration-and-measurement"
+    },
+    {
+      "slug": "subpotent-or-superpotent-drug",
+      "name": "Subpotent or Superpotent Drug",
+      "area": "Drugs",
+      "total": 203,
+      "classI": 9,
+      "classII": 155,
+      "classIII": 39,
+      "linkedCfrSlug": "21-cfr-211-165-a",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/subpotent-or-superpotent-drug"
+    },
+    {
+      "slug": "failed-impurities-degradation",
+      "name": "Failed Impurities & Degradation Specifications",
+      "area": "Drugs",
+      "total": 172,
+      "classI": 1,
+      "classII": 106,
+      "classIII": 65,
+      "linkedCfrSlug": "21-cfr-211-166-a",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/failed-impurities-degradation"
+    },
+    {
+      "slug": "presence-of-particulate-matter",
+      "name": "Presence of Particulate Matter",
+      "area": "Drugs",
+      "total": 153,
+      "classI": 39,
+      "classII": 113,
+      "classIII": 1,
+      "linkedCfrSlug": "21-cfr-211-113-b",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/presence-of-particulate-matter"
+    },
+    {
+      "slug": "drug-labeling-and-mixups",
+      "name": "Drug Labeling & Mix-Up Errors",
+      "area": "Drugs",
+      "total": 139,
+      "classI": 30,
+      "classII": 45,
+      "classIII": 64,
+      "linkedCfrSlug": "21-cfr-211-100-a",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/drug-labeling-and-mixups"
+    },
+    {
+      "slug": "failed-dissolution-specifications",
+      "name": "Failed Dissolution Specifications",
+      "area": "Drugs",
+      "total": 111,
+      "classI": 3,
+      "classII": 98,
+      "classIII": 10,
+      "linkedCfrSlug": "21-cfr-211-160-b",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/failed-dissolution-specifications"
+    },
+    {
+      "slug": "microbial-contamination-drugs",
+      "name": "Microbial Contamination (Drugs)",
+      "area": "Drugs",
+      "total": 83,
+      "classI": 47,
+      "classII": 36,
+      "classIII": 0,
+      "linkedCfrSlug": "21-cfr-211-113-b",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/microbial-contamination-drugs"
+    },
+    {
+      "slug": "temperature-and-storage-abuse",
+      "name": "Temperature Abuse & Stability Failure",
+      "area": "Drugs",
+      "total": 38,
+      "classI": 2,
+      "classII": 30,
+      "classIII": 6,
+      "linkedCfrSlug": "21-cfr-211-166-a",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/temperature-and-storage-abuse"
+    },
+    {
+      "slug": "failed-tablet-capsule-specifications",
+      "name": "Failed Content Uniformity & Assay",
+      "area": "Drugs",
+      "total": 8,
+      "classI": 1,
+      "classII": 4,
+      "classIII": 3,
+      "linkedCfrSlug": "21-cfr-211-160-b",
+      "sealExplorerUrl": "https://seal.run/tools/fda-recall-explorer/failed-tablet-capsule-specifications"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these FDA GxP enforcement datasets in analysis, reporting, or software, please cite Seal."
+title: "FDA GxP Enforcement & Regulatory Open Datasets (2021-2026)"
+authors:
+  - name: "Seal (Opvia Ltd)"
+    website: "https://seal.run"
+url: "https://seal.run/tools/fda-enforcement-report-2026"
+repository-code: "https://github.com/opvia/fda-gxp-datasets"
+license: CC0-1.0
+date-released: "2026-11-30"

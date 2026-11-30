@@ -1,0 +1,347 @@
+{
+  "reportUrl": "https://seal.run/tools/fda-enforcement-report-2026",
+  "markdownUrl": "https://seal.run/tools/fda-enforcement-report-2026.md",
+  "mcpEndpoint": "https://seal.run/api/mcp",
+  "snapshotDate": "2026-11-24",
+  "drug483Fy23": 510,
+  "drug483Fy25": 713,
+  "drug483PctChange": 40,
+  "biologics483Fy23": 45,
+  "biologics483Fy25": 110,
+  "biologics483PctChange": 144,
+  "device483Fy23": 720,
+  "device483Fy25": 791,
+  "topDrug483": [
+    {
+      "reference": "21 CFR 211.22(d)",
+      "short": "Procedures not in writing, fully followed",
+      "fy2025": 243,
+      "total": 596,
+      "rate2025": 34.1,
+      "href": "/tools/fda-483-explorer/21-cfr-211-22-d"
+    },
+    {
+      "reference": "21 CFR 211.192",
+      "short": "Investigations of discrepancies, failures",
+      "fy2025": 236,
+      "total": 584,
+      "rate2025": 33.1,
+      "href": "/tools/fda-483-explorer/21-cfr-211-192"
+    },
+    {
+      "reference": "21 CFR 211.100(a)",
+      "short": "Absence of Written Procedures",
+      "fy2025": 169,
+      "total": 401,
+      "rate2025": 23.7,
+      "href": "/tools/fda-483-explorer/21-cfr-211-100-a"
+    },
+    {
+      "reference": "21 CFR 211.160(b)",
+      "short": "Scientifically sound laboratory controls",
+      "fy2025": 121,
+      "total": 324,
+      "rate2025": 17,
+      "href": "/tools/fda-483-explorer/21-cfr-211-160-b"
+    },
+    {
+      "reference": "21 CFR 211.68(b)",
+      "short": "Computer control of master formula records",
+      "fy2025": 110,
+      "total": 271,
+      "rate2025": 15.4,
+      "href": "/tools/fda-483-explorer/21-cfr-211-68-b"
+    },
+    {
+      "reference": "21 CFR 211.113(b)",
+      "short": "Procedures for sterile drug products",
+      "fy2025": 105,
+      "total": 307,
+      "rate2025": 14.7,
+      "href": "/tools/fda-483-explorer/21-cfr-211-113-b"
+    },
+    {
+      "reference": "21 CFR 211.67(a)",
+      "short": "Cleaning / Sanitizing / Maintenance",
+      "fy2025": 95,
+      "total": 239,
+      "rate2025": 13.3,
+      "href": "/tools/fda-483-explorer/21-cfr-211-67-a"
+    },
+    {
+      "reference": "21 CFR 211.84(d)(2)",
+      "short": "Reports of Analysis (Components)",
+      "fy2025": 90,
+      "total": 207,
+      "rate2025": 12.6,
+      "href": "/tools/fda-483-explorer/21-cfr-211-84-d-2"
+    },
+    {
+      "reference": "21 CFR 211.63",
+      "short": "Equipment Design, Size and Location",
+      "fy2025": 81,
+      "total": 240,
+      "rate2025": 11.4,
+      "href": "/tools/fda-483-explorer/21-cfr-211-63"
+    },
+    {
+      "reference": "21 CFR 211.67(b)",
+      "short": "Written procedures not established/followed",
+      "fy2025": 78,
+      "total": 192,
+      "rate2025": 10.9,
+      "href": "/tools/fda-483-explorer/21-cfr-211-67-b"
+    }
+  ],
+  "topQmsr": [
+    {
+      "reference": "ISO 13485:2016 Clause 7.1",
+      "short": "Product realization risk management processes not documented",
+      "total": 132,
+      "href": "/tools/fda-483-explorer/iso-13485-7-1"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 8.5.2",
+      "short": "Corrective action not taken",
+      "total": 113,
+      "href": "/tools/fda-483-explorer/iso-13485-8-5-2"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 8.2.2",
+      "short": "Complaint handling procedures not documented",
+      "total": 106,
+      "href": "/tools/fda-483-explorer/iso-13485-8-2-2"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 7.4.1",
+      "short": "Procedures for purchasing process not documented",
+      "total": 84,
+      "href": "/tools/fda-483-explorer/iso-13485-7-4-1"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 7.5.6",
+      "short": "Process for production and service provision not validated",
+      "total": 66,
+      "href": "/tools/fda-483-explorer/iso-13485-7-5-6"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 8.3.1",
+      "short": "Procedure for nonconforming product not documented",
+      "total": 52,
+      "href": "/tools/fda-483-explorer/iso-13485-8-3-1"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 4.1.2",
+      "short": "Risk-based approach not applied to QMS processes",
+      "total": 47,
+      "href": "/tools/fda-483-explorer/iso-13485-4-1-2"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 7.3.9",
+      "short": "Procedures to control design and development changes not documented",
+      "total": 44,
+      "href": "/tools/fda-483-explorer/iso-13485-7-3-9"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 4.1.5",
+      "short": "External party controls do not include written quality agreements",
+      "total": 40,
+      "href": "/tools/fda-483-explorer/iso-13485-4-1-5"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 7.5.1",
+      "short": "Production and service provision not adequate",
+      "total": 40,
+      "href": "/tools/fda-483-explorer/iso-13485-7-5-1"
+    }
+  ],
+  "totalWarningLetters": 1608,
+  "wlWindow": "2021 to 2026",
+  "wlClosed": 162,
+  "wlByArea": [
+    {
+      "area": "Drugs",
+      "count": 1116
+    },
+    {
+      "area": "Devices",
+      "count": 261
+    },
+    {
+      "area": "Clinical",
+      "count": 97
+    },
+    {
+      "area": "Biologics",
+      "count": 72
+    },
+    {
+      "area": "Compounding",
+      "count": 62
+    }
+  ],
+  "topWlTopics": [
+    {
+      "name": "CGMP Finished Pharmaceuticals",
+      "total": 470,
+      "closed": 30,
+      "href": "/tools/fda-warning-letters/cgmp-finished-drugs"
+    },
+    {
+      "name": "API Manufacturers (CGMP)",
+      "total": 57,
+      "closed": 9,
+      "href": "/tools/fda-warning-letters/cgmp-api"
+    },
+    {
+      "name": "Medical Devices (CDRH / QSR / QMSR)",
+      "total": 261,
+      "closed": 75,
+      "href": "/tools/fda-warning-letters/medical-devices-qsr-qmsr"
+    },
+    {
+      "name": "503A & 503B Compounding",
+      "total": 62,
+      "closed": 11,
+      "href": "/tools/fda-warning-letters/compounding-503a-503b"
+    },
+    {
+      "name": "Biologics, Cell & Gene Therapy (CBER / HCT/P)",
+      "total": 72,
+      "closed": 10,
+      "href": "/tools/fda-warning-letters/biologics-cber-hctp"
+    },
+    {
+      "name": "Clinical Trials (BIMO / IRB / GCP)",
+      "total": 100,
+      "closed": 9,
+      "href": "/tools/fda-warning-letters/clinical-trials-bimo"
+    },
+    {
+      "name": "Record Refusal & Inspection Access",
+      "total": 27,
+      "closed": 2,
+      "href": "/tools/fda-warning-letters/record-refusal-data-integrity"
+    },
+    {
+      "name": "Unapproved Drugs, OTC & Telehealth",
+      "total": 764,
+      "closed": 43,
+      "href": "/tools/fda-warning-letters/unapproved-telehealth-otc"
+    }
+  ],
+  "totalRecalls": 17206,
+  "totalClassI": 1846,
+  "topRecallCauses": [
+    {
+      "name": "Device Nonconforming Material & Manufacturing",
+      "area": "Devices",
+      "classI": 1306,
+      "total": 10064,
+      "href": "/tools/fda-recall-explorer/device-nonconforming-material"
+    },
+    {
+      "name": "Device Sterility & Packaging Integrity",
+      "area": "Devices",
+      "classI": 161,
+      "total": 1485,
+      "href": "/tools/fda-recall-explorer/device-sterility-and-packaging"
+    },
+    {
+      "name": "Medical Device Software Defects",
+      "area": "Devices",
+      "classI": 107,
+      "total": 614,
+      "href": "/tools/fda-recall-explorer/device-software-defects"
+    },
+    {
+      "name": "Device Design & Component Failures",
+      "area": "Devices",
+      "classI": 61,
+      "total": 627,
+      "href": "/tools/fda-recall-explorer/device-design-and-component-failure"
+    },
+    {
+      "name": "Microbial Contamination (Drugs)",
+      "area": "Drugs",
+      "classI": 47,
+      "total": 83,
+      "href": "/tools/fda-recall-explorer/microbial-contamination-drugs"
+    },
+    {
+      "name": "Device Labeling, IFU & UDI Errors",
+      "area": "Devices",
+      "classI": 44,
+      "total": 1203,
+      "href": "/tools/fda-recall-explorer/device-labeling-and-udi"
+    },
+    {
+      "name": "Presence of Particulate Matter",
+      "area": "Drugs",
+      "classI": 39,
+      "total": 153,
+      "href": "/tools/fda-recall-explorer/presence-of-particulate-matter"
+    },
+    {
+      "name": "Device Calibration & Measurement Accuracy",
+      "area": "Devices",
+      "classI": 32,
+      "total": 463,
+      "href": "/tools/fda-recall-explorer/device-calibration-and-measurement"
+    }
+  ],
+  "total503b": 100,
+  "states503b": 28,
+  "f503bWith483": 57,
+  "f503bSterileBulk": 93,
+  "top503bStates": [
+    {
+      "stateName": "Texas",
+      "count": 17,
+      "with483": 6,
+      "href": "/tools/fda-503b-directory/texas"
+    },
+    {
+      "stateName": "Florida",
+      "count": 16,
+      "with483": 8,
+      "href": "/tools/fda-503b-directory/florida"
+    },
+    {
+      "stateName": "California",
+      "count": 8,
+      "with483": 4,
+      "href": "/tools/fda-503b-directory/california"
+    },
+    {
+      "stateName": "New Jersey",
+      "count": 8,
+      "with483": 5,
+      "href": "/tools/fda-503b-directory/new-jersey"
+    },
+    {
+      "stateName": "Pennsylvania",
+      "count": 6,
+      "with483": 3,
+      "href": "/tools/fda-503b-directory/pennsylvania"
+    },
+    {
+      "stateName": "Colorado",
+      "count": 4,
+      "with483": 4,
+      "href": "/tools/fda-503b-directory/colorado"
+    },
+    {
+      "stateName": "Tennessee",
+      "count": 4,
+      "with483": 1,
+      "href": "/tools/fda-503b-directory/tennessee"
+    },
+    {
+      "stateName": "Arkansas",
+      "count": 3,
+      "with483": 3,
+      "href": "/tools/fda-503b-directory/arkansas"
+    }
+  ]
+}

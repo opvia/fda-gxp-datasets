@@ -1,0 +1,17 @@
+slug,root_cause,area,total_recalls,class_i,class_ii,class_iii,linked_cfr_slug,seal_explorer_url
+device-nonconforming-material,Device Nonconforming Material & Manufacturing,Devices,10064,1306,8575,183,21-cfr-820-90-a,https://seal.run/tools/fda-recall-explorer/device-nonconforming-material
+device-sterility-and-packaging,Device Sterility & Packaging Integrity,Devices,1485,161,1323,1,21-cfr-820-75-a,https://seal.run/tools/fda-recall-explorer/device-sterility-and-packaging
+device-labeling-and-udi,"Device Labeling, IFU & UDI Errors",Devices,1203,44,1033,126,21-cfr-820-70-a,https://seal.run/tools/fda-recall-explorer/device-labeling-and-udi
+cgmp-deviations,CGMP Deviations,Drugs,979,1,978,0,21-cfr-211-22-d,https://seal.run/tools/fda-recall-explorer/cgmp-deviations
+lack-of-assurance-of-sterility,Lack of Assurance of Sterility,Drugs,864,2,862,0,21-cfr-211-113-b,https://seal.run/tools/fda-recall-explorer/lack-of-assurance-of-sterility
+device-design-and-component-failure,Device Design & Component Failures,Devices,627,61,560,6,21-cfr-820-30-g,https://seal.run/tools/fda-recall-explorer/device-design-and-component-failure
+device-software-defects,Medical Device Software Defects,Devices,614,107,502,5,21-cfr-820-30-g,https://seal.run/tools/fda-recall-explorer/device-software-defects
+device-calibration-and-measurement,Device Calibration & Measurement Accuracy,Devices,463,32,426,5,21-cfr-820-72-a,https://seal.run/tools/fda-recall-explorer/device-calibration-and-measurement
+subpotent-or-superpotent-drug,Subpotent or Superpotent Drug,Drugs,203,9,155,39,21-cfr-211-165-a,https://seal.run/tools/fda-recall-explorer/subpotent-or-superpotent-drug
+failed-impurities-degradation,Failed Impurities & Degradation Specifications,Drugs,172,1,106,65,21-cfr-211-166-a,https://seal.run/tools/fda-recall-explorer/failed-impurities-degradation
+presence-of-particulate-matter,Presence of Particulate Matter,Drugs,153,39,113,1,21-cfr-211-113-b,https://seal.run/tools/fda-recall-explorer/presence-of-particulate-matter
+drug-labeling-and-mixups,Drug Labeling & Mix-Up Errors,Drugs,139,30,45,64,21-cfr-211-100-a,https://seal.run/tools/fda-recall-explorer/drug-labeling-and-mixups
+failed-dissolution-specifications,Failed Dissolution Specifications,Drugs,111,3,98,10,21-cfr-211-160-b,https://seal.run/tools/fda-recall-explorer/failed-dissolution-specifications
+microbial-contamination-drugs,Microbial Contamination (Drugs),Drugs,83,47,36,0,21-cfr-211-113-b,https://seal.run/tools/fda-recall-explorer/microbial-contamination-drugs
+temperature-and-storage-abuse,Temperature Abuse & Stability Failure,Drugs,38,2,30,6,21-cfr-211-166-a,https://seal.run/tools/fda-recall-explorer/temperature-and-storage-abuse
+failed-tablet-capsule-specifications,Failed Content Uniformity & Assay,Drugs,8,1,4,3,21-cfr-211-160-b,https://seal.run/tools/fda-recall-explorer/failed-tablet-capsule-specifications
