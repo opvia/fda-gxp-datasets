@@ -1,0 +1,51 @@
+product_code,device_name,medical_specialty,device_class,regulation_number,gmp_exempt,life_sustaining,clearances_2024_2026,median_review_days,seal_url
+QIH,Automated Radiological Image Processing Software,Radiology,2,21 CFR 892.2050,false,false,239,146,https://seal.run/tools/fda-510k-explorer/code/qih
+GEX,Powered Laser Surgical Instrument,"General, Plastic Surgery",2,21 CFR 878.4810,false,false,228,90,https://seal.run/tools/fda-510k-explorer/code/gex
+LLZ,"System, Image Processing, Radiological",Radiology,2,21 CFR 892.2050,false,false,169,114,https://seal.run/tools/fda-510k-explorer/code/llz
+HRS,"Plate, Fixation, Bone",Orthopedic,2,21 CFR 888.3030,false,false,164,83,https://seal.run/tools/fda-510k-explorer/code/hrs
+GEI,"Electrosurgical, Cutting & Coagulation & Accessories","General, Plastic Surgery",2,21 CFR 878.4400,false,false,158,151,https://seal.run/tools/fda-510k-explorer/code/gei
+IYN,"System, Imaging, Pulsed Doppler, Ultrasonic",Radiology,2,21 CFR 892.1550,false,false,153,114,https://seal.run/tools/fda-510k-explorer/code/iyn
+OLO,Orthopedic Stereotaxic Instrument,Neurology,2,21 CFR 882.4560,false,false,129,104,https://seal.run/tools/fda-510k-explorer/code/olo
+ITI,"Wheelchair, Powered",Physical Medicine,2,21 CFR 890.3860,false,false,108,108,https://seal.run/tools/fda-510k-explorer/code/iti
+NHA,"Abutment, Implant, Dental, Endosseous",Dental,2,21 CFR 872.3630,false,false,106,150,https://seal.run/tools/fda-510k-explorer/code/nha
+NKB,Thoracolumbosacral Pedicle Screw System,Orthopedic,2,21 CFR 888.3070,false,false,96,86,https://seal.run/tools/fda-510k-explorer/code/nkb
+OHS,Light Based Over The Counter Wrinkle Reduction,"General, Plastic Surgery",2,21 CFR 878.4810,false,false,90,88,https://seal.run/tools/fda-510k-explorer/code/ohs
+MAX,"Intervertebral Fusion Device With Bone Graft, Lumbar",Orthopedic,2,21 CFR 888.3080,false,false,89,91,https://seal.run/tools/fda-510k-explorer/code/max
+DZE,"Implant, Endosseous, Root-Form",Dental,2,21 CFR 872.3640,false,false,86,194,https://seal.run/tools/fda-510k-explorer/code/dze
+MBI,"Fastener, Fixation, Nondegradable, Soft Tissue",Orthopedic,2,21 CFR 888.3040,false,false,82,62,https://seal.run/tools/fda-510k-explorer/code/mbi
+HGX,"Pump, Breast, Powered",Obstetrics/Gynecology,2,21 CFR 884.5160,false,false,81,142,https://seal.run/tools/fda-510k-explorer/code/hgx
+GCJ,"Laparoscope, General & Plastic Surgery","Gastroenterology, Urology",2,21 CFR 876.1500,false,false,77,119,https://seal.run/tools/fda-510k-explorer/code/gcj
+LNH,"System, Nuclear Magnetic Resonance Imaging",Radiology,2,21 CFR 892.1000,false,false,77,128,https://seal.run/tools/fda-510k-explorer/code/lnh
+DXN,"System, Measurement, Blood-Pressure, Non-Invasive",Cardiovascular,2,21 CFR 870.1130,false,false,76,148,https://seal.run/tools/fda-510k-explorer/code/dxn
+JAK,"System, X-Ray, Tomography, Computed",Radiology,2,21 CFR 892.1750,false,false,76,139,https://seal.run/tools/fda-510k-explorer/code/jak
+LZA,Polymer Patient Examination Glove,General Hospital,1,21 CFR 880.6250,false,false,75,128,https://seal.run/tools/fda-510k-explorer/code/lza
+OHT,Light Based Over-The-Counter Hair Removal,"General, Plastic Surgery",2,21 CFR 878.4810,false,false,64,87,https://seal.run/tools/fda-510k-explorer/code/oht
+DQK,"Computer, Diagnostic, Programmable",Cardiovascular,2,21 CFR 870.1425,false,false,62,122,https://seal.run/tools/fda-510k-explorer/code/dqk
+EIH,"Powder, Porcelain",Dental,2,21 CFR 872.6660,false,false,58,86,https://seal.run/tools/fda-510k-explorer/code/eih
+FRO,"Dressing, Wound, Drug",Unknown,U,,false,false,56,245,https://seal.run/tools/fda-510k-explorer/code/fro
+JWH,"Prosthesis, Knee, Patellofemorotibial, Semi-Constrained, Cemented, Polymer/Metal/Polymer",Orthopedic,2,21 CFR 888.3560,false,false,55,59,https://seal.run/tools/fda-510k-explorer/code/jwh
+QJP,"Catheter, Percutaneous, Neurovasculature",Cardiovascular,2,21 CFR 870.1250,false,false,55,143,https://seal.run/tools/fda-510k-explorer/code/qjp
+HWC,"Screw, Fixation, Bone",Orthopedic,2,21 CFR 888.3040,false,false,54,118,https://seal.run/tools/fda-510k-explorer/code/hwc
+DYB,"Introducer, Catheter",Cardiovascular,2,21 CFR 870.1340,false,false,51,61,https://seal.run/tools/fda-510k-explorer/code/dyb
+EBF,"Material, Tooth Shade, Resin",Dental,2,21 CFR 872.3690,false,false,50,61,https://seal.run/tools/fda-510k-explorer/code/ebf
+OWB,Interventional Fluoroscopic X-Ray System,Radiology,2,21 CFR 892.1650,false,false,50,177,https://seal.run/tools/fda-510k-explorer/code/owb
+DQY,"Catheter, Percutaneous",Cardiovascular,2,21 CFR 870.1250,false,false,49,95,https://seal.run/tools/fda-510k-explorer/code/dqy
+HSB,"Rod, Fixation, Intramedullary And Accessories",Orthopedic,2,21 CFR 888.3020,false,false,48,151,https://seal.run/tools/fda-510k-explorer/code/hsb
+MQV,"Filler, Bone Void, Calcium Compound",Orthopedic,2,21 CFR 888.3045,false,false,48,67,https://seal.run/tools/fda-510k-explorer/code/mqv
+FGB,"Ureteroscope And Accessories, Flexible/Rigid","Gastroenterology, Urology",2,21 CFR 876.1500,false,false,44,137,https://seal.run/tools/fda-510k-explorer/code/fgb
+INI,"Vehicle, Motorized 3-Wheeled",Physical Medicine,2,21 CFR 890.3800,false,false,44,111,https://seal.run/tools/fda-510k-explorer/code/ini
+EOQ,Bronchoscope (Flexible Or Rigid),"Ear, Nose, Throat",2,21 CFR 874.4680,false,false,43,160,https://seal.run/tools/fda-510k-explorer/code/eoq
+NUH,"Stimulator, Nerve, Transcutaneous, Over-The-Counter",Neurology,2,21 CFR 882.5890,false,false,41,123,https://seal.run/tools/fda-510k-explorer/code/nuh
+ODP,"Intervertebral Fusion Device With Bone Graft, Cervical",Orthopedic,2,21 CFR 888.3080,false,false,40,88,https://seal.run/tools/fda-510k-explorer/code/odp
+QAS,Radiological Computer-Assisted Triage And Notification Software,Radiology,2,21 CFR 892.2080,false,false,40,103,https://seal.run/tools/fda-510k-explorer/code/qas
+DQA,Oximeter,Cardiovascular,2,21 CFR 870.2700,false,false,39,193,https://seal.run/tools/fda-510k-explorer/code/dqa
+KGN,Wound Dressing With Animal-Derived Material(S),Unknown,U,,false,false,39,147,https://seal.run/tools/fda-510k-explorer/code/kgn
+QEW,Peripheral Mechanical Thrombectomy With Aspiration,Cardiovascular,2,21 CFR 870.5150,false,false,38,59,https://seal.run/tools/fda-510k-explorer/code/qew
+IRP,"Massager, Powered Inflatable Tube",Physical Medicine,2,21 CFR 890.5650,false,false,37,141,https://seal.run/tools/fda-510k-explorer/code/irp
+NRY,"Catheter, Thrombus Retriever",Cardiovascular,2,21 CFR 870.1250,false,false,37,130,https://seal.run/tools/fda-510k-explorer/code/nry
+OUR,Sacroiliac Joint Fixation,Orthopedic,2,21 CFR 888.3040,false,false,37,89,https://seal.run/tools/fda-510k-explorer/code/our
+PHX,"Shoulder Prosthesis, Reverse Configuration",Orthopedic,2,21 CFR 888.3660,false,false,37,132,https://seal.run/tools/fda-510k-explorer/code/phx
+FMF,"Syringe, Piston",General Hospital,2,21 CFR 880.5860,false,false,36,142,https://seal.run/tools/fda-510k-explorer/code/fmf
+IYE,"Accelerator, Linear, Medical",Radiology,2,21 CFR 892.5050,false,false,35,180,https://seal.run/tools/fda-510k-explorer/code/iye
+LPL,"Lenses, Soft Contact, Daily Wear",Ophthalmic,2,21 CFR 886.5925,false,false,35,133,https://seal.run/tools/fda-510k-explorer/code/lpl
+DQX,"Wire, Guide, Catheter",Cardiovascular,2,21 CFR 870.1330,false,false,34,153,https://seal.run/tools/fda-510k-explorer/code/dqx
