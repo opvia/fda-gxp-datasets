@@ -1,0 +1,3658 @@
+{
+  "source": "U.S. FDA Medical Device Classification Database via openFDA",
+  "sourceUrl": "https://open.fda.gov/apis/device/classification/",
+  "lastUpdated": "2026-11-23",
+  "totalProductCodes": 7106,
+  "class1Count": 2403,
+  "class2Count": 3653,
+  "class3Count": 530,
+  "unclassifiedCount": 520,
+  "gmpExemptCount": 761,
+  "exempt510kCount": 2639,
+  "implantCount": 704,
+  "lifeSustainCount": 226,
+  "submissionTypeCounts": [
+    {
+      "label": "510(k) Premarket Notification",
+      "count": 3235
+    },
+    {
+      "label": "510(k) Exempt",
+      "count": 2639
+    },
+    {
+      "label": "PMA (Premarket Approval)",
+      "count": 500
+    },
+    {
+      "label": "HDE (Humanitarian Device Exemption)",
+      "count": 305
+    },
+    {
+      "label": "Other",
+      "count": 214
+    },
+    {
+      "label": "Contact FDA / Unclassified",
+      "count": 113
+    },
+    {
+      "label": "PDP (Product Development Protocol)",
+      "count": 57
+    },
+    {
+      "label": "De Novo / Special Controls",
+      "count": 43
+    }
+  ],
+  "panels": [
+    {
+      "slug": "gastroenterology-urology",
+      "name": "Gastroenterology, Urology",
+      "cfrPart": "21 CFR Part 876",
+      "totalCodes": 564,
+      "class1Count": 111,
+      "class2Count": 442,
+      "class3Count": 10,
+      "gmpExemptCount": 10,
+      "exempt510kCount": 160,
+      "implantCount": 42,
+      "lifeSustainCount": 76,
+      "topCodes": [
+        {
+          "productCode": "GCJ",
+          "deviceName": "Laparoscope, General & Plastic Surgery",
+          "deviceClass": "2",
+          "regulationNumber": "876.1500"
+        },
+        {
+          "productCode": "KNT",
+          "deviceName": "Tubes, Gastrointestinal (And Accessories)",
+          "deviceClass": "2",
+          "regulationNumber": "876.5980"
+        },
+        {
+          "productCode": "FGE",
+          "deviceName": "Stents, Drains And Dilators For The Biliary Ducts",
+          "deviceClass": "2",
+          "regulationNumber": "876.5010"
+        },
+        {
+          "productCode": "KNW",
+          "deviceName": "Instrument, Biopsy",
+          "deviceClass": "2",
+          "regulationNumber": "876.1075"
+        },
+        {
+          "productCode": "KDI",
+          "deviceName": "Dialyzer, High Permeability With Or Without Sealed Dialysate System",
+          "deviceClass": "2",
+          "regulationNumber": "876.5860"
+        },
+        {
+          "productCode": "KOD",
+          "deviceName": "Catheter, Urological",
+          "deviceClass": "2",
+          "regulationNumber": "876.5130"
+        },
+        {
+          "productCode": "KNX",
+          "deviceName": "Collector, Urine, (And Accessories) For Indwelling Catheter",
+          "deviceClass": "2",
+          "regulationNumber": "876.5250"
+        },
+        {
+          "productCode": "KNS",
+          "deviceName": "Unit, Electrosurgical, Endoscopic (With Or Without Accessories)",
+          "deviceClass": "2",
+          "regulationNumber": "876.4300"
+        },
+        {
+          "productCode": "KOC",
+          "deviceName": "Accessories, Blood Circuit, Hemodialysis",
+          "deviceClass": "2",
+          "regulationNumber": "876.5820"
+        },
+        {
+          "productCode": "NAY",
+          "deviceName": "System, Surgical, Computer Controlled Instrument",
+          "deviceClass": "2",
+          "regulationNumber": "876.1500"
+        },
+        {
+          "productCode": "FCG",
+          "deviceName": "Biopsy Needle",
+          "deviceClass": "2",
+          "regulationNumber": "876.1075"
+        },
+        {
+          "productCode": "EZL",
+          "deviceName": "Catheter, Retention Type, Balloon",
+          "deviceClass": "2",
+          "regulationNumber": "876.5130"
+        }
+      ]
+    },
+    {
+      "slug": "general-plastic-surgery",
+      "name": "General, Plastic Surgery",
+      "cfrPart": "21 CFR Part 878",
+      "totalCodes": 556,
+      "class1Count": 276,
+      "class2Count": 270,
+      "class3Count": 9,
+      "gmpExemptCount": 6,
+      "exempt510kCount": 252,
+      "implantCount": 100,
+      "lifeSustainCount": 3,
+      "topCodes": [
+        {
+          "productCode": "GEX",
+          "deviceName": "Powered Laser Surgical Instrument",
+          "deviceClass": "2",
+          "regulationNumber": "878.4810"
+        },
+        {
+          "productCode": "GEI",
+          "deviceName": "Electrosurgical, Cutting & Coagulation & Accessories",
+          "deviceClass": "2",
+          "regulationNumber": "878.4400"
+        },
+        {
+          "productCode": "FXX",
+          "deviceName": "Mask, Surgical",
+          "deviceClass": "2",
+          "regulationNumber": "878.4040"
+        },
+        {
+          "productCode": "KGO",
+          "deviceName": "Surgeon’S Gloves",
+          "deviceClass": "1",
+          "regulationNumber": "878.4460"
+        },
+        {
+          "productCode": "KKX",
+          "deviceName": "Drape, Surgical, Antimicrobial",
+          "deviceClass": "2",
+          "regulationNumber": "878.4370"
+        },
+        {
+          "productCode": "FTL",
+          "deviceName": "Mesh, Surgical, Polymeric",
+          "deviceClass": "2",
+          "regulationNumber": "878.3300"
+        },
+        {
+          "productCode": "FYA",
+          "deviceName": "Gown, Surgical",
+          "deviceClass": "2",
+          "regulationNumber": "878.4040"
+        },
+        {
+          "productCode": "GDW",
+          "deviceName": "Staple, Implantable",
+          "deviceClass": "2",
+          "regulationNumber": "878.4750"
+        },
+        {
+          "productCode": "FTC",
+          "deviceName": "Light, Ultraviolet, Dermatological",
+          "deviceClass": "2",
+          "regulationNumber": "878.4630"
+        },
+        {
+          "productCode": "GEH",
+          "deviceName": "Unit, Cryosurgical, Accessories",
+          "deviceClass": "2",
+          "regulationNumber": "878.4350"
+        },
+        {
+          "productCode": "OMP",
+          "deviceName": "Negative Pressure Wound Therapy Powered Suction Pump",
+          "deviceClass": "2",
+          "regulationNumber": "878.4780"
+        },
+        {
+          "productCode": "FZP",
+          "deviceName": "Clip, Implantable",
+          "deviceClass": "2",
+          "regulationNumber": "878.4300"
+        }
+      ]
+    },
+    {
+      "slug": "clinical-chemistry",
+      "name": "Clinical Chemistry",
+      "cfrPart": "21 CFR Part 862",
+      "totalCodes": 528,
+      "class1Count": 305,
+      "class2Count": 223,
+      "class3Count": 0,
+      "gmpExemptCount": 25,
+      "exempt510kCount": 326,
+      "implantCount": 1,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "JJY",
+          "deviceName": "Multi-Analyte Controls, All Kinds (Assayed)",
+          "deviceClass": "1",
+          "regulationNumber": "862.1660"
+        },
+        {
+          "productCode": "NBW",
+          "deviceName": "System, Test, Blood Glucose, Over The Counter",
+          "deviceClass": "2",
+          "regulationNumber": "862.1345"
+        },
+        {
+          "productCode": "JJX",
+          "deviceName": "Single (Specified) Analyte Controls (Assayed And Unassayed)",
+          "deviceClass": "1",
+          "regulationNumber": "862.1660"
+        },
+        {
+          "productCode": "CGA",
+          "deviceName": "Glucose Oxidase, Glucose",
+          "deviceClass": "2",
+          "regulationNumber": "862.1345"
+        },
+        {
+          "productCode": "JHI",
+          "deviceName": "Visual, Pregnancy Hcg, Prescription Use",
+          "deviceClass": "2",
+          "regulationNumber": "862.1155"
+        },
+        {
+          "productCode": "JIX",
+          "deviceName": "Calibrator, Multi-Analyte Mixture",
+          "deviceClass": "2",
+          "regulationNumber": "862.1150"
+        },
+        {
+          "productCode": "JJQ",
+          "deviceName": "Colorimeter, Photometer, Spectrophotometer For Clinical Use",
+          "deviceClass": "1",
+          "regulationNumber": "862.2300"
+        },
+        {
+          "productCode": "JIT",
+          "deviceName": "Calibrator, Secondary",
+          "deviceClass": "2",
+          "regulationNumber": "862.1150"
+        },
+        {
+          "productCode": "JKA",
+          "deviceName": "Tubes, Vials, Systems, Serum Separators, Blood Collection",
+          "deviceClass": "2",
+          "regulationNumber": "862.1675"
+        },
+        {
+          "productCode": "JLW",
+          "deviceName": "Radioimmunoassay, Thyroid-Stimulating Hormone",
+          "deviceClass": "2",
+          "regulationNumber": "862.1690"
+        },
+        {
+          "productCode": "CIG",
+          "deviceName": "Diazo Colorimetry, Bilirubin",
+          "deviceClass": "2",
+          "regulationNumber": "862.1110"
+        },
+        {
+          "productCode": "CHH",
+          "deviceName": "Enzymatic Esterase--Oxidase, Cholesterol",
+          "deviceClass": "1",
+          "regulationNumber": "862.1175"
+        }
+      ]
+    },
+    {
+      "slug": "microbiology",
+      "name": "Microbiology",
+      "cfrPart": "21 CFR Part 866",
+      "totalCodes": 513,
+      "class1Count": 245,
+      "class2Count": 263,
+      "class3Count": 3,
+      "gmpExemptCount": 5,
+      "exempt510kCount": 252,
+      "implantCount": 0,
+      "lifeSustainCount": 3,
+      "topCodes": [
+        {
+          "productCode": "JWY",
+          "deviceName": "Manual Antimicrobial Susceptibility Test Systems",
+          "deviceClass": "2",
+          "regulationNumber": "866.1640"
+        },
+        {
+          "productCode": "JTN",
+          "deviceName": "Susceptibility Test Discs, Antimicrobial",
+          "deviceClass": "2",
+          "regulationNumber": "866.1620"
+        },
+        {
+          "productCode": "JSJ",
+          "deviceName": "Culture Media, Selective And Non-Differential",
+          "deviceClass": "1",
+          "regulationNumber": "866.2360"
+        },
+        {
+          "productCode": "LON",
+          "deviceName": "System, Test, Automated, Antimicrobial Susceptibility, Short Incubation",
+          "deviceClass": "2",
+          "regulationNumber": "866.1645"
+        },
+        {
+          "productCode": "JSI",
+          "deviceName": "Culture Media, Selective And Differential",
+          "deviceClass": "1",
+          "regulationNumber": "866.2360"
+        },
+        {
+          "productCode": "JTO",
+          "deviceName": "Discs, Strips And Reagents, Microorganism Differentiation",
+          "deviceClass": "1",
+          "regulationNumber": "866.2660"
+        },
+        {
+          "productCode": "JSG",
+          "deviceName": "Culture Media, Non-Selective And Non-Differential",
+          "deviceClass": "1",
+          "regulationNumber": "866.2300"
+        },
+        {
+          "productCode": "JSH",
+          "deviceName": "Culture Media, Non-Selective And Differential",
+          "deviceClass": "1",
+          "regulationNumber": "866.2320"
+        },
+        {
+          "productCode": "LSR",
+          "deviceName": "Reagent, Borrelia Serological Reagent",
+          "deviceClass": "2",
+          "regulationNumber": "866.3830"
+        },
+        {
+          "productCode": "JSM",
+          "deviceName": "Culture Media, Non-Propagating Transport",
+          "deviceClass": "1",
+          "regulationNumber": "866.2390"
+        },
+        {
+          "productCode": "LGD",
+          "deviceName": "Enzyme Linked Immunoabsorbent Assay, Toxoplasma Gondii",
+          "deviceClass": "2",
+          "regulationNumber": "866.3780"
+        },
+        {
+          "productCode": "GTZ",
+          "deviceName": "Antisera, All Groups, Streptococcus Spp.",
+          "deviceClass": "1",
+          "regulationNumber": "866.3740"
+        }
+      ]
+    },
+    {
+      "slug": "hematology",
+      "name": "Hematology",
+      "cfrPart": "21 CFR Part 864",
+      "totalCodes": 387,
+      "class1Count": 177,
+      "class2Count": 196,
+      "class3Count": 11,
+      "gmpExemptCount": 128,
+      "exempt510kCount": 218,
+      "implantCount": 0,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "GKZ",
+          "deviceName": "Counter, Differential Cell",
+          "deviceClass": "2",
+          "regulationNumber": "864.5220"
+        },
+        {
+          "productCode": "KIT",
+          "deviceName": "Media And Components, Synthetic Cell And Tissue Culture",
+          "deviceClass": "1",
+          "regulationNumber": "864.2220"
+        },
+        {
+          "productCode": "LCP",
+          "deviceName": "Assay, Glycosylated Hemoglobin",
+          "deviceClass": "2",
+          "regulationNumber": "864.7470"
+        },
+        {
+          "productCode": "JPK",
+          "deviceName": "Mixture, Hematology Quality Control",
+          "deviceClass": "2",
+          "regulationNumber": "864.8625"
+        },
+        {
+          "productCode": "GGP",
+          "deviceName": "Test, Qualitative And Quantitative Factor Deficiency",
+          "deviceClass": "2",
+          "regulationNumber": "864.7290"
+        },
+        {
+          "productCode": "JPA",
+          "deviceName": "System, Multipurpose For In Vitro Coagulation Studies",
+          "deviceClass": "2",
+          "regulationNumber": "864.5425"
+        },
+        {
+          "productCode": "KIR",
+          "deviceName": "Cells, Animal And Human, Cultured",
+          "deviceClass": "1",
+          "regulationNumber": "864.2280"
+        },
+        {
+          "productCode": "GKL",
+          "deviceName": "Counter, Cell, Automated (Particle Counter)",
+          "deviceClass": "2",
+          "regulationNumber": "864.5200"
+        },
+        {
+          "productCode": "GJS",
+          "deviceName": "Test, Time, Prothrombin",
+          "deviceClass": "2",
+          "regulationNumber": "864.7750"
+        },
+        {
+          "productCode": "GGN",
+          "deviceName": "Plasma, Coagulation Control",
+          "deviceClass": "2",
+          "regulationNumber": "864.5425"
+        },
+        {
+          "productCode": "KHE",
+          "deviceName": "Reagent, Occult Blood",
+          "deviceClass": "2",
+          "regulationNumber": "864.6550"
+        },
+        {
+          "productCode": "GJT",
+          "deviceName": "Plasma, Coagulation Factor Deficient",
+          "deviceClass": "2",
+          "regulationNumber": "864.7290"
+        }
+      ]
+    },
+    {
+      "slug": "cardiovascular",
+      "name": "Cardiovascular",
+      "cfrPart": "21 CFR Part 870",
+      "totalCodes": 350,
+      "class1Count": 21,
+      "class2Count": 309,
+      "class3Count": 18,
+      "gmpExemptCount": 3,
+      "exempt510kCount": 35,
+      "implantCount": 36,
+      "lifeSustainCount": 34,
+      "topCodes": [
+        {
+          "productCode": "DXN",
+          "deviceName": "System, Measurement, Blood-Pressure, Non-Invasive",
+          "deviceClass": "2",
+          "regulationNumber": "870.1130"
+        },
+        {
+          "productCode": "DQY",
+          "deviceName": "Catheter, Percutaneous",
+          "deviceClass": "2",
+          "regulationNumber": "870.1250"
+        },
+        {
+          "productCode": "DQX",
+          "deviceName": "Wire, Guide, Catheter",
+          "deviceClass": "2",
+          "regulationNumber": "870.1330"
+        },
+        {
+          "productCode": "DQA",
+          "deviceName": "Oximeter",
+          "deviceClass": "2",
+          "regulationNumber": "870.2700"
+        },
+        {
+          "productCode": "DYB",
+          "deviceName": "Introducer, Catheter",
+          "deviceClass": "2",
+          "regulationNumber": "870.1340"
+        },
+        {
+          "productCode": "DPS",
+          "deviceName": "Electrocardiograph",
+          "deviceClass": "2",
+          "regulationNumber": "870.2340"
+        },
+        {
+          "productCode": "DTB",
+          "deviceName": "Permanent Pacemaker Electrode",
+          "deviceClass": "3",
+          "regulationNumber": "870.3680"
+        },
+        {
+          "productCode": "DQO",
+          "deviceName": "Catheter, Intravascular, Diagnostic",
+          "deviceClass": "2",
+          "regulationNumber": "870.1200"
+        },
+        {
+          "productCode": "DXY",
+          "deviceName": "Implantable Pacemaker Pulse-Generator",
+          "deviceClass": "3",
+          "regulationNumber": "870.3610"
+        },
+        {
+          "productCode": "DQK",
+          "deviceName": "Computer, Diagnostic, Programmable",
+          "deviceClass": "2",
+          "regulationNumber": "870.1425"
+        },
+        {
+          "productCode": "MHX",
+          "deviceName": "Monitor, Physiological, Patient(With Arrhythmia Detection Or Alarms)",
+          "deviceClass": "2",
+          "regulationNumber": "870.1025"
+        },
+        {
+          "productCode": "LIT",
+          "deviceName": "Catheter, Angioplasty, Peripheral, Transluminal",
+          "deviceClass": "2",
+          "regulationNumber": "870.1250"
+        }
+      ]
+    },
+    {
+      "slug": "dental",
+      "name": "Dental",
+      "cfrPart": "21 CFR Part 872",
+      "totalCodes": 329,
+      "class1Count": 197,
+      "class2Count": 118,
+      "class3Count": 14,
+      "gmpExemptCount": 34,
+      "exempt510kCount": 192,
+      "implantCount": 26,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "DZE",
+          "deviceName": "Implant, Endosseous, Root-Form",
+          "deviceClass": "2",
+          "regulationNumber": "872.3640"
+        },
+        {
+          "productCode": "EBF",
+          "deviceName": "Material, Tooth Shade, Resin",
+          "deviceClass": "2",
+          "regulationNumber": "872.3690"
+        },
+        {
+          "productCode": "NHA",
+          "deviceName": "Abutment, Implant, Dental, Endosseous",
+          "deviceClass": "2",
+          "regulationNumber": "872.3630"
+        },
+        {
+          "productCode": "EJT",
+          "deviceName": "Alloy, Gold-Based Noble Metal",
+          "deviceClass": "2",
+          "regulationNumber": "872.3060"
+        },
+        {
+          "productCode": "EMA",
+          "deviceName": "Cement, Dental",
+          "deviceClass": "2",
+          "regulationNumber": "872.3275"
+        },
+        {
+          "productCode": "EIH",
+          "deviceName": "Powder, Porcelain",
+          "deviceClass": "2",
+          "regulationNumber": "872.6660"
+        },
+        {
+          "productCode": "KLE",
+          "deviceName": "Agent, Tooth Bonding, Resin",
+          "deviceClass": "2",
+          "regulationNumber": "872.3200"
+        },
+        {
+          "productCode": "ELW",
+          "deviceName": "Material, Impression",
+          "deviceClass": "2",
+          "regulationNumber": "872.3660"
+        },
+        {
+          "productCode": "EBI",
+          "deviceName": "Resin, Denture, Relining, Repairing, Rebasing",
+          "deviceClass": "2",
+          "regulationNumber": "872.3760"
+        },
+        {
+          "productCode": "JEY",
+          "deviceName": "Plate, Bone",
+          "deviceClass": "2",
+          "regulationNumber": "872.4760"
+        },
+        {
+          "productCode": "EIA",
+          "deviceName": "Unit, Operative Dental",
+          "deviceClass": "1",
+          "regulationNumber": "872.6640"
+        },
+        {
+          "productCode": "EFB",
+          "deviceName": "Handpiece, Air-Powered, Dental",
+          "deviceClass": "1",
+          "regulationNumber": "872.4200"
+        }
+      ]
+    },
+    {
+      "slug": "general-hospital",
+      "name": "General Hospital",
+      "cfrPart": "21 CFR Part 880",
+      "totalCodes": 323,
+      "class1Count": 123,
+      "class2Count": 199,
+      "class3Count": 1,
+      "gmpExemptCount": 47,
+      "exempt510kCount": 123,
+      "implantCount": 8,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "LYY",
+          "deviceName": "Latex Patient Examination Glove",
+          "deviceClass": "1",
+          "regulationNumber": "880.6250"
+        },
+        {
+          "productCode": "LZA",
+          "deviceName": "Polymer Patient Examination Glove",
+          "deviceClass": "1",
+          "regulationNumber": "880.6250"
+        },
+        {
+          "productCode": "FPA",
+          "deviceName": "Set, Administration, Intravascular",
+          "deviceClass": "2",
+          "regulationNumber": "880.5440"
+        },
+        {
+          "productCode": "FRN",
+          "deviceName": "Pump, Infusion",
+          "deviceClass": "2",
+          "regulationNumber": "880.5725"
+        },
+        {
+          "productCode": "LYZ",
+          "deviceName": "Vinyl Patient Examination Glove",
+          "deviceClass": "1",
+          "regulationNumber": "880.6250"
+        },
+        {
+          "productCode": "FLL",
+          "deviceName": "Continuous Measurement Thermometer",
+          "deviceClass": "2",
+          "regulationNumber": "880.2910"
+        },
+        {
+          "productCode": "FMF",
+          "deviceName": "Syringe, Piston",
+          "deviceClass": "2",
+          "regulationNumber": "880.5860"
+        },
+        {
+          "productCode": "FMI",
+          "deviceName": "Needle, Hypodermic, Single Lumen",
+          "deviceClass": "2",
+          "regulationNumber": "880.5570"
+        },
+        {
+          "productCode": "FOZ",
+          "deviceName": "Catheter, Intravascular, Therapeutic, Short-Term Less Than 30 Days",
+          "deviceClass": "2",
+          "regulationNumber": "880.5200"
+        },
+        {
+          "productCode": "FRG",
+          "deviceName": "Wrap, Sterilization",
+          "deviceClass": "2",
+          "regulationNumber": "880.6850"
+        },
+        {
+          "productCode": "LJS",
+          "deviceName": "Catheter, Intravascular, Therapeutic, Long-Term Greater Than 30 Days",
+          "deviceClass": "2",
+          "regulationNumber": "880.5970"
+        },
+        {
+          "productCode": "LJT",
+          "deviceName": "Port & Catheter, Implanted, Subcutaneous, Intravascular",
+          "deviceClass": "2",
+          "regulationNumber": "880.5965"
+        }
+      ]
+    },
+    {
+      "slug": "ophthalmic",
+      "name": "Ophthalmic",
+      "cfrPart": "21 CFR Part 886",
+      "totalCodes": 310,
+      "class1Count": 176,
+      "class2Count": 119,
+      "class3Count": 15,
+      "gmpExemptCount": 51,
+      "exempt510kCount": 191,
+      "implantCount": 23,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "HQY",
+          "deviceName": "Sunglasses (Non-Prescription Including Photosensitive)",
+          "deviceClass": "1",
+          "regulationNumber": "886.5850"
+        },
+        {
+          "productCode": "LPL",
+          "deviceName": "Lenses, Soft Contact, Daily Wear",
+          "deviceClass": "2",
+          "regulationNumber": "886.5925"
+        },
+        {
+          "productCode": "HQC",
+          "deviceName": "Unit, Phacofragmentation",
+          "deviceClass": "2",
+          "regulationNumber": "886.4670"
+        },
+        {
+          "productCode": "LPN",
+          "deviceName": "Accessories, Soft Lens Products",
+          "deviceClass": "2",
+          "regulationNumber": "886.5928"
+        },
+        {
+          "productCode": "HQZ",
+          "deviceName": "Frame, Spectacle",
+          "deviceClass": "1",
+          "regulationNumber": "886.5842"
+        },
+        {
+          "productCode": "HQF",
+          "deviceName": "Laser, Ophthalmic",
+          "deviceClass": "2",
+          "regulationNumber": "886.4390"
+        },
+        {
+          "productCode": "HKI",
+          "deviceName": "Camera, Ophthalmic, Ac-Powered",
+          "deviceClass": "2",
+          "regulationNumber": "886.1120"
+        },
+        {
+          "productCode": "HQE",
+          "deviceName": "Instrument, Vitreous Aspiration And Cutting, Ac-Powered",
+          "deviceClass": "2",
+          "regulationNumber": "886.4150"
+        },
+        {
+          "productCode": "HQD",
+          "deviceName": "Lens, Contact (Other Material) - Daily",
+          "deviceClass": "2",
+          "regulationNumber": "886.5916"
+        },
+        {
+          "productCode": "HJO",
+          "deviceName": "Biomicroscope, Slit-Lamp, Ac-Powered",
+          "deviceClass": "2",
+          "regulationNumber": "886.1850"
+        },
+        {
+          "productCode": "HLI",
+          "deviceName": "Ophthalmoscope, Ac-Powered",
+          "deviceClass": "2",
+          "regulationNumber": "886.1570"
+        },
+        {
+          "productCode": "HNO",
+          "deviceName": "Keratome, Ac-Powered",
+          "deviceClass": "1",
+          "regulationNumber": "886.4370"
+        }
+      ]
+    },
+    {
+      "slug": "immunology",
+      "name": "Immunology",
+      "cfrPart": "21 CFR Part 866",
+      "totalCodes": 289,
+      "class1Count": 63,
+      "class2Count": 226,
+      "class3Count": 0,
+      "gmpExemptCount": 0,
+      "exempt510kCount": 88,
+      "implantCount": 0,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "DHB",
+          "deviceName": "System, Test, Radioallergosorbent (Rast) Immunological",
+          "deviceClass": "2",
+          "regulationNumber": "866.5750"
+        },
+        {
+          "productCode": "LLL",
+          "deviceName": "Extractable Antinuclear Antibody, Antigen And Control",
+          "deviceClass": "2",
+          "regulationNumber": "866.5100"
+        },
+        {
+          "productCode": "DHR",
+          "deviceName": "System, Test, Rheumatoid Factor",
+          "deviceClass": "2",
+          "regulationNumber": "866.5775"
+        },
+        {
+          "productCode": "DCK",
+          "deviceName": "C-Reactive Protein, Antigen, Antiserum, And Control",
+          "deviceClass": "2",
+          "regulationNumber": "866.5270"
+        },
+        {
+          "productCode": "DGC",
+          "deviceName": "Ige, Antigen, Antiserum, Control",
+          "deviceClass": "2",
+          "regulationNumber": "866.5510"
+        },
+        {
+          "productCode": "LJM",
+          "deviceName": "Antinuclear Antibody (Enzyme-Labeled), Antigen, Controls",
+          "deviceClass": "2",
+          "regulationNumber": "866.5100"
+        },
+        {
+          "productCode": "DHN",
+          "deviceName": "Antinuclear Antibody, Indirect Immunofluorescent, Antigen, Control",
+          "deviceClass": "2",
+          "regulationNumber": "866.5100"
+        },
+        {
+          "productCode": "MID",
+          "deviceName": "System, Test, Anticardiolipin Immunological",
+          "deviceClass": "2",
+          "regulationNumber": "866.5660"
+        },
+        {
+          "productCode": "JZO",
+          "deviceName": "System, Test, Thyroid Autoantibody",
+          "deviceClass": "2",
+          "regulationNumber": "866.5870"
+        },
+        {
+          "productCode": "DBF",
+          "deviceName": "Ferritin, Antigen, Antiserum, Control",
+          "deviceClass": "2",
+          "regulationNumber": "866.5340"
+        },
+        {
+          "productCode": "DEW",
+          "deviceName": "Igg, Antigen, Antiserum, Control",
+          "deviceClass": "2",
+          "regulationNumber": "866.5510"
+        },
+        {
+          "productCode": "MOB",
+          "deviceName": "Test System, Antineutrophil Cytoplasmic Antibodies (Anca)",
+          "deviceClass": "2",
+          "regulationNumber": "866.5660"
+        }
+      ]
+    },
+    {
+      "slug": "orthopedic",
+      "name": "Orthopedic",
+      "cfrPart": "21 CFR Part 888",
+      "totalCodes": 279,
+      "class1Count": 68,
+      "class2Count": 189,
+      "class3Count": 22,
+      "gmpExemptCount": 8,
+      "exempt510kCount": 73,
+      "implantCount": 179,
+      "lifeSustainCount": 2,
+      "topCodes": [
+        {
+          "productCode": "HRS",
+          "deviceName": "Plate, Fixation, Bone",
+          "deviceClass": "2",
+          "regulationNumber": "888.3030"
+        },
+        {
+          "productCode": "HWC",
+          "deviceName": "Screw, Fixation, Bone",
+          "deviceClass": "2",
+          "regulationNumber": "888.3040"
+        },
+        {
+          "productCode": "JWH",
+          "deviceName": "Prosthesis, Knee, Patellofemorotibial, Semi-Constrained, Cemented, Polymer/Metal/Polymer",
+          "deviceClass": "2",
+          "regulationNumber": "888.3560"
+        },
+        {
+          "productCode": "NKB",
+          "deviceName": "Thoracolumbosacral Pedicle Screw System",
+          "deviceClass": "2",
+          "regulationNumber": "888.3070"
+        },
+        {
+          "productCode": "MAX",
+          "deviceName": "Intervertebral Fusion Device With Bone Graft, Lumbar",
+          "deviceClass": "2",
+          "regulationNumber": "888.3080"
+        },
+        {
+          "productCode": "HRX",
+          "deviceName": "Arthroscope",
+          "deviceClass": "2",
+          "regulationNumber": "888.1100"
+        },
+        {
+          "productCode": "KWQ",
+          "deviceName": "Appliance, Fixation, Spinal Intervertebral Body",
+          "deviceClass": "2",
+          "regulationNumber": "888.3060"
+        },
+        {
+          "productCode": "MBI",
+          "deviceName": "Fastener, Fixation, Nondegradable, Soft Tissue",
+          "deviceClass": "2",
+          "regulationNumber": "888.3040"
+        },
+        {
+          "productCode": "LPH",
+          "deviceName": "Prosthesis, Hip, Semi-Constrained, Metal/Polymer, Porous Uncemented",
+          "deviceClass": "2",
+          "regulationNumber": "888.3358"
+        },
+        {
+          "productCode": "JDI",
+          "deviceName": "Prosthesis, Hip, Semi-Constrained, Metal/Polymer, Cemented",
+          "deviceClass": "2",
+          "regulationNumber": "888.3350"
+        },
+        {
+          "productCode": "LZO",
+          "deviceName": "Prosthesis, Hip, Semi-Constrained, Metal/Ceramic/Polymer, Cemented Or Non-Porous, Uncemented",
+          "deviceClass": "2",
+          "regulationNumber": "888.3353"
+        },
+        {
+          "productCode": "HSB",
+          "deviceName": "Rod, Fixation, Intramedullary And Accessories",
+          "deviceClass": "2",
+          "regulationNumber": "888.3020"
+        }
+      ]
+    },
+    {
+      "slug": "clinical-toxicology",
+      "name": "Clinical Toxicology",
+      "cfrPart": "21 CFR Part 862",
+      "totalCodes": 268,
+      "class1Count": 28,
+      "class2Count": 240,
+      "class3Count": 0,
+      "gmpExemptCount": 0,
+      "exempt510kCount": 38,
+      "implantCount": 0,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "DKZ",
+          "deviceName": "Enzyme Immunoassay, Amphetamine",
+          "deviceClass": "2",
+          "regulationNumber": "862.3100"
+        },
+        {
+          "productCode": "DJG",
+          "deviceName": "Enzyme Immunoassay, Opiates",
+          "deviceClass": "2",
+          "regulationNumber": "862.3650"
+        },
+        {
+          "productCode": "DIF",
+          "deviceName": "Drug Mixture Control Materials",
+          "deviceClass": "1",
+          "regulationNumber": "862.3280"
+        },
+        {
+          "productCode": "LDJ",
+          "deviceName": "Enzyme Immunoassay, Cannabinoids",
+          "deviceClass": "2",
+          "regulationNumber": "862.3870"
+        },
+        {
+          "productCode": "DIO",
+          "deviceName": "Enzyme Immunoassay, Cocaine And Cocaine Metabolites",
+          "deviceClass": "2",
+          "regulationNumber": "862.3250"
+        },
+        {
+          "productCode": "DLJ",
+          "deviceName": "Calibrators, Drug Specific",
+          "deviceClass": "2",
+          "regulationNumber": "862.3200"
+        },
+        {
+          "productCode": "DIS",
+          "deviceName": "Enzyme Immunoassay, Barbiturate",
+          "deviceClass": "2",
+          "regulationNumber": "862.3150"
+        },
+        {
+          "productCode": "DKB",
+          "deviceName": "Calibrators, Drug Mixture",
+          "deviceClass": "2",
+          "regulationNumber": "862.3200"
+        },
+        {
+          "productCode": "JXM",
+          "deviceName": "Enzyme Immunoassay, Benzodiazepine",
+          "deviceClass": "2",
+          "regulationNumber": "862.3170"
+        },
+        {
+          "productCode": "KXT",
+          "deviceName": "Enzyme Immunoassay, Digoxin",
+          "deviceClass": "2",
+          "regulationNumber": "862.3320"
+        },
+        {
+          "productCode": "LAS",
+          "deviceName": "Drug Specific Control Materials",
+          "deviceClass": "1",
+          "regulationNumber": "862.3280"
+        },
+        {
+          "productCode": "KLS",
+          "deviceName": "Enzyme Immunoassay, Theophylline",
+          "deviceClass": "2",
+          "regulationNumber": "862.3880"
+        }
+      ]
+    },
+    {
+      "slug": "obstetrics-gynecology",
+      "name": "Obstetrics/Gynecology",
+      "cfrPart": "21 CFR Part 884",
+      "totalCodes": 256,
+      "class1Count": 41,
+      "class2Count": 192,
+      "class3Count": 22,
+      "gmpExemptCount": 0,
+      "exempt510kCount": 61,
+      "implantCount": 10,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "HIS",
+          "deviceName": "Condom",
+          "deviceClass": "2",
+          "regulationNumber": "884.5300"
+        },
+        {
+          "productCode": "HET",
+          "deviceName": "Laparoscope, Gynecologic (And Accessories)",
+          "deviceClass": "2",
+          "regulationNumber": "884.1720"
+        },
+        {
+          "productCode": "MQL",
+          "deviceName": "Media, Reproductive",
+          "deviceClass": "2",
+          "regulationNumber": "884.6180"
+        },
+        {
+          "productCode": "HGX",
+          "deviceName": "Pump, Breast, Powered",
+          "deviceClass": "2",
+          "regulationNumber": "884.5160"
+        },
+        {
+          "productCode": "NUC",
+          "deviceName": "Lubricant, Personal",
+          "deviceClass": "2",
+          "regulationNumber": "884.5300"
+        },
+        {
+          "productCode": "HGM",
+          "deviceName": "System, Monitoring, Perinatal",
+          "deviceClass": "2",
+          "regulationNumber": "884.2740"
+        },
+        {
+          "productCode": "HEB",
+          "deviceName": "Tampon, Menstrual, Unscented",
+          "deviceClass": "2",
+          "regulationNumber": "884.5470"
+        },
+        {
+          "productCode": "HIF",
+          "deviceName": "Insufflator, Laparoscopic",
+          "deviceClass": "2",
+          "regulationNumber": "884.1730"
+        },
+        {
+          "productCode": "HIH",
+          "deviceName": "Hysteroscope (And Accessories)",
+          "deviceClass": "2",
+          "regulationNumber": "884.1690"
+        },
+        {
+          "productCode": "HHD",
+          "deviceName": "Pad, Menstrual, Unscented",
+          "deviceClass": "1",
+          "regulationNumber": "884.5435"
+        },
+        {
+          "productCode": "LKF",
+          "deviceName": "Cannula, Manipulator/Injector, Uterine",
+          "deviceClass": "2",
+          "regulationNumber": "884.4530"
+        },
+        {
+          "productCode": "HIL",
+          "deviceName": "Tampon, Menstrual, Scented, Scented-Deodorized",
+          "deviceClass": "2",
+          "regulationNumber": "884.5460"
+        }
+      ]
+    },
+    {
+      "slug": "ear-nose-throat",
+      "name": "Ear, Nose, Throat",
+      "cfrPart": "21 CFR Part 874",
+      "totalCodes": 235,
+      "class1Count": 149,
+      "class2Count": 84,
+      "class3Count": 2,
+      "gmpExemptCount": 19,
+      "exempt510kCount": 159,
+      "implantCount": 23,
+      "lifeSustainCount": 1,
+      "topCodes": [
+        {
+          "productCode": "ESD",
+          "deviceName": "Hearing Aid, Air-Conduction, Prescription",
+          "deviceClass": "1",
+          "regulationNumber": "874.3300"
+        },
+        {
+          "productCode": "EOQ",
+          "deviceName": "Bronchoscope (Flexible Or Rigid)",
+          "deviceClass": "2",
+          "regulationNumber": "874.4680"
+        },
+        {
+          "productCode": "EWO",
+          "deviceName": "Audiometer",
+          "deviceClass": "2",
+          "regulationNumber": "874.1050"
+        },
+        {
+          "productCode": "EOB",
+          "deviceName": "Nasopharyngoscope (Flexible Or Rigid)",
+          "deviceClass": "2",
+          "regulationNumber": "874.4760"
+        },
+        {
+          "productCode": "ETD",
+          "deviceName": "Tube, Tympanostomy",
+          "deviceClass": "2",
+          "regulationNumber": "874.3880"
+        },
+        {
+          "productCode": "ETN",
+          "deviceName": "Stimulator, Nerve",
+          "deviceClass": "2",
+          "regulationNumber": "874.1820"
+        },
+        {
+          "productCode": "ERL",
+          "deviceName": "Drill, Surgical, Ent (Electric Or Pneumatic) Including Handpiece",
+          "deviceClass": "2",
+          "regulationNumber": "874.4250"
+        },
+        {
+          "productCode": "KLW",
+          "deviceName": "Masker, Tinnitus",
+          "deviceClass": "2",
+          "regulationNumber": "874.3400"
+        },
+        {
+          "productCode": "ETB",
+          "deviceName": "Prosthesis, Partial Ossicular Replacement",
+          "deviceClass": "2",
+          "regulationNumber": "874.3450"
+        },
+        {
+          "productCode": "ETY",
+          "deviceName": "Tester, Auditory Impedance",
+          "deviceClass": "2",
+          "regulationNumber": "874.1090"
+        },
+        {
+          "productCode": "LRC",
+          "deviceName": "Instrument, Ent Manual Surgical",
+          "deviceClass": "1",
+          "regulationNumber": "874.4420"
+        },
+        {
+          "productCode": "ERA",
+          "deviceName": "Otoscope",
+          "deviceClass": "1",
+          "regulationNumber": "874.4770"
+        }
+      ]
+    },
+    {
+      "slug": "anesthesiology",
+      "name": "Anesthesiology",
+      "cfrPart": "21 CFR Part 868",
+      "totalCodes": 230,
+      "class1Count": 75,
+      "class2Count": 152,
+      "class3Count": 3,
+      "gmpExemptCount": 9,
+      "exempt510kCount": 74,
+      "implantCount": 1,
+      "lifeSustainCount": 35,
+      "topCodes": [
+        {
+          "productCode": "CAF",
+          "deviceName": "Nebulizer (Direct Patient Interface)",
+          "deviceClass": "2",
+          "regulationNumber": "868.5630"
+        },
+        {
+          "productCode": "CBK",
+          "deviceName": "Ventilator, Continuous, Facility Use",
+          "deviceClass": "2",
+          "regulationNumber": "868.5895"
+        },
+        {
+          "productCode": "BZD",
+          "deviceName": "Ventilator, Non-Continuous (Respirator)",
+          "deviceClass": "2",
+          "regulationNumber": "868.5905"
+        },
+        {
+          "productCode": "CCK",
+          "deviceName": "Analyzer, Gas, Carbon-Dioxide, Gaseous-Phase",
+          "deviceClass": "2",
+          "regulationNumber": "868.1400"
+        },
+        {
+          "productCode": "CAW",
+          "deviceName": "Generator, Oxygen, Portable",
+          "deviceClass": "2",
+          "regulationNumber": "868.5440"
+        },
+        {
+          "productCode": "BTR",
+          "deviceName": "Tube, Tracheal (W/Wo Connector)",
+          "deviceClass": "2",
+          "regulationNumber": "868.5730"
+        },
+        {
+          "productCode": "BZG",
+          "deviceName": "Spirometer, Diagnostic",
+          "deviceClass": "2",
+          "regulationNumber": "868.1840"
+        },
+        {
+          "productCode": "BTT",
+          "deviceName": "Humidifier, Respiratory Gas, (Direct Patient Interface)",
+          "deviceClass": "2",
+          "regulationNumber": "868.5450"
+        },
+        {
+          "productCode": "BTM",
+          "deviceName": "Ventilator, Emergency, Manual (Resuscitator)",
+          "deviceClass": "2",
+          "regulationNumber": "868.5915"
+        },
+        {
+          "productCode": "CAH",
+          "deviceName": "Filter, Bacterial, Breathing-Circuit",
+          "deviceClass": "2",
+          "regulationNumber": "868.5260"
+        },
+        {
+          "productCode": "CAC",
+          "deviceName": "Apparatus, Autotransfusion",
+          "deviceClass": "2",
+          "regulationNumber": "868.5830"
+        },
+        {
+          "productCode": "BSZ",
+          "deviceName": "Gas-Machine, Anesthesia",
+          "deviceClass": "2",
+          "regulationNumber": "868.5160"
+        }
+      ]
+    },
+    {
+      "slug": "neurology",
+      "name": "Neurology",
+      "cfrPart": "21 CFR Part 882",
+      "totalCodes": 229,
+      "class1Count": 36,
+      "class2Count": 181,
+      "class3Count": 11,
+      "gmpExemptCount": 4,
+      "exempt510kCount": 38,
+      "implantCount": 34,
+      "lifeSustainCount": 4,
+      "topCodes": [
+        {
+          "productCode": "GZJ",
+          "deviceName": "Stimulator, Nerve, Transcutaneous, For Pain Relief",
+          "deviceClass": "2",
+          "regulationNumber": "882.5890"
+        },
+        {
+          "productCode": "OLO",
+          "deviceName": "Orthopedic Stereotaxic Instrument",
+          "deviceClass": "2",
+          "regulationNumber": "882.4560"
+        },
+        {
+          "productCode": "GXY",
+          "deviceName": "Electrode, Cutaneous",
+          "deviceClass": "2",
+          "regulationNumber": "882.1320"
+        },
+        {
+          "productCode": "HAW",
+          "deviceName": "Neurological Stereotaxic Instrument",
+          "deviceClass": "2",
+          "regulationNumber": "882.4560"
+        },
+        {
+          "productCode": "JXG",
+          "deviceName": "Shunt, Central Nervous System And Components",
+          "deviceClass": "2",
+          "regulationNumber": "882.5550"
+        },
+        {
+          "productCode": "NUH",
+          "deviceName": "Stimulator, Nerve, Transcutaneous, Over-The-Counter",
+          "deviceClass": "2",
+          "regulationNumber": "882.5890"
+        },
+        {
+          "productCode": "GWQ",
+          "deviceName": "Full-Montage Standard Electroencephalograph",
+          "deviceClass": "2",
+          "regulationNumber": "882.1400"
+        },
+        {
+          "productCode": "HCG",
+          "deviceName": "Device, Neurovascular Embolization",
+          "deviceClass": "2",
+          "regulationNumber": "882.5950"
+        },
+        {
+          "productCode": "HCC",
+          "deviceName": "Device, Biofeedback",
+          "deviceClass": "2",
+          "regulationNumber": "882.5050"
+        },
+        {
+          "productCode": "GWF",
+          "deviceName": "Stimulator, Electrical, Evoked Response",
+          "deviceClass": "2",
+          "regulationNumber": "882.1870"
+        },
+        {
+          "productCode": "GZB",
+          "deviceName": "Stimulator, Spinal-Cord, Implanted (Pain Relief)",
+          "deviceClass": "2",
+          "regulationNumber": "882.5880"
+        },
+        {
+          "productCode": "GWM",
+          "deviceName": "Device, Monitoring, Intracranial Pressure",
+          "deviceClass": "2",
+          "regulationNumber": "882.1620"
+        }
+      ]
+    },
+    {
+      "slug": "physical-medicine",
+      "name": "Physical Medicine",
+      "cfrPart": "21 CFR Part 890",
+      "totalCodes": 220,
+      "class1Count": 145,
+      "class2Count": 72,
+      "class3Count": 3,
+      "gmpExemptCount": 94,
+      "exempt510kCount": 168,
+      "implantCount": 0,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "ITI",
+          "deviceName": "Wheelchair, Powered",
+          "deviceClass": "2",
+          "regulationNumber": "890.3860"
+        },
+        {
+          "productCode": "IPF",
+          "deviceName": "Stimulator, Muscle, Powered",
+          "deviceClass": "2",
+          "regulationNumber": "890.5850"
+        },
+        {
+          "productCode": "IOR",
+          "deviceName": "Wheelchair, Mechanical",
+          "deviceClass": "1",
+          "regulationNumber": "890.3850"
+        },
+        {
+          "productCode": "INI",
+          "deviceName": "Vehicle, Motorized 3-Wheeled",
+          "deviceClass": "2",
+          "regulationNumber": "890.3800"
+        },
+        {
+          "productCode": "ILY",
+          "deviceName": "Lamp, Infrared, Therapeutic Heating",
+          "deviceClass": "2",
+          "regulationNumber": "890.5500"
+        },
+        {
+          "productCode": "NGX",
+          "deviceName": "Stimulator, Muscle, Powered, For Muscle Conditioning",
+          "deviceClass": "2",
+          "regulationNumber": "890.5850"
+        },
+        {
+          "productCode": "BXB",
+          "deviceName": "Exerciser, Powered",
+          "deviceClass": "1",
+          "regulationNumber": "890.5380"
+        },
+        {
+          "productCode": "IRP",
+          "deviceName": "Massager, Powered Inflatable Tube",
+          "deviceClass": "2",
+          "regulationNumber": "890.5650"
+        },
+        {
+          "productCode": "OAP",
+          "deviceName": "Laser, Comb, Hair",
+          "deviceClass": "2",
+          "regulationNumber": "890.5500"
+        },
+        {
+          "productCode": "INQ",
+          "deviceName": "Table, Powered",
+          "deviceClass": "1",
+          "regulationNumber": "890.3760"
+        },
+        {
+          "productCode": "ISA",
+          "deviceName": "Massager, Therapeutic, Electric",
+          "deviceClass": "1",
+          "regulationNumber": "890.5660"
+        },
+        {
+          "productCode": "ILO",
+          "deviceName": "Pack, Hot Or Cold, Water Circulating",
+          "deviceClass": "2",
+          "regulationNumber": "890.5720"
+        }
+      ]
+    },
+    {
+      "slug": "radiology",
+      "name": "Radiology",
+      "cfrPart": "21 CFR Part 892",
+      "totalCodes": 200,
+      "class1Count": 52,
+      "class2Count": 147,
+      "class3Count": 1,
+      "gmpExemptCount": 6,
+      "exempt510kCount": 82,
+      "implantCount": 4,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "LLZ",
+          "deviceName": "System, Image Processing, Radiological",
+          "deviceClass": "2",
+          "regulationNumber": "892.2050"
+        },
+        {
+          "productCode": "IYN",
+          "deviceName": "System, Imaging, Pulsed Doppler, Ultrasonic",
+          "deviceClass": "2",
+          "regulationNumber": "892.1550"
+        },
+        {
+          "productCode": "LNH",
+          "deviceName": "System, Nuclear Magnetic Resonance Imaging",
+          "deviceClass": "2",
+          "regulationNumber": "892.1000"
+        },
+        {
+          "productCode": "IYO",
+          "deviceName": "System, Imaging, Pulsed Echo, Ultrasonic",
+          "deviceClass": "2",
+          "regulationNumber": "892.1560"
+        },
+        {
+          "productCode": "JAK",
+          "deviceName": "System, X-Ray, Tomography, Computed",
+          "deviceClass": "2",
+          "regulationNumber": "892.1750"
+        },
+        {
+          "productCode": "IYE",
+          "deviceName": "Accelerator, Linear, Medical",
+          "deviceClass": "2",
+          "regulationNumber": "892.5050"
+        },
+        {
+          "productCode": "MOS",
+          "deviceName": "Coil, Magnetic Resonance, Specialty",
+          "deviceClass": "2",
+          "regulationNumber": "892.1000"
+        },
+        {
+          "productCode": "KPS",
+          "deviceName": "System, Tomography, Computed, Emission",
+          "deviceClass": "2",
+          "regulationNumber": "892.1200"
+        },
+        {
+          "productCode": "MQB",
+          "deviceName": "Solid State X-Ray Imager (Flat Panel/Digital Imager)",
+          "deviceClass": "2",
+          "regulationNumber": "892.1680"
+        },
+        {
+          "productCode": "ITX",
+          "deviceName": "Transducer, Ultrasonic, Diagnostic",
+          "deviceClass": "2",
+          "regulationNumber": "892.1570"
+        },
+        {
+          "productCode": "KPR",
+          "deviceName": "System, X-Ray, Stationary",
+          "deviceClass": "2",
+          "regulationNumber": "892.1680"
+        },
+        {
+          "productCode": "QIH",
+          "deviceName": "Automated Radiological Image Processing Software",
+          "deviceClass": "2",
+          "regulationNumber": "892.2050"
+        }
+      ]
+    },
+    {
+      "slug": "pathology",
+      "name": "Pathology",
+      "cfrPart": "21 CFR Part 864",
+      "totalCodes": 132,
+      "class1Count": 113,
+      "class2Count": 19,
+      "class3Count": 0,
+      "gmpExemptCount": 89,
+      "exempt510kCount": 109,
+      "implantCount": 0,
+      "lifeSustainCount": 0,
+      "topCodes": [
+        {
+          "productCode": "FMH",
+          "deviceName": "Container, Specimen, Sterile",
+          "deviceClass": "1",
+          "regulationNumber": "864.3250"
+        },
+        {
+          "productCode": "PSY",
+          "deviceName": "Whole Slide Imaging System",
+          "deviceClass": "2",
+          "regulationNumber": "864.3700"
+        },
+        {
+          "productCode": "KPA",
+          "deviceName": "Slide Stainer, Automated",
+          "deviceClass": "1",
+          "regulationNumber": "864.3800"
+        },
+        {
+          "productCode": "PPM",
+          "deviceName": "General Purpose Reagent",
+          "deviceClass": "1",
+          "regulationNumber": "864.4010"
+        },
+        {
+          "productCode": "IFP",
+          "deviceName": "Formalin, Neutral Buffered",
+          "deviceClass": "1",
+          "regulationNumber": "864.4010"
+        },
+        {
+          "productCode": "KEM",
+          "deviceName": "Agent, Clearing",
+          "deviceClass": "1",
+          "regulationNumber": "864.4010"
+        },
+        {
+          "productCode": "QKQ",
+          "deviceName": "Digital Pathology Image Viewing And Management Software",
+          "deviceClass": "2",
+          "regulationNumber": "864.3700"
+        },
+        {
+          "productCode": "IEO",
+          "deviceName": "Processor, Tissue, Automated",
+          "deviceClass": "1",
+          "regulationNumber": "864.3875"
+        },
+        {
+          "productCode": "KDT",
+          "deviceName": "Container, Specimen Mailer And Storage, Sterile",
+          "deviceClass": "1",
+          "regulationNumber": "864.3250"
+        },
+        {
+          "productCode": "KEO",
+          "deviceName": "Formulations, Paraffin, All",
+          "deviceClass": "1",
+          "regulationNumber": "864.4010"
+        },
+        {
+          "productCode": "IBJ",
+          "deviceName": "Light, Microscope",
+          "deviceClass": "1",
+          "regulationNumber": "864.3600"
+        },
+        {
+          "productCode": "PZM",
+          "deviceName": "Next Generation Sequencing Based Tumor Profiling Test",
+          "deviceClass": "2",
+          "regulationNumber": "866.6080"
+        }
+      ]
+    }
+  ],
+  "featuredCodes": [
+    {
+      "productCode": "GEX",
+      "slug": "gex",
+      "deviceName": "Powered Laser Surgical Instrument",
+      "medicalSpecialty": "General, Plastic Surgery",
+      "panelSlug": "general-plastic-surgery",
+      "deviceClass": "2",
+      "regulationNumber": "878.4810",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "A laser (light amplification by stimulated emission of radiation) based device having coherence, collimated and typically monochromatic radiation. Typically indicated to to cut, destroy, remove or coagulate tissue, generally soft tissue, for general surgical purpose in medical specialties of general and plastic surgery, dermatology/aesthe",
+      "kNumberCount": 2898,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K020835",
+        "K011828",
+        "K083889",
+        "K123293",
+        "K924644",
+        "K130164"
+      ]
+    },
+    {
+      "productCode": "GEI",
+      "slug": "gei",
+      "deviceName": "Electrosurgical, Cutting & Coagulation & Accessories",
+      "medicalSpecialty": "General, Plastic Surgery",
+      "panelSlug": "general-plastic-surgery",
+      "deviceClass": "2",
+      "regulationNumber": "878.4400",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "Validated reprocessing instructions and reprocessing validation data for this device type must be included in a 510(k) submission if the device is reusable and has specific design features (please refer to Table 2 of 82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+      "kNumberCount": 2324,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K061635",
+        "K003587",
+        "K102372",
+        "K193355",
+        "K972269",
+        "K822069"
+      ]
+    },
+    {
+      "productCode": "LLZ",
+      "slug": "llz",
+      "deviceName": "System, Image Processing, Radiological",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.2050",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 2299,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K133663",
+        "K974086",
+        "K082483",
+        "K953095",
+        "K150420",
+        "K221870"
+      ]
+    },
+    {
+      "productCode": "LYY",
+      "slug": "lyy",
+      "deviceName": "Latex Patient Examination Glove",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "1",
+      "regulationNumber": "880.6250",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "A latex patient examination glove is a disposable device made of natural rubber latex that may or may not bear a trace amount of residual powder, and is intended to be worn on the hand for medical purposes to provide a barrier against potentially infectious materials and other contaminants.",
+      "kNumberCount": 1954,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K912503",
+        "K892998",
+        "K946056",
+        "K924633",
+        "K981774",
+        "K935980"
+      ]
+    },
+    {
+      "productCode": "DZE",
+      "slug": "dze",
+      "deviceName": "Implant, Endosseous, Root-Form",
+      "medicalSpecialty": "Dental",
+      "panelSlug": "dental",
+      "deviceClass": "2",
+      "regulationNumber": "872.3640",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 1550,
+      "pmaCount": 2,
+      "recentKNumbers": [
+        "K042429",
+        "K962753",
+        "K926501",
+        "K941608",
+        "K955428",
+        "K112795"
+      ]
+    },
+    {
+      "productCode": "GCJ",
+      "slug": "gcj",
+      "deviceName": "Laparoscope, General & Plastic Surgery",
+      "medicalSpecialty": "Gastroenterology, Urology",
+      "panelSlug": "gastroenterology-urology",
+      "deviceClass": "2",
+      "regulationNumber": "876.1500",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Validated reprocessing instructions and reprocessing validation data for this device type must be included in a 510(k) submission if the device is reusable and has specific design features (please refer to Table 2 of 82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+      "kNumberCount": 1432,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K973943",
+        "K922797",
+        "K933497",
+        "K023095",
+        "K912159",
+        "K912343"
+      ]
+    },
+    {
+      "productCode": "ESD",
+      "slug": "esd",
+      "deviceName": "Hearing Aid, Air-Conduction, Prescription",
+      "medicalSpecialty": "Ear, Nose, Throat",
+      "panelSlug": "ear-nose-throat",
+      "deviceClass": "1",
+      "regulationNumber": "874.3300",
+      "submissionType": "510(k) Exempt",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "An air-conduction hearing aid is a wearable sound amplifying device intended to compensate for impaired hearing that conducts sound to the ear through the air. This is a prescription hearing aid.",
+      "kNumberCount": 1367,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K946323",
+        "K830960",
+        "K904730",
+        "K952450",
+        "K792198",
+        "K853781"
+      ]
+    },
+    {
+      "productCode": "HRS",
+      "slug": "hrs",
+      "deviceName": "Plate, Fixation, Bone",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3030",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 1336,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K152976",
+        "K153379",
+        "K071715",
+        "K231257",
+        "K112923",
+        "K140357"
+      ]
+    },
+    {
+      "productCode": "DXN",
+      "slug": "dxn",
+      "deviceName": "System, Measurement, Blood-Pressure, Non-Invasive",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.1130",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 1228,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K073630",
+        "K122443",
+        "K843009",
+        "K091414",
+        "K133383",
+        "K260273"
+      ]
+    },
+    {
+      "productCode": "IYN",
+      "slug": "iyn",
+      "deviceName": "System, Imaging, Pulsed Doppler, Ultrasonic",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.1550",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 1191,
+      "pmaCount": 1,
+      "recentKNumbers": [
+        "K140639",
+        "K192903",
+        "K203391",
+        "K050034",
+        "K251169",
+        "K250543"
+      ]
+    },
+    {
+      "productCode": "LZA",
+      "slug": "lza",
+      "deviceName": "Polymer Patient Examination Glove",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "1",
+      "regulationNumber": "880.6250",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "A nitrile (or polymer) patient examination glove is a disposable device made of nitrile rubber or synthetic polymers that may or may not bear a trace amount of residual powder, and is intended to be worn on the hand for medical purposes to provide a barrier against potentially infectious materials and other contaminants.",
+      "kNumberCount": 1187,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K211860",
+        "K233405",
+        "K092072",
+        "K972195",
+        "K122453",
+        "K122363"
+      ]
+    },
+    {
+      "productCode": "FPA",
+      "slug": "fpa",
+      "deviceName": "Set, Administration, Intravascular",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "2",
+      "regulationNumber": "880.5440",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 1178,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K861520",
+        "K061115",
+        "K954123",
+        "K143234",
+        "K991985",
+        "K843463"
+      ]
+    },
+    {
+      "productCode": "LNH",
+      "slug": "lnh",
+      "deviceName": "System, Nuclear Magnetic Resonance Imaging",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.1000",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 1111,
+      "pmaCount": 11,
+      "recentKNumbers": [
+        "K983110",
+        "K893750",
+        "K982157",
+        "K190138",
+        "K091444",
+        "K920098"
+      ]
+    },
+    {
+      "productCode": "HWC",
+      "slug": "hwc",
+      "deviceName": "Screw, Fixation, Bone",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3040",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 1071,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K042078",
+        "K263116",
+        "K180348",
+        "K021932",
+        "K915187",
+        "K183628"
+      ]
+    },
+    {
+      "productCode": "EBF",
+      "slug": "ebf",
+      "deviceName": "Material, Tooth Shade, Resin",
+      "medicalSpecialty": "Dental",
+      "panelSlug": "dental",
+      "deviceClass": "2",
+      "regulationNumber": "872.3690",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 937,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K970246",
+        "K171772",
+        "K100083",
+        "K894890",
+        "K023002",
+        "K210045"
+      ]
+    },
+    {
+      "productCode": "JWH",
+      "slug": "jwh",
+      "deviceName": "Prosthesis, Knee, Patellofemorotibial, Semi-Constrained, Cemented, Polymer/Metal/Polymer",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3560",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 925,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K041106",
+        "K142069",
+        "K920426",
+        "K243991",
+        "K973164",
+        "K961483"
+      ]
+    },
+    {
+      "productCode": "NKB",
+      "slug": "nkb",
+      "deviceName": "Thoracolumbosacral Pedicle Screw System",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3070",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Intended to provide immobilization and stabilization of spinal segments in thoracic, lumbar, and sacral spine as an adjunct to fusion.",
+      "kNumberCount": 917,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K201427",
+        "K180153",
+        "K091797",
+        "K150184",
+        "K203023",
+        "K120270"
+      ]
+    },
+    {
+      "productCode": "MAX",
+      "slug": "max",
+      "deviceName": "Intervertebral Fusion Device With Bone Graft, Lumbar",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3080",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Intended to stabilize spinal segment to promote fusion in order to restrict motion and decrease pain using bone graft.",
+      "kNumberCount": 901,
+      "pmaCount": 6,
+      "recentKNumbers": [
+        "K120024",
+        "K170890",
+        "K201024",
+        "K130630",
+        "K162431",
+        "K103814"
+      ]
+    },
+    {
+      "productCode": "IYO",
+      "slug": "iyo",
+      "deviceName": "System, Imaging, Pulsed Echo, Ultrasonic",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.1560",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 898,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K002085",
+        "K930964",
+        "K950330",
+        "K171594",
+        "K790023",
+        "K890173"
+      ]
+    },
+    {
+      "productCode": "DQY",
+      "slug": "dqy",
+      "deviceName": "Catheter, Percutaneous",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.1250",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 897,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K070126",
+        "K042624",
+        "K911527",
+        "K944537",
+        "K121611",
+        "K143459"
+      ]
+    },
+    {
+      "productCode": "FRN",
+      "slug": "frn",
+      "deviceName": "Pump, Infusion",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "2",
+      "regulationNumber": "880.5725",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 850,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K882107",
+        "K870444",
+        "K851447",
+        "K910919",
+        "K040061",
+        "K865051"
+      ]
+    },
+    {
+      "productCode": "JAK",
+      "slug": "jak",
+      "deviceName": "System, X-Ray, Tomography, Computed",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.1750",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 829,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K080624",
+        "K163284",
+        "K242811",
+        "K914305",
+        "K231631",
+        "K232136"
+      ]
+    },
+    {
+      "productCode": "LYZ",
+      "slug": "lyz",
+      "deviceName": "Vinyl Patient Examination Glove",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "1",
+      "regulationNumber": "880.6250",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "A vinyl patient examination glove is a disposable device made of poly(vinyl chloride) that may or may not bear a trace amount of residual powder, and is intended to be worn on the hand for medical purposes to provide a barrier against potentially infectious materials and other contaminants.",
+      "kNumberCount": 799,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K100337",
+        "K063471",
+        "K040916",
+        "K091421",
+        "K891719",
+        "K022336"
+      ]
+    },
+    {
+      "productCode": "FLL",
+      "slug": "fll",
+      "deviceName": "Continuous Measurement Thermometer",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "2",
+      "regulationNumber": "880.2910",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "A continuous measurement thermometer is a clinical electronic thermometer indicated to measure the body or skin temperature of a person continuously or in specified intervals. Under this regulation, this product code represents non-exempt devices. For more information, see 90 FR 25889, available at https://www.govinfo.gov/content/pkg/FR-2",
+      "kNumberCount": 798,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K863646",
+        "K032434",
+        "K162083",
+        "K971994",
+        "K935466",
+        "K200159"
+      ]
+    },
+    {
+      "productCode": "DQX",
+      "slug": "dqx",
+      "deviceName": "Wire, Guide, Catheter",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.1330",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 770,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K061171",
+        "K010497",
+        "K982559",
+        "K914030",
+        "K100351",
+        "K112631"
+      ]
+    },
+    {
+      "productCode": "FMF",
+      "slug": "fmf",
+      "deviceName": "Syringe, Piston",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "2",
+      "regulationNumber": "880.5860",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 752,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K922041",
+        "K913541",
+        "K001474",
+        "K771272",
+        "K201816",
+        "K042486"
+      ]
+    },
+    {
+      "productCode": "IYE",
+      "slug": "iye",
+      "deviceName": "Accelerator, Linear, Medical",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.5050",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 738,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K905007",
+        "K112613",
+        "K071360",
+        "K981313",
+        "K171837",
+        "K961208"
+      ]
+    },
+    {
+      "productCode": "DQA",
+      "slug": "dqa",
+      "deviceName": "Oximeter",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.2700",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 729,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K141362",
+        "K032537",
+        "K032971",
+        "K881307",
+        "K901066",
+        "K081572"
+      ]
+    },
+    {
+      "productCode": "NHA",
+      "slug": "nha",
+      "deviceName": "Abutment, Implant, Dental, Endosseous",
+      "medicalSpecialty": "Dental",
+      "panelSlug": "dental",
+      "deviceClass": "2",
+      "regulationNumber": "872.3630",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "To be used in conjunction with an endosseous dental implant fixture to aid in prosthetic rehabilitation.",
+      "kNumberCount": 716,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K200355",
+        "K231413",
+        "K150899",
+        "K061529",
+        "K120776",
+        "K221402"
+      ]
+    },
+    {
+      "productCode": "FRO",
+      "slug": "fro",
+      "deviceName": "Dressing, Wound, Drug",
+      "medicalSpecialty": "Unknown",
+      "panelSlug": "unknown",
+      "deviceClass": "U",
+      "regulationNumber": "",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 710,
+      "pmaCount": 1,
+      "recentKNumbers": [
+        "K892868",
+        "K080497",
+        "K082330",
+        "K963039",
+        "K190342",
+        "K033732"
+      ]
+    },
+    {
+      "productCode": "DYB",
+      "slug": "dyb",
+      "deviceName": "Introducer, Catheter",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.1340",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 707,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K102728",
+        "K042376",
+        "K042623",
+        "K103083",
+        "K082356",
+        "K955785"
+      ]
+    },
+    {
+      "productCode": "FMI",
+      "slug": "fmi",
+      "deviceName": "Needle, Hypodermic, Single Lumen",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "2",
+      "regulationNumber": "880.5570",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 696,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K946289",
+        "K080235",
+        "K051992",
+        "K011004",
+        "K082908",
+        "K943136"
+      ]
+    },
+    {
+      "productCode": "MBI",
+      "slug": "mbi",
+      "deviceName": "Fastener, Fixation, Nondegradable, Soft Tissue",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3040",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 609,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K111397",
+        "K120824",
+        "K061294",
+        "K253618",
+        "K193214",
+        "K123485"
+      ]
+    },
+    {
+      "productCode": "ITI",
+      "slug": "iti",
+      "deviceName": "Wheelchair, Powered",
+      "medicalSpecialty": "Physical Medicine",
+      "panelSlug": "physical-medicine",
+      "deviceClass": "2",
+      "regulationNumber": "890.3860",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "A powered wheelchair is a battery-operated device with wheels that is intended for medical purposes to provide mobility to persons restricted to a sitting position. FDA interprets mobility to persons restricted to a sitting position to mean the device type is intended to provide mobility to individuals who have mobility impairments and ",
+      "kNumberCount": 601,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K252428",
+        "K032441",
+        "K132856",
+        "K853649",
+        "K211574",
+        "K243110"
+      ]
+    },
+    {
+      "productCode": "DPS",
+      "slug": "dps",
+      "deviceName": "Electrocardiograph",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.2340",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 580,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K844470",
+        "K101115",
+        "K022152",
+        "K974351",
+        "K093339",
+        "K830666"
+      ]
+    },
+    {
+      "productCode": "LPL",
+      "slug": "lpl",
+      "deviceName": "Lenses, Soft Contact, Daily Wear",
+      "medicalSpecialty": "Ophthalmic",
+      "panelSlug": "ophthalmic",
+      "deviceClass": "2",
+      "regulationNumber": "886.5925",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 490,
+      "pmaCount": 52,
+      "recentKNumbers": [
+        "K180004",
+        "K181050",
+        "K953199",
+        "K961606",
+        "K983053",
+        "K942214"
+      ]
+    },
+    {
+      "productCode": "HSB",
+      "slug": "hsb",
+      "deviceName": "Rod, Fixation, Intramedullary And Accessories",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3020",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 534,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K131365",
+        "K993670",
+        "K010801",
+        "K163014",
+        "K181184",
+        "K172189"
+      ]
+    },
+    {
+      "productCode": "NBW",
+      "slug": "nbw",
+      "deviceName": "System, Test, Blood Glucose, Over The Counter",
+      "medicalSpecialty": "Clinical Chemistry",
+      "panelSlug": "clinical-chemistry",
+      "deviceClass": "2",
+      "regulationNumber": "862.1345",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 515,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K223722",
+        "K062347",
+        "K093475",
+        "K091168",
+        "K083628",
+        "K132086"
+      ]
+    },
+    {
+      "productCode": "CBK",
+      "slug": "cbk",
+      "deviceName": "Ventilator, Continuous, Facility Use",
+      "medicalSpecialty": "Anesthesiology",
+      "panelSlug": "anesthesiology",
+      "deviceClass": "2",
+      "regulationNumber": "868.5895",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": true,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 506,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K983981",
+        "K813254",
+        "K791713",
+        "K882764",
+        "K181170",
+        "K081521"
+      ]
+    },
+    {
+      "productCode": "MQV",
+      "slug": "mqv",
+      "deviceName": "Filler, Bone Void, Calcium Compound",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3045",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 494,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K103173",
+        "K060728",
+        "K200640",
+        "K043347",
+        "K250346",
+        "K200064"
+      ]
+    },
+    {
+      "productCode": "EIH",
+      "slug": "eih",
+      "deviceName": "Powder, Porcelain",
+      "medicalSpecialty": "Dental",
+      "panelSlug": "dental",
+      "deviceClass": "2",
+      "regulationNumber": "872.6660",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 492,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K212548",
+        "K993249",
+        "K232952",
+        "K982377",
+        "K070045",
+        "K000680"
+      ]
+    },
+    {
+      "productCode": "BZD",
+      "slug": "bzd",
+      "deviceName": "Ventilator, Non-Continuous (Respirator)",
+      "medicalSpecialty": "Anesthesiology",
+      "panelSlug": "anesthesiology",
+      "deviceClass": "2",
+      "regulationNumber": "868.5905",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 465,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K013909",
+        "K963761",
+        "K150639",
+        "K110008",
+        "K920699",
+        "K081029"
+      ]
+    },
+    {
+      "productCode": "OLO",
+      "slug": "olo",
+      "deviceName": "Orthopedic Stereotaxic Instrument",
+      "medicalSpecialty": "Neurology",
+      "panelSlug": "neurology",
+      "deviceClass": "2",
+      "regulationNumber": "882.4560",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Stereotaxic guidance during orthopedic surgery procedures. Indicated for Orthopedic joint or spine surgery. Neurological stereotaxic instruments are classified under product code HAW.",
+      "kNumberCount": 447,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K141989",
+        "K131130",
+        "K143597",
+        "K251971",
+        "K213546",
+        "K221928"
+      ]
+    },
+    {
+      "productCode": "DQK",
+      "slug": "dqk",
+      "deviceName": "Computer, Diagnostic, Programmable",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.1425",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 444,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K834567",
+        "K212490",
+        "K242016",
+        "K072502",
+        "K920295",
+        "K233943"
+      ]
+    },
+    {
+      "productCode": "INI",
+      "slug": "ini",
+      "deviceName": "Vehicle, Motorized 3-Wheeled",
+      "medicalSpecialty": "Physical Medicine",
+      "panelSlug": "physical-medicine",
+      "deviceClass": "2",
+      "regulationNumber": "890.3800",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 355,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K253257",
+        "K000354",
+        "K092154",
+        "K070817",
+        "K872518",
+        "K260237"
+      ]
+    },
+    {
+      "productCode": "ODP",
+      "slug": "odp",
+      "deviceName": "Intervertebral Fusion Device With Bone Graft, Cervical",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3080",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Intended to stabilize cervical spinal segment to promote fusion in order to restrict motion and decrease pain using bone graft.",
+      "kNumberCount": 354,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K220696",
+        "K260840",
+        "K083637",
+        "K120603",
+        "K162496",
+        "K252686"
+      ]
+    },
+    {
+      "productCode": "QIH",
+      "slug": "qih",
+      "deviceName": "Automated Radiological Image Processing Software",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.2050",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "To provide automated radiological image processing and analysis tools. Software implementing artificial intelligence including nonadaptive machine learning algorithms trained with clinical and/or artificial data. In these devices, the algorithm training data typically impacts device performance. Adaptive AI algorithms are not within scope",
+      "kNumberCount": 341,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K213706",
+        "K253172",
+        "K233822",
+        "K212690",
+        "K230045",
+        "K241561"
+      ]
+    },
+    {
+      "productCode": "OWB",
+      "slug": "owb",
+      "deviceName": "Interventional Fluoroscopic X-Ray System",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.1650",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "Interventional fluoroscopy",
+      "kNumberCount": 325,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K123226",
+        "K043076",
+        "K172307",
+        "K203551",
+        "K133278",
+        "K181804"
+      ]
+    },
+    {
+      "productCode": "MWI",
+      "slug": "mwi",
+      "deviceName": "Monitor, Physiological, Patient (Without Arrhythmia Detection Or Alarms)",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.2300",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 310,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K980688",
+        "K033378",
+        "K142840",
+        "K132038",
+        "K211754",
+        "K060756"
+      ]
+    },
+    {
+      "productCode": "JAA",
+      "slug": "jaa",
+      "deviceName": "System, X-Ray, Fluoroscopic, Image-Intensified",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.1650",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 300,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K232910",
+        "K954945",
+        "K914446",
+        "K962606",
+        "K133553",
+        "K050692"
+      ]
+    },
+    {
+      "productCode": "HGX",
+      "slug": "hgx",
+      "deviceName": "Pump, Breast, Powered",
+      "medicalSpecialty": "Obstetrics/Gynecology",
+      "panelSlug": "obstetrics-gynecology",
+      "deviceClass": "2",
+      "regulationNumber": "884.5160",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 256,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K180075",
+        "K150923",
+        "K092770",
+        "K250350",
+        "K020375",
+        "K163183"
+      ]
+    },
+    {
+      "productCode": "EOQ",
+      "slug": "eoq",
+      "deviceName": "Bronchoscope (Flexible Or Rigid)",
+      "medicalSpecialty": "Ear, Nose, Throat",
+      "panelSlug": "ear-nose-throat",
+      "deviceClass": "2",
+      "regulationNumber": "874.4680",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "A bronchoscope (flexible or rigid) and accessories is a tubular endoscopic device with any of a group of accessory devices which attach to the bronchoscope and is intended to examine or treat the larynx and tracheobronchial tree. If the device is reprocessed, reprocessing validation data for this device type must be included in a 510(k) s",
+      "kNumberCount": 245,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K200702",
+        "K240135",
+        "K222861",
+        "K211030",
+        "K962555",
+        "K962380"
+      ]
+    },
+    {
+      "productCode": "JDR",
+      "slug": "jdr",
+      "deviceName": "Staple, Fixation, Bone",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3030",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 234,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K060746",
+        "K924034",
+        "K962793",
+        "K943548",
+        "K001354",
+        "K171473"
+      ]
+    },
+    {
+      "productCode": "NUH",
+      "slug": "nuh",
+      "deviceName": "Stimulator, Nerve, Transcutaneous, Over-The-Counter",
+      "medicalSpecialty": "Neurology",
+      "panelSlug": "neurology",
+      "deviceClass": "2",
+      "regulationNumber": "882.5890",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "TEMPORARY RELIEF OF PAIN DUE TO SORE/ACHING MUSCLES",
+      "kNumberCount": 232,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K131290",
+        "K182871",
+        "K230163",
+        "K062532",
+        "K162392",
+        "K182203"
+      ]
+    },
+    {
+      "productCode": "JJE",
+      "slug": "jje",
+      "deviceName": "Analyzer, Chemistry (Photometric, Discrete), For Clinical Use",
+      "medicalSpecialty": "Clinical Chemistry",
+      "panelSlug": "clinical-chemistry",
+      "deviceClass": "1",
+      "regulationNumber": "862.2160",
+      "submissionType": "510(k) Exempt",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 208,
+      "pmaCount": 1,
+      "recentKNumbers": [
+        "K882194",
+        "K840120",
+        "K863840",
+        "K883209",
+        "K003721",
+        "K883533"
+      ]
+    },
+    {
+      "productCode": "PHX",
+      "slug": "phx",
+      "deviceName": "Shoulder Prosthesis, Reverse Configuration",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3660",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Intended to be used to relieve pain and to replace the glenoid and humeral side of the shoulder joint in order to restore mobility in a grossly rotator cuff deficient joint with severe arthropathy or a previous joint replacement with a grossly rotator cuff deficient joint.",
+      "kNumberCount": 208,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K213117",
+        "K234105",
+        "K081059",
+        "K140904",
+        "K213459",
+        "K161742"
+      ]
+    },
+    {
+      "productCode": "KGN",
+      "slug": "kgn",
+      "deviceName": "Wound Dressing With Animal-Derived Material(S)",
+      "medicalSpecialty": "Unknown",
+      "panelSlug": "unknown",
+      "deviceClass": "U",
+      "regulationNumber": "",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 195,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K213573",
+        "K140510",
+        "K990086",
+        "K142712",
+        "K153754",
+        "K790496"
+      ]
+    },
+    {
+      "productCode": "DRG",
+      "slug": "drg",
+      "deviceName": "Transmitters And Receivers, Physiological Signal, Radiofrequency",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.2910",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 193,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K213233",
+        "K945037",
+        "K072698",
+        "K261552",
+        "K940009",
+        "K130821"
+      ]
+    },
+    {
+      "productCode": "OHS",
+      "slug": "ohs",
+      "deviceName": "Light Based Over The Counter Wrinkle Reduction",
+      "medicalSpecialty": "General, Plastic Surgery",
+      "panelSlug": "general-plastic-surgery",
+      "deviceClass": "2",
+      "regulationNumber": "878.4810",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Use of light based treatment to reduce wrinkles on the body in general or specific anatomical locations depending on the information provided.",
+      "kNumberCount": 171,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K253833",
+        "K222377",
+        "K221946",
+        "K232795",
+        "K200983",
+        "K162784"
+      ]
+    },
+    {
+      "productCode": "OHT",
+      "slug": "oht",
+      "deviceName": "Light Based Over-The-Counter Hair Removal",
+      "medicalSpecialty": "General, Plastic Surgery",
+      "panelSlug": "general-plastic-surgery",
+      "deviceClass": "2",
+      "regulationNumber": "878.4810",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Over-the-counter device uses thermal energy to kill hair follicles for hair removal.",
+      "kNumberCount": 169,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K221553",
+        "K252209",
+        "K213692",
+        "K243017",
+        "K243036",
+        "K232932"
+      ]
+    },
+    {
+      "productCode": "IRP",
+      "slug": "irp",
+      "deviceName": "Massager, Powered Inflatable Tube",
+      "medicalSpecialty": "Physical Medicine",
+      "panelSlug": "physical-medicine",
+      "deviceClass": "2",
+      "regulationNumber": "890.5650",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 158,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K780710",
+        "K100656",
+        "K190493",
+        "K202395",
+        "K260529",
+        "K262812"
+      ]
+    },
+    {
+      "productCode": "QEW",
+      "slug": "qew",
+      "deviceName": "Peripheral Mechanical Thrombectomy With Aspiration",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.5150",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "To mechanically disrupt thrombus and/or debris prior to removal from the peripheral vasculature through aspiration.",
+      "kNumberCount": 146,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K233909",
+        "K231022",
+        "K161506",
+        "K991093",
+        "K180466",
+        "K193244"
+      ]
+    },
+    {
+      "productCode": "OUR",
+      "slug": "our",
+      "deviceName": "Sacroiliac Joint Fixation",
+      "medicalSpecialty": "Orthopedic",
+      "panelSlug": "orthopedic",
+      "deviceClass": "2",
+      "regulationNumber": "888.3040",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "sacroiliac joint fusion",
+      "kNumberCount": 135,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K201538",
+        "K222774",
+        "K190580",
+        "K242414",
+        "K141049",
+        "K183342"
+      ]
+    },
+    {
+      "productCode": "FGB",
+      "slug": "fgb",
+      "deviceName": "Ureteroscope And Accessories, Flexible/Rigid",
+      "medicalSpecialty": "Gastroenterology, Urology",
+      "panelSlug": "gastroenterology-urology",
+      "deviceClass": "2",
+      "regulationNumber": "876.1500",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "To perform various diagnostic and therapeutic procedures within the urinary tract. For reusable, flexible endoscopes in this product code, validated reprocessing instructions and reprocessing validation data must be included in a 510(k) submission (82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+      "kNumberCount": 122,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K902773",
+        "K230475",
+        "K211347",
+        "K181977",
+        "K241945",
+        "K252468"
+      ]
+    },
+    {
+      "productCode": "NRY",
+      "slug": "nry",
+      "deviceName": "Catheter, Thrombus Retriever",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.1250",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "The device is intended to restore blood flow by removing thrombus/clots in patients experiencing ischemic stroke. The prior clearances in this category have been limited to simply identifying catheter placed in the peripheral, coronary, and neurovasculature. It is felt that this is a unique claim and should not be combined with previously",
+      "kNumberCount": 117,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K160641",
+        "K211697",
+        "K062046",
+        "K183464",
+        "K230429",
+        "K211476"
+      ]
+    },
+    {
+      "productCode": "QJP",
+      "slug": "qjp",
+      "deviceName": "Catheter, Percutaneous, Neurovasculature",
+      "medicalSpecialty": "Cardiovascular",
+      "panelSlug": "cardiovascular",
+      "deviceClass": "2",
+      "regulationNumber": "870.1250",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "To provide vascular access to the neurovasculature for interventional or diagnostic procedures",
+      "kNumberCount": 104,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K231218",
+        "K201518",
+        "K234074",
+        "K203723",
+        "K233982",
+        "K240711"
+      ]
+    },
+    {
+      "productCode": "QAS",
+      "slug": "qas",
+      "deviceName": "Radiological Computer-Assisted Triage And Notification Software",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.2080",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Radiological computer-assisted triage and notification software is an image processing device intended to aid in prioritization and triage of time sensitive patient detection and diagnosis based on the analysis of medical images acquired from radiological signal acquisition systems. The device identifies or prioritizes time sensitive imag",
+      "kNumberCount": 91,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K200873",
+        "K261085",
+        "K221716",
+        "K220499",
+        "K182177",
+        "K240291"
+      ]
+    },
+    {
+      "productCode": "NFO",
+      "slug": "nfo",
+      "deviceName": "Stimulator, Transcutaneous Electrical, Aesthetic Purposes",
+      "medicalSpecialty": "Neurology",
+      "panelSlug": "neurology",
+      "deviceClass": "2",
+      "regulationNumber": "882.5890",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": true,
+      "definition": "",
+      "kNumberCount": 84,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K191672",
+        "K250618",
+        "K113724",
+        "K251909",
+        "K102494",
+        "K201680"
+      ]
+    },
+    {
+      "productCode": "MYN",
+      "slug": "myn",
+      "deviceName": "Analyzer, Medical Image",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.2070",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "For information on the MYN device, please see: https://www.federalregister.gov/documents/2020/01/22/2020-00494/radiology-devices-reclassification-of-medical-image-analyzers",
+      "kNumberCount": 42,
+      "pmaCount": 11,
+      "recentKNumbers": [
+        "K221921",
+        "K210365",
+        "K223811",
+        "K223133",
+        "K241620",
+        "K243239"
+      ]
+    },
+    {
+      "productCode": "QDQ",
+      "slug": "qdq",
+      "deviceName": "Radiological Computer Assisted Detection/Diagnosis Software For Lesions Suspicious For Cancer",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.2090",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "A radiological computer assisted detection and diagnostic software for suspected lesions is an image processing device intended to aid in the detection, localization, and characterization of lesions suspicious for cancer on acquired medical images (e.g., mammography , MR, CT, ultrasound, radiography). The device detects, identifies and ch",
+      "kNumberCount": 41,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K221347",
+        "K260320",
+        "K203822",
+        "K182373",
+        "K220105",
+        "K263749"
+      ]
+    },
+    {
+      "productCode": "LWP",
+      "slug": "lwp",
+      "deviceName": "Implantable Pulse Generator, Pacemaker (Non-Crt)",
+      "medicalSpecialty": "Unknown",
+      "panelSlug": "unknown",
+      "deviceClass": "3",
+      "regulationNumber": "",
+      "submissionType": "PMA (Premarket Approval)",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": true,
+      "thirdPartyEligible": false,
+      "definition": "These devices treat bradycardia (slow heartbeats) with RA and/or RV pacing therapy as necessary.",
+      "kNumberCount": 0,
+      "pmaCount": 35,
+      "recentKNumbers": []
+    },
+    {
+      "productCode": "LWS",
+      "slug": "lws",
+      "deviceName": "Implantable Cardioverter Defibrillator (Non-Crt)",
+      "medicalSpecialty": "Unknown",
+      "panelSlug": "unknown",
+      "deviceClass": "3",
+      "regulationNumber": "",
+      "submissionType": "PMA (Premarket Approval)",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": true,
+      "thirdPartyEligible": false,
+      "definition": "These devices treat tachycardia (fast heartbeats) with RV defibrillation therapy as necessary.",
+      "kNumberCount": 0,
+      "pmaCount": 27,
+      "recentKNumbers": []
+    },
+    {
+      "productCode": "POK",
+      "slug": "pok",
+      "deviceName": "Computer-Assisted Diagnostic Software For Lesions Suspicious For Cancer",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.2060",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "Assist users in characterizing lesions identified on acquired medical images",
+      "kNumberCount": 24,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K251071",
+        "K243614",
+        "K253884",
+        "K190442",
+        "K221624",
+        "K241245"
+      ]
+    },
+    {
+      "productCode": "NIQ",
+      "slug": "niq",
+      "deviceName": "Coronary Drug-Eluting Stent",
+      "medicalSpecialty": "Unknown",
+      "panelSlug": "unknown",
+      "deviceClass": "3",
+      "regulationNumber": "",
+      "submissionType": "PMA (Premarket Approval)",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": true,
+      "thirdPartyEligible": false,
+      "definition": "Stent, coronary, drug-eluting -- a metal scaffold with a drug coating placed via a delivery catheter into the coronary artery or saphenous vein graft to maintain the lumen. The drug coating is intended to inhibit restenosis.",
+      "kNumberCount": 0,
+      "pmaCount": 16,
+      "recentKNumbers": []
+    },
+    {
+      "productCode": "QBS",
+      "slug": "qbs",
+      "deviceName": "Radiological Computer Assisted Detection/Diagnosis Software For Fracture",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.2090",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "A radiological computer assisted detection and diagnostic software for suspected fracture is an image processing device intended to aid in the detection, localization, and/or characterization of fracture on acquired medical images (e.g. radiography, MR, CT). The device detects, identifies and/or characterizes fracture based on features or",
+      "kNumberCount": 12,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K242171",
+        "K220164",
+        "K240845",
+        "K222176",
+        "K260378",
+        "K223491"
+      ]
+    },
+    {
+      "productCode": "QJU",
+      "slug": "qju",
+      "deviceName": "Image Acquisition And/Or Optimization Guided By Artificial Intelligence",
+      "medicalSpecialty": "Radiology",
+      "panelSlug": "radiology",
+      "deviceClass": "2",
+      "regulationNumber": "892.2100",
+      "submissionType": "510(k) Premarket Notification",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "A radiological acquisition and/or optimization guidance system is a device that is intended to aid in the acquisition and/or optimization of images and/or diagnostic signals. The device interfaces with the acquisition system, analyzes its output, and provides guidance and/or feedback to the operator for improving image and/or signal quali",
+      "kNumberCount": 10,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "DEN190040",
+        "K201992",
+        "K223347",
+        "K242807",
+        "K200755",
+        "K251416"
+      ]
+    },
+    {
+      "productCode": "LKK",
+      "slug": "lkk",
+      "deviceName": "Pump, Infusion, Implanted, Programmable",
+      "medicalSpecialty": "Unknown",
+      "panelSlug": "unknown",
+      "deviceClass": "3",
+      "regulationNumber": "",
+      "submissionType": "PMA (Premarket Approval)",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 0,
+      "pmaCount": 6,
+      "recentKNumbers": []
+    },
+    {
+      "productCode": "MRM",
+      "slug": "mrm",
+      "deviceName": "Defibrillator, Implantable, Dual-Chamber",
+      "medicalSpecialty": "Unknown",
+      "panelSlug": "unknown",
+      "deviceClass": "3",
+      "regulationNumber": "",
+      "submissionType": "PMA (Premarket Approval)",
+      "gmpExempt": false,
+      "implant": true,
+      "lifeSustain": true,
+      "thirdPartyEligible": false,
+      "definition": "",
+      "kNumberCount": 0,
+      "pmaCount": 3,
+      "recentKNumbers": []
+    },
+    {
+      "productCode": "OUG",
+      "slug": "oug",
+      "deviceName": "Medical Device Data System",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "1",
+      "regulationNumber": "880.6310",
+      "submissionType": "510(k) Exempt",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "A medical device data system (mdds) is a device that is intended to provide one or more of the following uses, without controlling or altering the functions or parameters of any connected medical devices: (i) the electronic transfer of medical device data; (ii) the electronic storage of medical device data; (iii) the electronic conversion",
+      "kNumberCount": 1,
+      "pmaCount": 0,
+      "recentKNumbers": [
+        "K122361"
+      ]
+    },
+    {
+      "productCode": "QMT",
+      "slug": "qmt",
+      "deviceName": "Prep Kit  Vaccine Injection",
+      "medicalSpecialty": "General Hospital",
+      "panelSlug": "general-hospital",
+      "deviceClass": "2",
+      "regulationNumber": "880.5570",
+      "submissionType": "HDE (Humanitarian Device Exemption)",
+      "gmpExempt": false,
+      "implant": false,
+      "lifeSustain": false,
+      "thirdPartyEligible": false,
+      "definition": "This product code has been established in accordance with the May 20, 1997, Guidance entitled, Convenience Kits Interim Regulatory Guidance, found at www.fda.gov/cdrh/ode/convkit.html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to m",
+      "kNumberCount": 0,
+      "pmaCount": 0,
+      "recentKNumbers": []
+    }
+  ]
+}

@@ -4,13 +4,15 @@
 [![FDA Guidance Docs](https://seal.run/api/badge?metric=fda-guidance)](https://seal.run/tools/fda-guidance)
 [![FDA 510(k) Predicates](https://seal.run/api/badge?metric=fda-510k)](https://seal.run/tools/fda-510k-explorer)
 [![FDA Drug Shortages](https://seal.run/api/badge?metric=fda-shortages)](https://seal.run/tools/fda-drug-shortages)
+[![FDA Orange Book](https://seal.run/api/badge?metric=fda-orange-book)](https://seal.run/tools/fda-orange-book)
+[![FDA Device Codes](https://seal.run/api/badge?metric=fda-device-class)](https://seal.run/tools/fda-device-classification)
 [![EU MDR 2017/745](https://seal.run/api/badge?metric=eu-mdr)](https://seal.run/tools/eu-mdr-classification)
 
-Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA inspection, guidance, 510(k) clearance, drug shortage, recall, warning letter, Section 503B outsourcing facility, EU MDR (2017/745), and EU GMP Annex 11 / Draft Annex 22 (AI) records — curated and verified by **[Seal](https://seal.run)**.
+Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA inspection, Orange Book patent/exclusivity, medical device classification, guidance, 510(k) clearance, drug shortage, recall, warning letter, Section 503B outsourcing facility, EU MDR (2017/745), and EU GMP Annex 11 / Draft Annex 22 (AI) records, curated and verified by **[Seal](https://seal.run)**.
 
-- **Live zero-auth Remote MCP Server (23 tools, v1.5.0):** `https://seal.run/api/mcp` ([`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) | Official MCP Registry: `io.github.opvia/seal-gxp`)
+- **Live zero-auth Remote MCP Server (25 tools, v1.6.0):** `https://seal.run/api/mcp` ([`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) | Official MCP Registry: `io.github.opvia/seal-gxp`)
 - **OpenAPI 3.1 spec:** `https://seal.run/openapi.json`
-- **All 43 free interactive GxP tools & 277+ Word/Excel templates:** [seal.run/tools](https://seal.run/tools)
+- **All 45 free interactive GxP tools & 284+ Word/Excel templates:** [seal.run/tools](https://seal.run/tools)
 - **Executive analysis:** [2026 State of FDA GxP Enforcement Report](https://seal.run/tools/fda-enforcement-report-2026)
 
 ---
@@ -19,6 +21,8 @@ Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA insp
 
 | Dataset | Formats | Records | Primary Source | Interactive Explorer |
 |---|---|---:|---|---|
+| **Official FDA Orange Book Patents, Exclusivities & Cliffs** | [`cliffs csv`](data/fda-orange-book-patent-cliff-2026-2032.csv) \| [`rlds csv`](data/fda-orange-book-featured-rlds.csv) \| [`json`](data/fda-orange-book-summary.json) | 48,990 approved products, 22,354 active patents, 2,408 exclusivities | U.S. FDA Orange Book (`EOBZIP_2026_10.zip`) | [FDA Orange Book Explorer](https://seal.run/tools/fda-orange-book) |
+| **Official FDA Medical Device Classification (21 CFR 862-892)** | [`panels csv`](data/fda-device-classification-panels.csv) \| [`codes csv`](data/fda-device-classification-featured-codes.csv) \| [`json`](data/fda-device-classification-summary.json) | 7,106 official product codes across 19 panels (Class I/II/III, 510(k) & QMSR exemptions) | openFDA Device Classification API (`api.fda.gov`) | [FDA Device Classification](https://seal.run/tools/fda-device-classification) |
 | **Official FDA GxP Guidance Documents** | [`csv`](data/fda-guidance-documents.csv) \| [`json`](data/fda-guidance-documents.json) | 1,851 active guidances (CDER, CBER, CDRH, OCP, OCE, OII) | FDA Search for Guidance Documents (`fda.gov`) | [FDA Guidance Library](https://seal.run/tools/fda-guidance) |
 | **FDA 510(k) Clearances, Panels & Review Times (2024–2026)** | [`panels csv`](data/fda-510k-specialty-panels-2024-2026.csv) \| [`codes csv`](data/fda-510k-top-50-product-codes-2024-2026.csv) \| [`json`](data/fda-510k-benchmarks-2024-2026.json) | 9,389 clearances across 19 panels & Top 50 product codes | openFDA Device 510(k) & Classification (`api.fda.gov`) | [FDA 510(k) Predicate Explorer](https://seal.run/tools/fda-510k-explorer) |
 | **Official FDA Drug Shortages & 503B Eligibility** | [`csv`](data/fda-drug-shortages.csv) \| [`json`](data/fda-drug-shortages.json) | 1,575 NDCs across 224 drugs (69 active, 52 sterile injectables) | openFDA Drug Shortages API (`api.fda.gov`) | [FDA Drug Shortages Tracker](https://seal.run/tools/fda-drug-shortages) |
@@ -58,7 +62,7 @@ shortages = pd.read_csv(
 print(shortages[shortages["status"] == "Current"][["generic_name", "is_sterile_injectable", "active_ndcs"]].head(10))
 ```
 
-### Query Live Over MCP (Zero Auth, 23 Tools)
+### Query Live Over MCP (Zero Auth, 25 Tools)
 ```bash
 claude mcp add --transport http seal-gxp https://seal.run/api/mcp
 ```
