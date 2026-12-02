@@ -1,0 +1,294 @@
+{
+  "source": "U.S. FDA Purple Book (Database of Licensed Biological Products)",
+  "sourceUrl": "https://purplebooksearch.fda.gov/downloads",
+  "releaseLabel": "October 2026",
+  "lastUpdated": "2026-10-01",
+  "totalProductRows": 2256,
+  "totalLicensedBlas": 757,
+  "biologics351aCount": 661,
+  "biosimilars351kCount": 96,
+  "interchangeableCount": 54,
+  "cderCount": 431,
+  "cberCount": 326,
+  "activeRefExclusivityCount": 29,
+  "activeOrphanExclusivityCount": 119,
+  "biosimilarGroupsCount": 22,
+  "exclusivityCliffs": [
+    {
+      "year": 2026,
+      "biologicCount": 2,
+      "orphanCount": 7,
+      "topBiologics": []
+    },
+    {
+      "year": 2027,
+      "biologicCount": 0,
+      "orphanCount": 13,
+      "topBiologics": []
+    },
+    {
+      "year": 2028,
+      "biologicCount": 0,
+      "orphanCount": 19,
+      "topBiologics": []
+    },
+    {
+      "year": 2029,
+      "biologicCount": 0,
+      "orphanCount": 16,
+      "topBiologics": []
+    },
+    {
+      "year": 2030,
+      "biologicCount": 0,
+      "orphanCount": 20,
+      "topBiologics": []
+    },
+    {
+      "year": 2031,
+      "biologicCount": 3,
+      "orphanCount": 34,
+      "topBiologics": [
+        {
+          "slug": "zolgensma-onasemnogene",
+          "proprietaryName": "Zolgensma",
+          "properName": "onasemnogene abeparvovec-xioi",
+          "applicant": "Novartis Gene Therapies, Inc.",
+          "expDate": "2031-11-24"
+        }
+      ]
+    },
+    {
+      "year": 2032,
+      "biologicCount": 1,
+      "orphanCount": 8,
+      "topBiologics": []
+    },
+    {
+      "year": 2033,
+      "biologicCount": 5,
+      "orphanCount": 2,
+      "topBiologics": [
+        {
+          "slug": "ryplazim-plasminogen",
+          "proprietaryName": "Ryplazim",
+          "properName": "plasminogen, human-tvmh",
+          "applicant": "Kedrion Biopharma Inc.",
+          "expDate": "2033-06-04"
+        },
+        {
+          "slug": "rethymic-allogeneic",
+          "proprietaryName": "Rethymic",
+          "properName": "allogeneic processed thymus tissue-agdc",
+          "applicant": "Sumitomo Pharma America, Inc.",
+          "expDate": "2033-10-08"
+        }
+      ]
+    },
+    {
+      "year": 2034,
+      "biologicCount": 6,
+      "orphanCount": 0,
+      "topBiologics": [
+        {
+          "slug": "adstiladrin-nadofaragene",
+          "proprietaryName": "Adstiladrin",
+          "properName": "nadofaragene firadenovec-vncg",
+          "applicant": "Ferring Pharmaceuticals A/S",
+          "expDate": "2034-12-16"
+        },
+        {
+          "slug": "zynteglo-betibeglogene",
+          "proprietaryName": "Zynteglo",
+          "properName": "betibeglogene autotemcel",
+          "applicant": "Genetix Biotherapeutics Inc.",
+          "expDate": "2034-08-17"
+        },
+        {
+          "slug": "rebyota-fecal",
+          "proprietaryName": "Rebyota",
+          "properName": "fecal microbiota, live-jslm",
+          "applicant": "Ferring Pharmaceuticals Inc.",
+          "expDate": "2034-11-30"
+        },
+        {
+          "slug": "carvykti-ciltacabtagene",
+          "proprietaryName": "Carvykti",
+          "properName": "ciltacabtagene autoleucel",
+          "applicant": "Janssen Biotech, Inc.",
+          "expDate": "2034-02-28"
+        },
+        {
+          "slug": "skysona-elivaldogene",
+          "proprietaryName": "Skysona",
+          "properName": "elivaldogene autotemcel",
+          "applicant": "Genetix Biotherapeutics Inc.",
+          "expDate": "2034-09-16"
+        },
+        {
+          "slug": "hemgenix-etranacogene",
+          "proprietaryName": "Hemgenix",
+          "properName": "etranacogene dezaparvovec-drlb",
+          "applicant": "CSL Behring LLC",
+          "expDate": "2034-11-22"
+        }
+      ]
+    },
+    {
+      "year": 2035,
+      "biologicCount": 3,
+      "orphanCount": 0,
+      "topBiologics": [
+        {
+          "slug": "vowst-fecal",
+          "proprietaryName": "Vowst",
+          "properName": "fecal microbiota spores, live-brpk",
+          "applicant": "Aimmune Therapeutics, Inc.",
+          "expDate": "2035-04-26"
+        },
+        {
+          "slug": "arexvy-respiratory",
+          "proprietaryName": "Arexvy",
+          "properName": "Respiratory Syncytial Virus Vaccine, Adjuvanted",
+          "applicant": "GlaxoSmithKline Biologicals",
+          "expDate": "2035-05-03"
+        },
+        {
+          "slug": "elevidys-delandistrogene",
+          "proprietaryName": "ELEVIDYS",
+          "properName": "delandistrogene moxeparvovec-rokl",
+          "applicant": "Sarepta Therapeutics, Inc.",
+          "expDate": "2035-06-22"
+        }
+      ]
+    }
+  ],
+  "topApplicants": [
+    {
+      "name": "Genentech, Inc.",
+      "licensedBlas": 28,
+      "biosimilars": 0
+    },
+    {
+      "name": "Takeda Pharmaceuticals U.S.A., Inc.",
+      "licensedBlas": 25,
+      "biosimilars": 0
+    },
+    {
+      "name": "Amgen Inc.",
+      "licensedBlas": 22,
+      "biosimilars": 9
+    },
+    {
+      "name": "Merck Sharp & Dohme LLC",
+      "licensedBlas": 20,
+      "biosimilars": 0
+    },
+    {
+      "name": "Jubilant HollisterStier LLC",
+      "licensedBlas": 20,
+      "biosimilars": 0
+    },
+    {
+      "name": "Eli Lilly and Company",
+      "licensedBlas": 20,
+      "biosimilars": 1
+    },
+    {
+      "name": "Novo Nordisk Inc.",
+      "licensedBlas": 19,
+      "biosimilars": 0
+    },
+    {
+      "name": "GlaxoSmithKline Biologicals",
+      "licensedBlas": 17,
+      "biosimilars": 0
+    },
+    {
+      "name": "Greer Laboratories, Inc.",
+      "licensedBlas": 15,
+      "biosimilars": 0
+    },
+    {
+      "name": "Janssen Biotech, Inc.",
+      "licensedBlas": 14,
+      "biosimilars": 0
+    },
+    {
+      "name": "Grifols Therapeutics LLC",
+      "licensedBlas": 13,
+      "biosimilars": 0
+    },
+    {
+      "name": "ALK-Abello, Inc.",
+      "licensedBlas": 13,
+      "biosimilars": 0
+    },
+    {
+      "name": "Allermed Laboratories, Inc.",
+      "licensedBlas": 12,
+      "biosimilars": 0
+    },
+    {
+      "name": "CELLTRION, Inc.",
+      "licensedBlas": 12,
+      "biosimilars": 11
+    },
+    {
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "licensedBlas": 11,
+      "biosimilars": 0
+    },
+    {
+      "name": "Sanofi-Aventis U.S. LLC",
+      "licensedBlas": 11,
+      "biosimilars": 1
+    },
+    {
+      "name": "Samsung Bioepis Co., Ltd.",
+      "licensedBlas": 10,
+      "biosimilars": 10
+    },
+    {
+      "name": "Octapharma Pharmazeutika Produktionsges.m.b.H.",
+      "licensedBlas": 9,
+      "biosimilars": 0
+    },
+    {
+      "name": "Sandoz Inc.",
+      "licensedBlas": 9,
+      "biosimilars": 8
+    },
+    {
+      "name": "Biocon Biologics Inc.",
+      "licensedBlas": 9,
+      "biosimilars": 9
+    },
+    {
+      "name": "Wyeth Pharmaceuticals LLC",
+      "licensedBlas": 8,
+      "biosimilars": 0
+    },
+    {
+      "name": "Genzyme Corporation",
+      "licensedBlas": 8,
+      "biosimilars": 0
+    },
+    {
+      "name": "Sanofi Vaccines US Inc.",
+      "licensedBlas": 8,
+      "biosimilars": 0
+    },
+    {
+      "name": "Novartis Pharmaceuticals Corporation",
+      "licensedBlas": 8,
+      "biosimilars": 0
+    },
+    {
+      "name": "AbbVie Inc.",
+      "licensedBlas": 8,
+      "biosimilars": 0
+    }
+  ],
+  "explorerUrl": "https://seal.run/tools/fda-purple-book"
+}

@@ -1,0 +1,23 @@
+slug,reference_brand_name,reference_proper_name,reference_bla,reference_applicant,exclusivity_expiry,biosimilar_count,interchangeable_count,seal_url
+humira-adalimumab,Humira,adalimumab,125057,AbbVie Inc.,,10,9,https://seal.run/tools/fda-purple-book/biosimilars/humira-adalimumab
+stelara-ustekinumab,Stelara,ustekinumab,125261,"Janssen Biotech, Inc.",,10,10,https://seal.run/tools/fda-purple-book/biosimilars/stelara-ustekinumab
+neulasta-pegfilgrastim,Neulasta,pegfilgrastim,125031,Amgen Inc.,,8,0,https://seal.run/tools/fda-purple-book/biosimilars/neulasta-pegfilgrastim
+avastin-bevacizumab,Avastin,bevacizumab,125085,"Genentech, Inc.",,6,0,https://seal.run/tools/fda-purple-book/biosimilars/avastin-bevacizumab
+eylea-aflibercept,Eylea,aflibercept,125387,"Regeneron Pharmaceuticals, Inc.",2024-05-18,6,5,https://seal.run/tools/fda-purple-book/biosimilars/eylea-aflibercept
+herceptin-trastuzumab,Herceptin,trastuzumab,103792,"Genentech, Inc.",,6,0,https://seal.run/tools/fda-purple-book/biosimilars/herceptin-trastuzumab
+prolia-denosumab,Prolia,denosumab,125320,Amgen Inc.,,6,6,https://seal.run/tools/fda-purple-book/biosimilars/prolia-denosumab
+xgeva-denosumab,Xgeva,denosumab,,,,6,6,https://seal.run/tools/fda-purple-book/biosimilars/xgeva-denosumab
+actemra-tocilizumab,Actemra,tocilizumab,125276,"Genentech, Inc.",,5,2,https://seal.run/tools/fda-purple-book/biosimilars/actemra-tocilizumab
+lucentis-ranibizumab,Lucentis,ranibizumab,125156,"Genentech, Inc.",,5,4,https://seal.run/tools/fda-purple-book/biosimilars/lucentis-ranibizumab
+neupogen-filgrastim,Neupogen,filgrastim,103353,Amgen Inc.,,5,0,https://seal.run/tools/fda-purple-book/biosimilars/neupogen-filgrastim
+remicade-infliximab,Remicade,infliximab,103772,"Janssen Biotech, Inc.",,4,0,https://seal.run/tools/fda-purple-book/biosimilars/remicade-infliximab
+rituxan-rituximab,Rituxan,rituximab,103705,"Genentech, Inc.",,4,1,https://seal.run/tools/fda-purple-book/biosimilars/rituxan-rituximab
+lantus-insulin,Lantus,insulin glargine,021081,Sanofi-Aventis U.S. LLC,,3,3,https://seal.run/tools/fda-purple-book/biosimilars/lantus-insulin
+novolog-insulin,Novolog,insulin aspart,020986,Novo Nordisk Inc.,,3,2,https://seal.run/tools/fda-purple-book/biosimilars/novolog-insulin
+enbrel-etanercept,Enbrel,etanercept,103795,Immunex Corporation,,2,1,https://seal.run/tools/fda-purple-book/biosimilars/enbrel-etanercept
+soliris-eculizumab,Soliris,eculizumab,125166,"Alexion Pharmaceuticals, Inc.",,2,2,https://seal.run/tools/fda-purple-book/biosimilars/soliris-eculizumab
+perjeta-pertuzumab,Perjeta,pertuzumab,125409,"Genentech, Inc.",2024-06-08,1,1,https://seal.run/tools/fda-purple-book/biosimilars/perjeta-pertuzumab
+procrit-epoetin,Procrit,epoetin alfa,,,,1,0,https://seal.run/tools/fda-purple-book/biosimilars/procrit-epoetin
+simponi-golimumab,Simponi,golimumab,125289,"Janssen Biotech, Inc.",,1,1,https://seal.run/tools/fda-purple-book/biosimilars/simponi-golimumab
+tysabri-natalizumab,Tysabri,natalizumab,125104,Biogen Inc.,,1,0,https://seal.run/tools/fda-purple-book/biosimilars/tysabri-natalizumab
+xolair-omalizumab,Xolair,omalizumab,103976,"Genentech, Inc.",,1,1,https://seal.run/tools/fda-purple-book/biosimilars/xolair-omalizumab

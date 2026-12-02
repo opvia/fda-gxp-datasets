@@ -1,0 +1,20 @@
+slug,panel_name,decisions_2024_2026,original_pmas_2024_2026,median_review_days,top_applicant,seal_url
+cardiovascular,Cardiovascular,3361,38,28,"Medtronic, Inc.",https://seal.run/tools/fda-pma-explorer/panel/cardiovascular
+neurology,Neurology,594,6,30,ABBOTT MEDICAL,https://seal.run/tools/fda-pma-explorer/panel/neurology
+ophthalmic,Ophthalmic,425,6,28,"CooperVision, Inc.",https://seal.run/tools/fda-pma-explorer/panel/ophthalmic
+gastroenterology-urology,"Gastroenterology, Urology",409,10,29,Medtronic Neuromodulation,https://seal.run/tools/fda-pma-explorer/panel/gastroenterology-urology
+general-plastic-surgery,"General, Plastic Surgery",387,10,33,"Merz North America, Inc.",https://seal.run/tools/fda-pma-explorer/panel/general-plastic-surgery
+orthopedic,Orthopedic,287,8,27,"Depuy, Inc.",https://seal.run/tools/fda-pma-explorer/panel/orthopedic
+microbiology,Microbiology,275,3,79,"DiaSorin, Inc.",https://seal.run/tools/fda-pma-explorer/panel/microbiology
+pathology,Pathology,235,11,68,"Foundation Medicine, Inc.",https://seal.run/tools/fda-pma-explorer/panel/pathology
+anesthesiology,Anesthesiology,97,4,29,Inspire Medical Systems,https://seal.run/tools/fda-pma-explorer/panel/anesthesiology
+ear-nose-throat,"Ear, Nose, Throat",75,0,30,Cochlear Americas,https://seal.run/tools/fda-pma-explorer/panel/ear-nose-throat
+clinical-chemistry,Clinical Chemistry,72,2,27,"Medtronic Minimed, Inc.",https://seal.run/tools/fda-pma-explorer/panel/clinical-chemistry
+immunology,Immunology,72,3,30,"Siemens Healthcare Diagnostics, Inc.",https://seal.run/tools/fda-pma-explorer/panel/immunology
+general-hospital,General Hospital,56,0,29,"Medtronic, Inc.",https://seal.run/tools/fda-pma-explorer/panel/general-hospital
+medical-genetics,Medical Genetics,50,7,30,"Guardant Health, Inc.",https://seal.run/tools/fda-pma-explorer/panel/medical-genetics
+obstetrics-gynecology,Obstetrics/Gynecology,46,2,28,"ETHICON, Inc.",https://seal.run/tools/fda-pma-explorer/panel/obstetrics-gynecology
+dental,Dental,28,0,30,Integra Lifesciences Corp.,https://seal.run/tools/fda-pma-explorer/panel/dental
+radiology,Radiology,23,0,90,Boston Scientific Corporation,https://seal.run/tools/fda-pma-explorer/panel/radiology
+physical-medicine,Physical Medicine,14,0,29,"Mobia Medical, Inc.",https://seal.run/tools/fda-pma-explorer/panel/physical-medicine
+clinical-toxicology,Clinical Toxicology,10,0,29,"AutoGenomics, Inc.",https://seal.run/tools/fda-pma-explorer/panel/clinical-toxicology

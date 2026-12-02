@@ -5,14 +5,16 @@
 [![FDA 510(k) Predicates](https://seal.run/api/badge?metric=fda-510k)](https://seal.run/tools/fda-510k-explorer)
 [![FDA Drug Shortages](https://seal.run/api/badge?metric=fda-shortages)](https://seal.run/tools/fda-drug-shortages)
 [![FDA Orange Book](https://seal.run/api/badge?metric=fda-orange-book)](https://seal.run/tools/fda-orange-book)
+[![FDA Purple Book](https://seal.run/api/badge?metric=fda-purple-book)](https://seal.run/tools/fda-purple-book)
+[![FDA Class III PMAs](https://seal.run/api/badge?metric=fda-pma)](https://seal.run/tools/fda-pma-explorer)
 [![FDA Device Codes](https://seal.run/api/badge?metric=fda-device-class)](https://seal.run/tools/fda-device-classification)
 [![EU MDR 2017/745](https://seal.run/api/badge?metric=eu-mdr)](https://seal.run/tools/eu-mdr-classification)
 
-Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA inspection, Orange Book patent/exclusivity, medical device classification, guidance, 510(k) clearance, drug shortage, recall, warning letter, Section 503B outsourcing facility, EU MDR (2017/745), and EU GMP Annex 11 / Draft Annex 22 (AI) records, curated and verified by **[Seal](https://seal.run)**.
+Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA inspection, Orange Book patent/exclusivity, Purple Book biologics/biosimilars, Class III PMA approvals & supplement tracks, medical device classification, guidance, 510(k) clearance, drug shortage, recall, warning letter, Section 503B outsourcing facility, EU MDR (2017/745), and EU GMP Annex 11 / Draft Annex 22 (AI) records, curated and verified by **[Seal](https://seal.run)**.
 
-- **Live zero-auth Remote MCP Server (25 tools, v1.6.0):** `https://seal.run/api/mcp` ([`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) | Official MCP Registry: `io.github.opvia/seal-gxp`)
+- **Live zero-auth Remote MCP Server (27 tools, v1.7.0):** `https://seal.run/api/mcp` ([`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) | Official MCP Registry: `io.github.opvia/seal-gxp`)
 - **OpenAPI 3.1 spec:** `https://seal.run/openapi.json`
-- **All 45 free interactive GxP tools & 284+ Word/Excel templates:** [seal.run/tools](https://seal.run/tools)
+- **All 47 free interactive GxP tools & 284 Word/Excel templates:** [seal.run/tools](https://seal.run/tools)
 - **Executive analysis:** [2026 State of FDA GxP Enforcement Report](https://seal.run/tools/fda-enforcement-report-2026)
 
 ---
@@ -22,6 +24,8 @@ Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA insp
 | Dataset | Formats | Records | Primary Source | Interactive Explorer |
 |---|---|---:|---|---|
 | **Official FDA Orange Book Patents, Exclusivities & Cliffs** | [`cliffs csv`](data/fda-orange-book-patent-cliff-2026-2032.csv) \| [`rlds csv`](data/fda-orange-book-featured-rlds.csv) \| [`json`](data/fda-orange-book-summary.json) | 48,990 approved products, 22,354 active patents, 2,408 exclusivities | U.S. FDA Orange Book (`EOBZIP_2026_10.zip`) | [FDA Orange Book Explorer](https://seal.run/tools/fda-orange-book) |
+| **Official FDA Purple Book Biologics & Biosimilars** | [`clusters csv`](data/fda-purple-book-biosimilar-groups.csv) \| [`biologics csv`](data/fda-purple-book-featured-biologics.csv) \| [`json`](data/fda-purple-book-summary.json) | 757 licensed BLAs (661 351(a), 96 351(k) biosimilars, 54 interchangeables, 22 reference clusters) | U.S. FDA Purple Book Monthly Release (`October 2026`) | [FDA Purple Book Explorer](https://seal.run/tools/fda-purple-book) |
+| **Official FDA Class III PMA Approvals & Supplement Tracks (2024-2026)** | [`tracks csv`](data/fda-pma-supplement-tracks-2024-2026.csv) \| [`panels csv`](data/fda-pma-specialty-panels-2024-2026.csv) \| [`json`](data/fda-pma-summary.json) | 57,592 historical PMAs, 6,518 decisions (2024-2026), 111 originals (`303d` median), 7 tracks & 19 panels | openFDA Device PMA API (`api.fda.gov/device/pma.json`) | [FDA Class III PMA Explorer](https://seal.run/tools/fda-pma-explorer) |
 | **Official FDA Medical Device Classification (21 CFR 862-892)** | [`panels csv`](data/fda-device-classification-panels.csv) \| [`codes csv`](data/fda-device-classification-featured-codes.csv) \| [`json`](data/fda-device-classification-summary.json) | 7,106 official product codes across 19 panels (Class I/II/III, 510(k) & QMSR exemptions) | openFDA Device Classification API (`api.fda.gov`) | [FDA Device Classification](https://seal.run/tools/fda-device-classification) |
 | **Official FDA GxP Guidance Documents** | [`csv`](data/fda-guidance-documents.csv) \| [`json`](data/fda-guidance-documents.json) | 1,851 active guidances (CDER, CBER, CDRH, OCP, OCE, OII) | FDA Search for Guidance Documents (`fda.gov`) | [FDA Guidance Library](https://seal.run/tools/fda-guidance) |
 | **FDA 510(k) Clearances, Panels & Review Times (2024–2026)** | [`panels csv`](data/fda-510k-specialty-panels-2024-2026.csv) \| [`codes csv`](data/fda-510k-top-50-product-codes-2024-2026.csv) \| [`json`](data/fda-510k-benchmarks-2024-2026.json) | 9,389 clearances across 19 panels & Top 50 product codes | openFDA Device 510(k) & Classification (`api.fda.gov`) | [FDA 510(k) Predicate Explorer](https://seal.run/tools/fda-510k-explorer) |
@@ -62,7 +66,7 @@ shortages = pd.read_csv(
 print(shortages[shortages["status"] == "Current"][["generic_name", "is_sterile_injectable", "active_ndcs"]].head(10))
 ```
 
-### Query Live Over MCP (Zero Auth, 25 Tools)
+### Query Live Over MCP (Zero Auth, 27 Tools)
 ```bash
 claude mcp add --transport http seal-gxp https://seal.run/api/mcp
 ```
