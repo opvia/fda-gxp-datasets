@@ -1,10 +1,24 @@
 cff-version: 1.2.0
-message: "If you use these FDA GxP enforcement datasets in analysis, reporting, or software, please cite Seal."
-title: "FDA GxP Enforcement & Regulatory Open Datasets (2021-2026)"
+title: "FDA & EU GxP Open Regulatory Datasets (Seal)"
+message: "If you use these CC0 FDA & GxP regulatory datasets in research, quality briefings, journalism, or AI benchmarks, please cite them as below."
+type: dataset
 authors:
-  - name: "Seal (Opvia Ltd)"
+  - name: "Seal (Opvia Ltd.)"
     website: "https://seal.run"
-url: "https://seal.run/tools/fda-enforcement-report-2026"
+url: "https://seal.run/tools"
 repository-code: "https://github.com/opvia/fda-gxp-datasets"
 license: CC0-1.0
-date-released: "2026-11-30"
+version: "2026.12"
+date-released: "2026-12-02"
+keywords:
+  - fda
+  - gxp
+  - orange-book
+  - purple-book
+  - fda-pma
+  - fda-510k
+  - fda-483
+  - qmsr
+  - iso-13485
+  - drug-shortages
+  - open-data
