@@ -1,0 +1,2004 @@
+{
+  "source": "US FDA Medical Device Establishment Registration & Listing (openFDA)",
+  "sourceUrl": "https://open.fda.gov/apis/device/registrationlisting/",
+  "lastUpdated": "2026-11-23",
+  "totalListings": 339587,
+  "usListings": 158354,
+  "internationalListings": 181233,
+  "establishmentTypes": [
+    {
+      "slug": "medical-device-manufacturers",
+      "rawTerm": "Manufacture Medical Device",
+      "label": "Medical Device Manufacturers",
+      "shortDescription": "Primary finished-device manufacturing sites registered under 21 CFR Part 807 and subject to FDA QMSR (ISO 13485) inspection.",
+      "count": 138193,
+      "topCountries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "count": 47063
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "count": 30110
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "count": 8801
+        },
+        {
+          "code": "PK",
+          "name": "Pakistan",
+          "count": 8158
+        },
+        {
+          "code": "KR",
+          "name": "South Korea",
+          "count": 4535
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "count": 3905
+        }
+      ]
+    },
+    {
+      "slug": "contract-manufacturers",
+      "rawTerm": "Manufacture Medical Device for Another Party (Contract Manufacturer)",
+      "label": "Contract Manufacturers (CDMOs / CMOs)",
+      "shortDescription": "FDA-registered medical device contract manufacturers producing finished devices or subassemblies under supplier quality agreements.",
+      "count": 67196,
+      "topCountries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "count": 25443
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "count": 12339
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "count": 8045
+        },
+        {
+          "code": "MX",
+          "name": "Mexico",
+          "count": 3561
+        },
+        {
+          "code": "MY",
+          "name": "Malaysia",
+          "count": 2235
+        },
+        {
+          "code": "CH",
+          "name": "Switzerland",
+          "count": 1595
+        }
+      ]
+    },
+    {
+      "slug": "foreign-exporters",
+      "rawTerm": "Export Device to the United States But Perform No Other Operation on Device",
+      "label": "Foreign Exporters to the US",
+      "shortDescription": "International entities exporting FDA-regulated devices into US commerce requiring an appointed US Agent.",
+      "count": 48782,
+      "topCountries": [
+        {
+          "code": "CN",
+          "name": "China",
+          "count": 15078
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "count": 4737
+        },
+        {
+          "code": "NL",
+          "name": "Netherlands",
+          "count": 3679
+        },
+        {
+          "code": "HK",
+          "name": "Hong Kong",
+          "count": 3103
+        },
+        {
+          "code": "TW",
+          "name": "Taiwan",
+          "count": 2490
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "count": 2038
+        }
+      ]
+    },
+    {
+      "slug": "specification-developers",
+      "rawTerm": "Develop Specifications But Do Not Manufacture At This Facility",
+      "label": "Specification Developers (Virtual MedTech)",
+      "shortDescription": "Design-owner organizations maintaining Design History Files (DHF) and QMSR purchasing controls while outsourcing production.",
+      "count": 44281,
+      "topCountries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "count": 31723
+        },
+        {
+          "code": "CH",
+          "name": "Switzerland",
+          "count": 1907
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "count": 1851
+        },
+        {
+          "code": "JP",
+          "name": "Japan",
+          "count": 1354
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "count": 1183
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "count": 887
+        }
+      ]
+    },
+    {
+      "slug": "repackers-relabelers",
+      "rawTerm": "Repack or Relabel Medical Device",
+      "label": "Repackers & Relabelers",
+      "shortDescription": "Facilities performing kit assembly, UDI labeling or secondary packaging under controlled DMR and label-reconciliation rules.",
+      "count": 41210,
+      "topCountries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "count": 32838
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "count": 2276
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "count": 1649
+        },
+        {
+          "code": "MX",
+          "name": "Mexico",
+          "count": 1251
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "count": 415
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "count": 414
+        }
+      ]
+    },
+    {
+      "slug": "complaint-file-establishments",
+      "rawTerm": "Complaint File Establishment per 21 CFR 820.198",
+      "label": "Complaint File Establishments (QMSR / MDR)",
+      "shortDescription": "Designated sites maintaining formal complaint files, 21 CFR Part 803 MDR evaluations and CAPA escalation workflows.",
+      "count": 36898,
+      "topCountries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "count": 28381
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "count": 1589
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "count": 1130
+        },
+        {
+          "code": "CH",
+          "name": "Switzerland",
+          "count": 1074
+        },
+        {
+          "code": "JP",
+          "name": "Japan",
+          "count": 691
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "count": 452
+        }
+      ]
+    },
+    {
+      "slug": "contract-sterilizers",
+      "rawTerm": "Sterilize Medical Device for Another Party (Contract Sterilizer)",
+      "label": "Contract Sterilizers (EtO, Gamma, E-Beam)",
+      "shortDescription": "Outsourced sterilization facilities validated under ISO 11135, ISO 11137 and ISO 17665 requiring supplier audits and CoA verification.",
+      "count": 33043,
+      "topCountries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "count": 22537
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "count": 1307
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "count": 1207
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "count": 1107
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "count": 924
+        },
+        {
+          "code": "CH",
+          "name": "Switzerland",
+          "count": 882
+        }
+      ]
+    },
+    {
+      "slug": "foreign-private-label-distributors",
+      "rawTerm": "Foreign Private Label Distributor",
+      "label": "Foreign Private Label Distributors",
+      "shortDescription": "International private-label distributors marketing US-destined devices under their own brand and UDI labeler code.",
+      "count": 2086,
+      "topCountries": [
+        {
+          "code": "CN",
+          "name": "China",
+          "count": 683
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "count": 310
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "count": 243
+        },
+        {
+          "code": "HK",
+          "name": "Hong Kong",
+          "count": 156
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "count": 103
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "count": 81
+        }
+      ]
+    }
+  ],
+  "countries": [
+    {
+      "slug": "united-states",
+      "kind": "country",
+      "code": "US",
+      "name": "United States",
+      "totalListings": 158354,
+      "manufacturers": 47063,
+      "contractManufacturers": 25443,
+      "contractSterilizers": 22537,
+      "complaintEstablishments": 28381,
+      "topProductCodes": [
+        {
+          "code": "KWP",
+          "count": 3675
+        },
+        {
+          "code": "HWC",
+          "count": 3574
+        },
+        {
+          "code": "KWQ",
+          "count": 3354
+        },
+        {
+          "code": "MNI",
+          "count": 2770
+        },
+        {
+          "code": "MNH",
+          "count": 2739
+        },
+        {
+          "code": "NKB",
+          "count": 2631
+        }
+      ]
+    },
+    {
+      "slug": "china",
+      "kind": "country",
+      "code": "CN",
+      "name": "China",
+      "totalListings": 43260,
+      "manufacturers": 30110,
+      "contractManufacturers": 12339,
+      "contractSterilizers": 1307,
+      "complaintEstablishments": 354,
+      "topProductCodes": [
+        {
+          "code": "HQY",
+          "count": 536
+        },
+        {
+          "code": "DXN",
+          "count": 501
+        },
+        {
+          "code": "ITX",
+          "count": 468
+        },
+        {
+          "code": "ISA",
+          "count": 464
+        },
+        {
+          "code": "LYU",
+          "count": 446
+        },
+        {
+          "code": "HQZ",
+          "count": 444
+        }
+      ]
+    },
+    {
+      "slug": "germany",
+      "kind": "country",
+      "code": "DE",
+      "name": "Germany",
+      "totalListings": 21503,
+      "manufacturers": 8801,
+      "contractManufacturers": 8045,
+      "contractSterilizers": 1207,
+      "complaintEstablishments": 1130,
+      "topProductCodes": [
+        {
+          "code": "HWC",
+          "count": 433
+        },
+        {
+          "code": "GCJ",
+          "count": 410
+        },
+        {
+          "code": "GEI",
+          "count": 393
+        },
+        {
+          "code": "HRS",
+          "count": 366
+        },
+        {
+          "code": "LZO",
+          "count": 274
+        },
+        {
+          "code": "HSB",
+          "count": 216
+        }
+      ]
+    },
+    {
+      "slug": "mexico",
+      "kind": "country",
+      "code": "MX",
+      "name": "Mexico",
+      "totalListings": 8544,
+      "manufacturers": 3442,
+      "contractManufacturers": 3561,
+      "contractSterilizers": 534,
+      "complaintEstablishments": 101,
+      "topProductCodes": [
+        {
+          "code": "GEI",
+          "count": 216
+        },
+        {
+          "code": "FPA",
+          "count": 198
+        },
+        {
+          "code": "MBI",
+          "count": 112
+        },
+        {
+          "code": "NAY",
+          "count": 108
+        },
+        {
+          "code": "GCJ",
+          "count": 107
+        },
+        {
+          "code": "DYB",
+          "count": 94
+        }
+      ]
+    },
+    {
+      "slug": "pakistan",
+      "kind": "country",
+      "code": "PK",
+      "name": "Pakistan",
+      "totalListings": 8475,
+      "manufacturers": 8158,
+      "contractManufacturers": 1166,
+      "contractSterilizers": 2,
+      "complaintEstablishments": 6,
+      "topProductCodes": [
+        {
+          "code": "HTD",
+          "count": 120
+        },
+        {
+          "code": "LRW",
+          "count": 117
+        },
+        {
+          "code": "GDZ",
+          "count": 105
+        },
+        {
+          "code": "FHQ",
+          "count": 103
+        },
+        {
+          "code": "HDF",
+          "count": 91
+        },
+        {
+          "code": "EIG",
+          "count": 90
+        }
+      ]
+    },
+    {
+      "slug": "canada",
+      "kind": "country",
+      "code": "CA",
+      "name": "Canada",
+      "totalListings": 7573,
+      "manufacturers": 1731,
+      "contractManufacturers": 485,
+      "contractSterilizers": 143,
+      "complaintEstablishments": 384,
+      "topProductCodes": [
+        {
+          "code": "LLZ",
+          "count": 136
+        },
+        {
+          "code": "EBF",
+          "count": 135
+        },
+        {
+          "code": "LPL",
+          "count": 114
+        },
+        {
+          "code": "LZA",
+          "count": 112
+        },
+        {
+          "code": "EMA",
+          "count": 109
+        },
+        {
+          "code": "ITX",
+          "count": 108
+        }
+      ]
+    },
+    {
+      "slug": "switzerland",
+      "kind": "country",
+      "code": "CH",
+      "name": "Switzerland",
+      "totalListings": 6936,
+      "manufacturers": 2257,
+      "contractManufacturers": 1595,
+      "contractSterilizers": 882,
+      "complaintEstablishments": 1074,
+      "topProductCodes": [
+        {
+          "code": "HRS",
+          "count": 654
+        },
+        {
+          "code": "HWC",
+          "count": 577
+        },
+        {
+          "code": "KWP",
+          "count": 456
+        },
+        {
+          "code": "KWQ",
+          "count": 366
+        },
+        {
+          "code": "MNI",
+          "count": 333
+        },
+        {
+          "code": "MNH",
+          "count": 331
+        }
+      ]
+    },
+    {
+      "slug": "united-kingdom",
+      "kind": "country",
+      "code": "GB",
+      "name": "United Kingdom",
+      "totalListings": 6879,
+      "manufacturers": 2672,
+      "contractManufacturers": 656,
+      "contractSterilizers": 1107,
+      "complaintEstablishments": 368,
+      "topProductCodes": [
+        {
+          "code": "NAY",
+          "count": 201
+        },
+        {
+          "code": "LPL",
+          "count": 158
+        },
+        {
+          "code": "FRO",
+          "count": 139
+        },
+        {
+          "code": "LZO",
+          "count": 128
+        },
+        {
+          "code": "GEI",
+          "count": 127
+        },
+        {
+          "code": "MVN",
+          "count": 109
+        }
+      ]
+    },
+    {
+      "slug": "india",
+      "kind": "country",
+      "code": "IN",
+      "name": "India",
+      "totalListings": 6426,
+      "manufacturers": 3905,
+      "contractManufacturers": 904,
+      "contractSterilizers": 123,
+      "complaintEstablishments": 1589,
+      "topProductCodes": [
+        {
+          "code": "IYO",
+          "count": 279
+        },
+        {
+          "code": "IYN",
+          "count": 274
+        },
+        {
+          "code": "ITX",
+          "count": 268
+        },
+        {
+          "code": "KWP",
+          "count": 243
+        },
+        {
+          "code": "KWQ",
+          "count": 181
+        },
+        {
+          "code": "MNH",
+          "count": 174
+        }
+      ]
+    },
+    {
+      "slug": "south-korea",
+      "kind": "country",
+      "code": "KR",
+      "name": "South Korea",
+      "totalListings": 6325,
+      "manufacturers": 4535,
+      "contractManufacturers": 374,
+      "contractSterilizers": 93,
+      "complaintEstablishments": 174,
+      "topProductCodes": [
+        {
+          "code": "IYO",
+          "count": 333
+        },
+        {
+          "code": "ITX",
+          "count": 332
+        },
+        {
+          "code": "NHA",
+          "count": 328
+        },
+        {
+          "code": "IYN",
+          "count": 323
+        },
+        {
+          "code": "DZE",
+          "count": 264
+        },
+        {
+          "code": "HWC",
+          "count": 155
+        }
+      ]
+    },
+    {
+      "slug": "japan",
+      "kind": "country",
+      "code": "JP",
+      "name": "Japan",
+      "totalListings": 6001,
+      "manufacturers": 2986,
+      "contractManufacturers": 618,
+      "contractSterilizers": 125,
+      "complaintEstablishments": 691,
+      "topProductCodes": [
+        {
+          "code": "ITX",
+          "count": 419
+        },
+        {
+          "code": "IYO",
+          "count": 314
+        },
+        {
+          "code": "IYN",
+          "count": 308
+        },
+        {
+          "code": "JAK",
+          "count": 184
+        },
+        {
+          "code": "MQB",
+          "count": 148
+        },
+        {
+          "code": "EOQ",
+          "count": 142
+        }
+      ]
+    },
+    {
+      "slug": "taiwan",
+      "kind": "country",
+      "code": "TW",
+      "name": "Taiwan",
+      "totalListings": 5458,
+      "manufacturers": 3333,
+      "contractManufacturers": 1166,
+      "contractSterilizers": 53,
+      "complaintEstablishments": 124,
+      "topProductCodes": [
+        {
+          "code": "LPH",
+          "count": 143
+        },
+        {
+          "code": "DXN",
+          "count": 141
+        },
+        {
+          "code": "JWH",
+          "count": 133
+        },
+        {
+          "code": "NBW",
+          "count": 118
+        },
+        {
+          "code": "HWC",
+          "count": 109
+        },
+        {
+          "code": "JDI",
+          "count": 109
+        }
+      ]
+    },
+    {
+      "slug": "france",
+      "kind": "country",
+      "code": "FR",
+      "name": "France",
+      "totalListings": 5331,
+      "manufacturers": 2163,
+      "contractManufacturers": 1205,
+      "contractSterilizers": 924,
+      "complaintEstablishments": 452,
+      "topProductCodes": [
+        {
+          "code": "KWP",
+          "count": 212
+        },
+        {
+          "code": "HWC",
+          "count": 210
+        },
+        {
+          "code": "MNI",
+          "count": 194
+        },
+        {
+          "code": "MNH",
+          "count": 190
+        },
+        {
+          "code": "HRS",
+          "count": 169
+        },
+        {
+          "code": "KWS",
+          "count": 151
+        }
+      ]
+    },
+    {
+      "slug": "netherlands",
+      "kind": "country",
+      "code": "NL",
+      "name": "Netherlands",
+      "totalListings": 4838,
+      "manufacturers": 396,
+      "contractManufacturers": 263,
+      "contractSterilizers": 197,
+      "complaintEstablishments": 351,
+      "topProductCodes": [
+        {
+          "code": "MOS",
+          "count": 157
+        },
+        {
+          "code": "HWC",
+          "count": 136
+        },
+        {
+          "code": "NAY",
+          "count": 124
+        },
+        {
+          "code": "GEI",
+          "count": 117
+        },
+        {
+          "code": "NHA",
+          "count": 103
+        },
+        {
+          "code": "GCJ",
+          "count": 101
+        }
+      ]
+    },
+    {
+      "slug": "malaysia",
+      "kind": "country",
+      "code": "MY",
+      "name": "Malaysia",
+      "totalListings": 3972,
+      "manufacturers": 1182,
+      "contractManufacturers": 2235,
+      "contractSterilizers": 310,
+      "complaintEstablishments": 45,
+      "topProductCodes": [
+        {
+          "code": "LZA",
+          "count": 691
+        },
+        {
+          "code": "LZC",
+          "count": 422
+        },
+        {
+          "code": "LYY",
+          "count": 256
+        },
+        {
+          "code": "KGO",
+          "count": 245
+        },
+        {
+          "code": "HWC",
+          "count": 235
+        },
+        {
+          "code": "HRS",
+          "count": 175
+        }
+      ]
+    }
+  ],
+  "usStates": [
+    {
+      "slug": "us-california",
+      "kind": "us-state",
+      "code": "CA",
+      "name": "California (US)",
+      "totalListings": 24794,
+      "manufacturers": 9316,
+      "contractManufacturers": 2202,
+      "contractSterilizers": 3924,
+      "complaintEstablishments": 5069,
+      "topProductCodes": [
+        {
+          "code": "NAY",
+          "count": 383
+        },
+        {
+          "code": "DQY",
+          "count": 338
+        },
+        {
+          "code": "GCJ",
+          "count": 304
+        },
+        {
+          "code": "GEI",
+          "count": 274
+        },
+        {
+          "code": "NHA",
+          "count": 261
+        },
+        {
+          "code": "MAX",
+          "count": 259
+        }
+      ]
+    },
+    {
+      "slug": "us-illinois",
+      "kind": "us-state",
+      "code": "IL",
+      "name": "Illinois (US)",
+      "totalListings": 10416,
+      "manufacturers": 1563,
+      "contractManufacturers": 1319,
+      "contractSterilizers": 2327,
+      "complaintEstablishments": 2514,
+      "topProductCodes": [
+        {
+          "code": "HWC",
+          "count": 177
+        },
+        {
+          "code": "FPA",
+          "count": 166
+        },
+        {
+          "code": "JDI",
+          "count": 166
+        },
+        {
+          "code": "LPH",
+          "count": 164
+        },
+        {
+          "code": "MAX",
+          "count": 148
+        },
+        {
+          "code": "JWH",
+          "count": 146
+        }
+      ]
+    },
+    {
+      "slug": "us-florida",
+      "kind": "us-state",
+      "code": "FL",
+      "name": "Florida (US)",
+      "totalListings": 10049,
+      "manufacturers": 2210,
+      "contractManufacturers": 1067,
+      "contractSterilizers": 958,
+      "complaintEstablishments": 1412,
+      "topProductCodes": [
+        {
+          "code": "HWC",
+          "count": 448
+        },
+        {
+          "code": "MBI",
+          "count": 297
+        },
+        {
+          "code": "HRS",
+          "count": 294
+        },
+        {
+          "code": "MAI",
+          "count": 170
+        },
+        {
+          "code": "GEI",
+          "count": 154
+        },
+        {
+          "code": "GAT",
+          "count": 121
+        }
+      ]
+    },
+    {
+      "slug": "us-texas",
+      "kind": "us-state",
+      "code": "TX",
+      "name": "Texas (US)",
+      "totalListings": 9079,
+      "manufacturers": 2602,
+      "contractManufacturers": 725,
+      "contractSterilizers": 2601,
+      "complaintEstablishments": 1235,
+      "topProductCodes": [
+        {
+          "code": "MAX",
+          "count": 152
+        },
+        {
+          "code": "GEI",
+          "count": 138
+        },
+        {
+          "code": "HWC",
+          "count": 128
+        },
+        {
+          "code": "ODP",
+          "count": 110
+        },
+        {
+          "code": "KWQ",
+          "count": 100
+        },
+        {
+          "code": "LPH",
+          "count": 92
+        }
+      ]
+    },
+    {
+      "slug": "us-massachusetts",
+      "kind": "us-state",
+      "code": "MA",
+      "name": "Massachusetts (US)",
+      "totalListings": 8959,
+      "manufacturers": 2491,
+      "contractManufacturers": 1320,
+      "contractSterilizers": 810,
+      "complaintEstablishments": 1129,
+      "topProductCodes": [
+        {
+          "code": "KWP",
+          "count": 250
+        },
+        {
+          "code": "HWC",
+          "count": 235
+        },
+        {
+          "code": "KWQ",
+          "count": 212
+        },
+        {
+          "code": "MNH",
+          "count": 204
+        },
+        {
+          "code": "MNI",
+          "count": 188
+        },
+        {
+          "code": "GEI",
+          "count": 185
+        }
+      ]
+    },
+    {
+      "slug": "us-indiana",
+      "kind": "us-state",
+      "code": "IN",
+      "name": "Indiana (US)",
+      "totalListings": 8228,
+      "manufacturers": 3017,
+      "contractManufacturers": 3176,
+      "contractSterilizers": 195,
+      "complaintEstablishments": 836,
+      "topProductCodes": [
+        {
+          "code": "KWP",
+          "count": 678
+        },
+        {
+          "code": "KWQ",
+          "count": 491
+        },
+        {
+          "code": "MNI",
+          "count": 486
+        },
+        {
+          "code": "HWC",
+          "count": 485
+        },
+        {
+          "code": "MNH",
+          "count": 483
+        },
+        {
+          "code": "HRS",
+          "count": 441
+        }
+      ]
+    },
+    {
+      "slug": "us-tennessee",
+      "kind": "us-state",
+      "code": "TN",
+      "name": "Tennessee (US)",
+      "totalListings": 8162,
+      "manufacturers": 2728,
+      "contractManufacturers": 1513,
+      "contractSterilizers": 884,
+      "complaintEstablishments": 1100,
+      "topProductCodes": [
+        {
+          "code": "KWP",
+          "count": 549
+        },
+        {
+          "code": "KWQ",
+          "count": 475
+        },
+        {
+          "code": "HWC",
+          "count": 430
+        },
+        {
+          "code": "MNH",
+          "count": 350
+        },
+        {
+          "code": "MNI",
+          "count": 343
+        },
+        {
+          "code": "NKB",
+          "count": 335
+        }
+      ]
+    },
+    {
+      "slug": "us-pennsylvania",
+      "kind": "us-state",
+      "code": "PA",
+      "name": "Pennsylvania (US)",
+      "totalListings": 8129,
+      "manufacturers": 1783,
+      "contractManufacturers": 2222,
+      "contractSterilizers": 306,
+      "complaintEstablishments": 2023,
+      "topProductCodes": [
+        {
+          "code": "KWQ",
+          "count": 493
+        },
+        {
+          "code": "KWP",
+          "count": 452
+        },
+        {
+          "code": "NKB",
+          "count": 352
+        },
+        {
+          "code": "MNI",
+          "count": 344
+        },
+        {
+          "code": "MNH",
+          "count": 341
+        },
+        {
+          "code": "HWC",
+          "count": 340
+        }
+      ]
+    },
+    {
+      "slug": "us-new-jersey",
+      "kind": "us-state",
+      "code": "NJ",
+      "name": "New Jersey (US)",
+      "totalListings": 7282,
+      "manufacturers": 1620,
+      "contractManufacturers": 961,
+      "contractSterilizers": 1050,
+      "complaintEstablishments": 2056,
+      "topProductCodes": [
+        {
+          "code": "JWH",
+          "count": 218
+        },
+        {
+          "code": "JDI",
+          "count": 178
+        },
+        {
+          "code": "LZO",
+          "count": 157
+        },
+        {
+          "code": "KWQ",
+          "count": 143
+        },
+        {
+          "code": "LPH",
+          "count": 140
+        },
+        {
+          "code": "KWP",
+          "count": 138
+        }
+      ]
+    },
+    {
+      "slug": "us-new-york",
+      "kind": "us-state",
+      "code": "NY",
+      "name": "New York (US)",
+      "totalListings": 6540,
+      "manufacturers": 1672,
+      "contractManufacturers": 561,
+      "contractSterilizers": 981,
+      "complaintEstablishments": 1814,
+      "topProductCodes": [
+        {
+          "code": "GEI",
+          "count": 186
+        },
+        {
+          "code": "LPL",
+          "count": 95
+        },
+        {
+          "code": "JJX",
+          "count": 81
+        },
+        {
+          "code": "GCJ",
+          "count": 78
+        },
+        {
+          "code": "JIT",
+          "count": 77
+        },
+        {
+          "code": "HRS",
+          "count": 75
+        }
+      ]
+    },
+    {
+      "slug": "us-minnesota",
+      "kind": "us-state",
+      "code": "MN",
+      "name": "Minnesota (US)",
+      "totalListings": 6448,
+      "manufacturers": 1874,
+      "contractManufacturers": 1732,
+      "contractSterilizers": 583,
+      "complaintEstablishments": 1348,
+      "topProductCodes": [
+        {
+          "code": "DQY",
+          "count": 208
+        },
+        {
+          "code": "DQX",
+          "count": 179
+        },
+        {
+          "code": "KWP",
+          "count": 139
+        },
+        {
+          "code": "DQK",
+          "count": 135
+        },
+        {
+          "code": "GEI",
+          "count": 133
+        },
+        {
+          "code": "MNH",
+          "count": 130
+        }
+      ]
+    },
+    {
+      "slug": "us-ohio",
+      "kind": "us-state",
+      "code": "OH",
+      "name": "Ohio (US)",
+      "totalListings": 5122,
+      "manufacturers": 1293,
+      "contractManufacturers": 853,
+      "contractSterilizers": 1108,
+      "complaintEstablishments": 817,
+      "topProductCodes": [
+        {
+          "code": "KWQ",
+          "count": 158
+        },
+        {
+          "code": "KWP",
+          "count": 156
+        },
+        {
+          "code": "LPH",
+          "count": 142
+        },
+        {
+          "code": "MAX",
+          "count": 127
+        },
+        {
+          "code": "HWC",
+          "count": 122
+        },
+        {
+          "code": "JWH",
+          "count": 118
+        }
+      ]
+    },
+    {
+      "slug": "us-north-carolina",
+      "kind": "us-state",
+      "code": "NC",
+      "name": "North Carolina (US)",
+      "totalListings": 4499,
+      "manufacturers": 707,
+      "contractManufacturers": 461,
+      "contractSterilizers": 1236,
+      "complaintEstablishments": 1448,
+      "topProductCodes": [
+        {
+          "code": "LON",
+          "count": 110
+        },
+        {
+          "code": "JKA",
+          "count": 50
+        },
+        {
+          "code": "CAZ",
+          "count": 49
+        },
+        {
+          "code": "FPA",
+          "count": 45
+        },
+        {
+          "code": "HWC",
+          "count": 43
+        },
+        {
+          "code": "GEI",
+          "count": 42
+        }
+      ]
+    },
+    {
+      "slug": "us-georgia",
+      "kind": "us-state",
+      "code": "GA",
+      "name": "Georgia (US)",
+      "totalListings": 4318,
+      "manufacturers": 781,
+      "contractManufacturers": 246,
+      "contractSterilizers": 1427,
+      "complaintEstablishments": 814,
+      "topProductCodes": [
+        {
+          "code": "FPA",
+          "count": 80
+        },
+        {
+          "code": "LJS",
+          "count": 78
+        },
+        {
+          "code": "HWC",
+          "count": 69
+        },
+        {
+          "code": "LZA",
+          "count": 63
+        },
+        {
+          "code": "KNT",
+          "count": 59
+        },
+        {
+          "code": "LJT",
+          "count": 56
+        }
+      ]
+    },
+    {
+      "slug": "us-michigan",
+      "kind": "us-state",
+      "code": "MI",
+      "name": "Michigan (US)",
+      "totalListings": 3630,
+      "manufacturers": 865,
+      "contractManufacturers": 1020,
+      "contractSterilizers": 0,
+      "complaintEstablishments": 1328,
+      "topProductCodes": [
+        {
+          "code": "HWC",
+          "count": 123
+        },
+        {
+          "code": "GEI",
+          "count": 98
+        },
+        {
+          "code": "HRS",
+          "count": 79
+        },
+        {
+          "code": "DWF",
+          "count": 61
+        },
+        {
+          "code": "KWP",
+          "count": 42
+        },
+        {
+          "code": "KWQ",
+          "count": 40
+        }
+      ]
+    }
+  ],
+  "topProductCodes": [
+    {
+      "code": "HWC",
+      "count": 6698
+    },
+    {
+      "code": "HRS",
+      "count": 4976
+    },
+    {
+      "code": "KWP",
+      "count": 4971
+    },
+    {
+      "code": "GEI",
+      "count": 4808
+    },
+    {
+      "code": "KWQ",
+      "count": 4373
+    },
+    {
+      "code": "MNI",
+      "count": 3785
+    },
+    {
+      "code": "MNH",
+      "count": 3754
+    },
+    {
+      "code": "NKB",
+      "count": 3631
+    },
+    {
+      "code": "JWH",
+      "count": 3510
+    },
+    {
+      "code": "ITX",
+      "count": 3431
+    },
+    {
+      "code": "IYO",
+      "count": 3191
+    },
+    {
+      "code": "MAX",
+      "count": 3129
+    },
+    {
+      "code": "GCJ",
+      "count": 3037
+    },
+    {
+      "code": "LPH",
+      "count": 2902
+    },
+    {
+      "code": "LZO",
+      "count": 2861
+    },
+    {
+      "code": "IYN",
+      "count": 2839
+    },
+    {
+      "code": "NAY",
+      "count": 2768
+    },
+    {
+      "code": "NHA",
+      "count": 2641
+    },
+    {
+      "code": "MBI",
+      "count": 2404
+    },
+    {
+      "code": "JDI",
+      "count": 2359
+    }
+  ],
+  "recentSamples": [
+    {
+      "registrationNumber": "3022866893",
+      "feiNumber": "3022866893",
+      "facilityName": "Multiphze, LLC",
+      "ownerName": "Multiphze, LLC",
+      "city": "Los Angeles",
+      "stateCode": "CA",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Develop Specifications But Do Not Manufacture At This Facility",
+        "Complaint File Establishment per 21 CFR 820.198"
+      ],
+      "productCodes": [
+        "KNX"
+      ],
+      "proprietaryNames": [
+        "Multiphze Enclosed Bladder Irrigation System - includes urinary draina"
+      ]
+    },
+    {
+      "registrationNumber": "3023034117",
+      "feiNumber": "3023034117",
+      "facilityName": "CLARAPATH, INC.",
+      "ownerName": "Clarapath, Inc.",
+      "city": "Hawthorne",
+      "stateCode": "NY",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Complaint File Establishment per 21 CFR 820.198",
+        "Manufacture Medical Device"
+      ],
+      "productCodes": [
+        "LEB"
+      ],
+      "proprietaryNames": [
+        "ClaraMount"
+      ]
+    },
+    {
+      "registrationNumber": "3038181756",
+      "feiNumber": "3038181756",
+      "facilityName": "KTJ DENTAL LAB INC",
+      "ownerName": "KTJ DENTAL LAB INC",
+      "city": "Los Angeles",
+      "stateCode": "CA",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Manufacture Device in the United States for Export Only"
+      ],
+      "productCodes": [
+        "NSL"
+      ],
+      "proprietaryNames": [
+        "Immediate Denture",
+        "Acrylic Denture"
+      ]
+    },
+    {
+      "registrationNumber": "3016050940",
+      "feiNumber": "3016050940",
+      "facilityName": "Olive Branch Distribution Center",
+      "ownerName": "Highridge Medical, LLC",
+      "city": "Olive Branch",
+      "stateCode": "MS",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Repack or Relabel Medical Device"
+      ],
+      "productCodes": [
+        "QLQ"
+      ],
+      "proprietaryNames": []
+    },
+    {
+      "registrationNumber": "3014421917",
+      "feiNumber": "3014421917",
+      "facilityName": "O&M Halyard, Inc.",
+      "ownerName": "O&M Halyard, Inc.",
+      "city": "Alpharetta",
+      "stateCode": "GA",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Repack or Relabel Medical Device"
+      ],
+      "productCodes": [
+        "KMI"
+      ],
+      "proprietaryNames": []
+    },
+    {
+      "registrationNumber": "3027788423",
+      "feiNumber": "3027788423",
+      "facilityName": "PROCEPT BioRobotics Corporation",
+      "ownerName": "PROCEPT BioRobotics Corporation",
+      "city": "San Jose",
+      "stateCode": "CA",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Develop Specifications But Do Not Manufacture At This Facility",
+        "Manufacture Medical Device"
+      ],
+      "productCodes": [
+        "ITX",
+        "PZP"
+      ],
+      "proprietaryNames": [
+        "HYDROS Handpiece",
+        "HYDROS TRUS Probe"
+      ]
+    },
+    {
+      "registrationNumber": "3005061536",
+      "feiNumber": "3005061536",
+      "facilityName": "SYMMETRY MEDICAL MANUFACTURING INC",
+      "ownerName": "Tecomet",
+      "city": "CLAYPOOL",
+      "stateCode": "IN",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Manufacture Medical Device for Another Party (Contract Manufacturer)",
+        "Manufacture Medical Device"
+      ],
+      "productCodes": [
+        "HTX"
+      ],
+      "proprietaryNames": [
+        "Extra Long Grasper - No Rachet Handle",
+        "Mergence (Instruments)"
+      ]
+    },
+    {
+      "registrationNumber": "3015376545",
+      "feiNumber": "3015376545",
+      "facilityName": "IMMCO DIAGNOSTICS, INC.",
+      "ownerName": "IMMCO DIAGNOSTICS, INC.",
+      "city": "Williamsville",
+      "stateCode": "NY",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Manufacture Medical Device"
+      ],
+      "productCodes": [
+        "MOB"
+      ],
+      "proprietaryNames": [
+        "ImmuLisa"
+      ]
+    },
+    {
+      "registrationNumber": "2134947",
+      "feiNumber": "3010938185",
+      "facilityName": "GAUTHIER BIOMEDICAL, INC.",
+      "ownerName": "GAUTHIER BIOMEDICAL, INC.",
+      "city": "Grafton",
+      "stateCode": "WI",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Manufacture Medical Device for Another Party (Contract Manufacturer)"
+      ],
+      "productCodes": [
+        "GDJ"
+      ],
+      "proprietaryNames": []
+    },
+    {
+      "registrationNumber": "1616487",
+      "feiNumber": "1616487",
+      "facilityName": "STANBIO LABORATORY",
+      "ownerName": "STANBIO LABORATORY",
+      "city": "Boerne",
+      "stateCode": "TX",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Manufacture Device in the United States for Export Only"
+      ],
+      "productCodes": [
+        "JHI"
+      ],
+      "proprietaryNames": []
+    },
+    {
+      "registrationNumber": "1531174",
+      "feiNumber": "3002993297",
+      "facilityName": "NORWOOD MEDICAL LLC",
+      "ownerName": "Norwood Medical",
+      "city": "Dayton",
+      "stateCode": "OH",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Manufacture Medical Device for Another Party (Contract Manufacturer)"
+      ],
+      "productCodes": [
+        "LXH"
+      ],
+      "proprietaryNames": []
+    },
+    {
+      "registrationNumber": "2032364",
+      "feiNumber": "3003323921",
+      "facilityName": "VICTORCH MEDITEK, INC.",
+      "ownerName": "VICTORCH MEDITEK INC",
+      "city": "San Diego",
+      "stateCode": "CA",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Manufacture Device in the United States for Export Only"
+      ],
+      "productCodes": [
+        "DJC"
+      ],
+      "proprietaryNames": [
+        "FYL/MET/COC DOA Rapid Test"
+      ]
+    },
+    {
+      "registrationNumber": "1526439",
+      "feiNumber": "1526439",
+      "facilityName": "DEPUY SPINE, INC.",
+      "ownerName": "DePuy Spine, Inc.",
+      "city": "RAYNHAM",
+      "stateCode": "MA",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Develop Specifications But Do Not Manufacture At This Facility"
+      ],
+      "productCodes": [
+        "GFC"
+      ],
+      "proprietaryNames": [
+        "KANEDA PLATE DRIVER"
+      ]
+    },
+    {
+      "registrationNumber": "2246990",
+      "feiNumber": "2246990",
+      "facilityName": "J & J INSTRUMENTS, LLC",
+      "ownerName": "J&J Instruments",
+      "city": "Northbrook",
+      "stateCode": "IL",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Develop Specifications But Do Not Manufacture At This Facility"
+      ],
+      "productCodes": [
+        "EFL"
+      ],
+      "proprietaryNames": []
+    },
+    {
+      "registrationNumber": "1526534",
+      "feiNumber": "1526534",
+      "facilityName": "Sterigenics US, LLC",
+      "ownerName": "Sotera Health LLC",
+      "city": "Lewis Center",
+      "stateCode": "OH",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Sterilize Medical Device for Another Party (Contract Sterilizer)"
+      ],
+      "productCodes": [
+        "JWH"
+      ],
+      "proprietaryNames": [
+        "Sulzer Orthopedics Fluted Stems"
+      ]
+    },
+    {
+      "registrationNumber": "1450662",
+      "feiNumber": "1450662",
+      "facilityName": "Isomedix Operations, Inc.",
+      "ownerName": "STERIS Corporation",
+      "city": "Libertyville",
+      "stateCode": "IL",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Sterilize Medical Device for Another Party (Contract Sterilizer)"
+      ],
+      "productCodes": [
+        "GBX"
+      ],
+      "proprietaryNames": [
+        "AmericanCatheter5917 (SP) - American Catheter",
+        "Merit1383 (TM) - ReSolve Locking Drainage Catheter"
+      ]
+    },
+    {
+      "registrationNumber": "1219930",
+      "feiNumber": "1219930",
+      "facilityName": "Covidien",
+      "ownerName": "Covidien llc",
+      "city": "North Haven",
+      "stateCode": "CT",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Repack or Relabel Medical Device",
+        "Develop Specifications But Do Not Manufacture At This Facility",
+        "Manufacture Medical Device"
+      ],
+      "productCodes": [
+        "GAD"
+      ],
+      "proprietaryNames": [
+        "ENDO PADDLE RETRACT"
+      ]
+    },
+    {
+      "registrationNumber": "3012447612",
+      "feiNumber": "3012447612",
+      "facilityName": "Highridge Medical, LLC",
+      "ownerName": "Highridge Medical, LLC",
+      "city": "Westminster",
+      "stateCode": "CO",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Develop Specifications But Do Not Manufacture At This Facility"
+      ],
+      "productCodes": [
+        "MNI",
+        "MNH",
+        "KWQ",
+        "KWP"
+      ],
+      "proprietaryNames": []
+    },
+    {
+      "registrationNumber": "3013319212",
+      "feiNumber": "3013319212",
+      "facilityName": "ICU MEDICAL, INC.",
+      "ownerName": "ICU MEDICAL, INC.",
+      "city": "Lake Forest",
+      "stateCode": "IL",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Complaint File Establishment per 21 CFR 820.198",
+        "Develop Specifications But Do Not Manufacture At This Facility"
+      ],
+      "productCodes": [
+        "FRN",
+        "FPA",
+        "PHC"
+      ],
+      "proprietaryNames": [
+        "PLUM 360 Infusion System"
+      ]
+    },
+    {
+      "registrationNumber": "1058584",
+      "feiNumber": "1000219637",
+      "facilityName": "Sterigenics US LLC",
+      "ownerName": "Sotera Health LLC",
+      "city": "Charlotte",
+      "stateCode": "NC",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Sterilize Medical Device for Another Party (Contract Sterilizer)"
+      ],
+      "productCodes": [
+        "LYA",
+        "QSY"
+      ],
+      "proprietaryNames": [
+        "BleedArrest"
+      ]
+    },
+    {
+      "registrationNumber": "1924066",
+      "feiNumber": "1924066",
+      "facilityName": "Allied Medical LLC",
+      "ownerName": "Allied Medical LLC",
+      "city": "Earth City",
+      "stateCode": "MO",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Repack or Relabel Medical Device",
+        "Develop Specifications But Do Not Manufacture At This Facility",
+        "Manufacture Medical Device"
+      ],
+      "productCodes": [
+        "KGB"
+      ],
+      "proprietaryNames": [
+        "B AND F OXYGEN NON REBREATHING MASK"
+      ]
+    },
+    {
+      "registrationNumber": "3003418325",
+      "feiNumber": "3003418325",
+      "facilityName": "Integra LifeSciences Corporation",
+      "ownerName": "Integra LifeSciences Corporation",
+      "city": "Princeton",
+      "stateCode": "NJ",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Complaint File Establishment per 21 CFR 820.198"
+      ],
+      "productCodes": [
+        "EKP"
+      ],
+      "proprietaryNames": [
+        "Miltex",
+        "Integra"
+      ]
+    },
+    {
+      "registrationNumber": "3009351773",
+      "feiNumber": "3009351773",
+      "facilityName": "DYMEDIX DIAGNOSTICS INC",
+      "ownerName": "Dymedix Diagnostics Inc",
+      "city": "Shoreview",
+      "stateCode": "MN",
+      "countryCode": "US",
+      "expiryYear": "2027",
+      "establishmentTypes": [
+        "Develop Specifications But Do Not Manufacture At This Facility"
+      ],
+      "productCodes": [
+        "BZQ"
+      ],
+      "proprietaryNames": [
+        "Monitor, breathing frequency"
+      ]
+    },
+    {
+      "registrationNumber": "2029372",
+      "feiNumber": "1000306617",
+      "facilityName": "Diagnostic Automation/ Cortez Diagnostics Inc,.",
+      "ownerName": "Diagnostic Automation /Cortez Diagnostics Inc.",
+      "city": "Woodland Hills",
+      "stateCode": "CA",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Manufacture Device in the United States for Export Only"
+      ],
+      "productCodes": [
+        "LDJ"
+      ],
+      "proprietaryNames": [
+        "Onestep Cannabinoids InstaTest"
+      ]
+    },
+    {
+      "registrationNumber": "2027344",
+      "feiNumber": "2027344",
+      "facilityName": "ANDWIN SCIENTIFIC",
+      "ownerName": "THE ANDWIN CORP.",
+      "city": "Simi Valley",
+      "stateCode": "CA",
+      "countryCode": "US",
+      "expiryYear": "2026",
+      "establishmentTypes": [
+        "Repack or Relabel Medical Device",
+        "Develop Specifications But Do Not Manufacture At This Facility",
+        "Remanufacture Medical Device"
+      ],
+      "productCodes": [
+        "HHT"
+      ],
+      "proprietaryNames": [
+        "Safetex"
+      ]
+    }
+  ]
+}
