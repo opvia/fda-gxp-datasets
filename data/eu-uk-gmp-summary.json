@@ -1,0 +1,2183 @@
+{
+  "lastUpdated": "2026-12-07",
+  "eudraSource": "European Medicines Agency (EMA) EudraGMDP Public Database",
+  "eudraSourceUrl": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice/eudragmdp-database",
+  "mhraSource": "UK MHRA-GMDP Public Inspection Register",
+  "mhraSourceUrl": "https://cms.mhra.gov.uk/mhra/gmp",
+  "interactiveExplorer": "https://seal.run/tools/eu-uk-gmp-inspections",
+  "apiEndpoint": "https://seal.run/api/eu-uk-gmp",
+  "mcpTool": "search_eu_uk_gmp_inspections",
+  "totalNcrs": 89,
+  "euNcrCount": 81,
+  "ukMhraNcrCount": 8,
+  "prohibitionOfSupplyCount": 44,
+  "sterilityOrContaminationCount": 69,
+  "dataIntegrityOrPqsCount": 66,
+  "uniqueManufacturers": 79,
+  "uniqueCountries": 25,
+  "uniqueAuthorities": 21,
+  "byYear": [
+    {
+      "year": "2019",
+      "total": 5,
+      "eu": 5,
+      "uk": 0
+    },
+    {
+      "year": "2020",
+      "total": 4,
+      "eu": 3,
+      "uk": 1
+    },
+    {
+      "year": "2021",
+      "total": 2,
+      "eu": 2,
+      "uk": 0
+    },
+    {
+      "year": "2022",
+      "total": 1,
+      "eu": 1,
+      "uk": 0
+    },
+    {
+      "year": "2023",
+      "total": 7,
+      "eu": 5,
+      "uk": 2
+    },
+    {
+      "year": "2024",
+      "total": 18,
+      "eu": 17,
+      "uk": 1
+    },
+    {
+      "year": "2025",
+      "total": 19,
+      "eu": 18,
+      "uk": 1
+    },
+    {
+      "year": "2026",
+      "total": 33,
+      "eu": 30,
+      "uk": 3
+    }
+  ],
+  "byAction": [
+    {
+      "slug": "prohibition-of-supply",
+      "label": "Prohibition of Supply",
+      "count": 44
+    },
+    {
+      "slug": "batch-recall",
+      "label": "Batch Recall Assessment / Action",
+      "count": 37
+    },
+    {
+      "slug": "suspension-revocation-ma",
+      "label": "Marketing Authorisation Action",
+      "count": 26
+    },
+    {
+      "slug": "withdrawal-gmpc",
+      "label": "Withdrawal of GMP Certificate",
+      "count": 23
+    },
+    {
+      "slug": "suspension-revocation-mia",
+      "label": "MIA Suspension / Revocation",
+      "count": 21
+    },
+    {
+      "slug": "cep-suspension",
+      "label": "EDQM CEP Suspension / Voiding",
+      "count": 18
+    }
+  ],
+  "deficiencies": [
+    {
+      "slug": "cross-contamination-premises",
+      "label": "Chapters 3 & 5: Cross-Contamination, Premises, HVAC & Production",
+      "shortLabel": "Cross-Contamination & Premises (Ch. 3 & 5)",
+      "euGmpRef": "EU GMP Part I Chapters 3 & 5 & EMA HBEL Guideline",
+      "mhraChapters": [
+        "Chapter 3",
+        "Chapter 5"
+      ],
+      "learnHref": "/learn/eu-gmp-chapter-5",
+      "learnLabel": "EU GMP Chapter 5 (Production & Cross-Contamination) guide",
+      "summary": "Deficiencies in preventing mix-ups and cross-contamination, dilapidated facilities or equipment, HVAC differential pressure excursions, line-clearance gaps, pest control and inadequate warehousing or dispensing segregation.",
+      "qpChecklist": [
+        "Maintain toxicological Health-Based Exposure Limit (HBEL / PDE) assessments and dedicated/segregated controls for high-potency or sensitising products.",
+        "Monitor cleanroom and manufacturing HVAC pressure differentials continuously with calibrated alarms and documented excursion investigations.",
+        "Enforce line clearance, material reconciliation, closed-transfer cleaning and warehouse quarantine/dispensing verification on every batch."
+      ],
+      "ncrCount": 66,
+      "ncrSharePct": 74,
+      "euNcrCount": 61,
+      "ukNcrCount": 5,
+      "mhraTotalCitations": 2239,
+      "mhra2019Citations": 1017,
+      "mhra2018Citations": 1222,
+      "mhraCritical": 41,
+      "mhraMajor": 709,
+      "mhraOther": 1489,
+      "topMhraClauses": [
+        {
+          "chapter": "Chapter 5",
+          "reference": "C5.20",
+          "total": 112,
+          "c2019": 58,
+          "c2018": 54,
+          "critical": 3,
+          "major": 67,
+          "other": 42
+        },
+        {
+          "chapter": "Chapter 3",
+          "reference": "C3.34",
+          "total": 99,
+          "c2019": 47,
+          "c2018": 52,
+          "critical": 3,
+          "major": 25,
+          "other": 71
+        },
+        {
+          "chapter": "Chapter 3",
+          "reference": "C3.19",
+          "total": 98,
+          "c2019": 40,
+          "c2018": 58,
+          "critical": 0,
+          "major": 16,
+          "other": 82
+        },
+        {
+          "chapter": "Chapter 3",
+          "reference": "C3.41",
+          "total": 96,
+          "c2019": 44,
+          "c2018": 52,
+          "critical": 0,
+          "major": 13,
+          "other": 83
+        },
+        {
+          "chapter": "Chapter 5",
+          "reference": "C5.27",
+          "total": 94,
+          "c2019": 44,
+          "c2018": 50,
+          "critical": 1,
+          "major": 21,
+          "other": 72
+        },
+        {
+          "chapter": "Chapter 5",
+          "reference": "C5.19",
+          "total": 86,
+          "c2019": 38,
+          "c2018": 48,
+          "critical": 4,
+          "major": 46,
+          "other": 36
+        },
+        {
+          "chapter": "Chapter 3",
+          "reference": "C3.2",
+          "total": 81,
+          "c2019": 35,
+          "c2018": 46,
+          "critical": 3,
+          "major": 23,
+          "other": 55
+        },
+        {
+          "chapter": "Chapter 5",
+          "reference": "c5.10",
+          "total": 78,
+          "c2019": 35,
+          "c2018": 43,
+          "critical": 3,
+          "major": 33,
+          "other": 42
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 23
+        },
+        {
+          "name": "China",
+          "slug": "china",
+          "count": 9
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 7
+        },
+        {
+          "name": "Poland",
+          "slug": "poland",
+          "count": 4
+        },
+        {
+          "name": "Spain",
+          "slug": "spain",
+          "count": 2
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "count": 2
+        },
+        {
+          "name": "United States",
+          "slug": "united-states",
+          "count": 2
+        },
+        {
+          "name": "Taiwan",
+          "slug": "taiwan",
+          "count": 2
+        }
+      ],
+      "reportIds": [
+        "eu-188112-glukem-biocare-private-limited",
+        "eu-188001-het-nederlands-kanker-instituut-anto",
+        "eu-187964-het-nederlands-kanker-instituut-anto",
+        "eu-187963-het-nederlands-kanker-instituut-anto",
+        "eu-187962-het-nederlands-kanker-instituut-anto",
+        "eu-187807-ocb-pharmaceutical-s-r-l",
+        "eu-187670-xi-an-guokang-ruijin-pharmaceutical-",
+        "eu-187173-aculife-healthcare-private-limited",
+        "eu-187127-lianyungang-guike-pharmaceutical-co-",
+        "eu-186887-ananta-medicare-limited",
+        "eu-186598-avlab-s-r-l",
+        "eu-186339-laboratorios-eurisko-s-l",
+        "eu-186348-technophage-investigacao-e-desenvolv",
+        "mhra-insp-gmp-5216519076958-0001",
+        "eu-185690-bio-thera-solutions-ltd",
+        "eu-185129-intervet-inc",
+        "eu-185010-navesta-pharmaceuticals-pvt-ltd",
+        "eu-184851-zenzi-pharmaceutical-industries-priv",
+        "eu-184499-produlab-pharma-b-v",
+        "eu-184495-veyx-pharma-b-v",
+        "eu-184498-produlab-pharma-production-b-v",
+        "eu-184408-swiss-parenterals-limited",
+        "eu-184409-swiss-parenterals-limited",
+        "eu-184031-eugia-pharma-specialities-limited",
+        "eu-183571-halewood-laboratories-private-limite",
+        "eu-183003-finecure-pharmaceuticals-limited",
+        "eu-181576-sm-biomed-sdn-bhd",
+        "eu-182060-world-markets-sp-z-o-o",
+        "eu-181452-ningxia-taiyicin-biotech-co-ltd",
+        "eu-180165-indeus-life-sciences-private-limited",
+        "eu-179579-mera-cannabis-corp",
+        "eu-179568-ilko-ilac-sanayi-ve-ticaret-a-s",
+        "eu-180341-zim-laboratories-limited",
+        "eu-177533-karoo-bioscience-pty-ltd",
+        "eu-177178-nectar-life-sciences-limited",
+        "eu-184843-ceph-lifesciences-private-limited",
+        "mhra-uk-gmp-27485-insp-gmp-27485992430-0002",
+        "eu-175388-maithili-life-sciences-private-limit",
+        "eu-174931-yung-shin-pharm-ind-co-ltd",
+        "eu-173624-algorithm-s-a-l",
+        "eu-173560-maxheal-pharmaceuticals-india-limite",
+        "eu-172256-przedsiebiorstwo-farmaceutyczne-okon",
+        "eu-172258-przedsiebiorstwo-farmaceutyczne-okon",
+        "eu-172257-przedsiebiorstwo-farmaceutyczne-okon",
+        "eu-171615-anhui-bayi-chemical-industry-co-ltd",
+        "eu-170757-terhormon-s-p-a",
+        "eu-170831-emil-pharmaceutical-industries-priva",
+        "mhra-insp-gmp-1790713988-0036",
+        "eu-169439-akriti-pharmaceuticals-private-limit",
+        "eu-169309-everest-organics-limited",
+        "eu-169602-pt-novell-pharmaceutical-laboratorie",
+        "eu-168136-liaoyuan-city-baikang-pharmaceutical",
+        "eu-167786-haimen-pharma-inc",
+        "eu-166971-saga-lifesciences-limited",
+        "eu-163487-beximco-pharmaceuticals-limited",
+        "mhra-insp-gmp-5174718953344-0001-ncr",
+        "eu-162107-givaudan-lavirotte",
+        "eu-146009-emergent-manufacturing-operations-ba",
+        "eu-129602-plazmacentrum-korlatolt-felelossegu-",
+        "eu-125802-legacy-pharmaceuticals-switzerland-g",
+        "eu-85650-dishman-carbogen-amcis-limited",
+        "mhra-uk-gmp-34063-insp-gmp-34063627590-0001-ncr",
+        "eu-74759-medopharm-private-limited",
+        "eu-63181-vakos-xt-a-s",
+        "eu-63220-vakos-xt-a-s",
+        "eu-57137-jiangxi-dongfeng-pharmaceutical-co-l"
+      ]
+    },
+    {
+      "slug": "documentation-data-integrity",
+      "label": "Chapter 4: Documentation, ALCOA+ Data Integrity & Batch Records",
+      "shortLabel": "Documentation & Data Integrity (Ch. 4)",
+      "euGmpRef": "EU GMP Part I Chapter 4 & MHRA GxP Data Integrity Guidance",
+      "mhraChapters": [
+        "Chapter 4",
+        "DI"
+      ],
+      "learnHref": "/learn/eu-gmp-chapter-4",
+      "learnLabel": "EU GMP Chapter 4 (Documentation) guide",
+      "summary": "Unreliable, incomplete, backdated or falsified GMP records, missing raw data, inadequate Master Batch Record instructions, poor Good Documentation Practice (GDocP) and unverified contemporaneous entries.",
+      "qpChecklist": [
+        "Enforce ALCOA+ controls across batch records, logbooks and QC raw data so records cannot be overwritten, recreated or selectively discarded.",
+        "Reconcile Master Batch Record (MBR) instructions against registered Marketing Authorisation dossiers and executed batch records (EU GMP 4.1–4.8).",
+        "Verify contemporaneous entry timestamps, blank-form issuance controls and true-copy verification workflows before QP certification."
+      ],
+      "ncrCount": 53,
+      "ncrSharePct": 60,
+      "euNcrCount": 49,
+      "ukNcrCount": 4,
+      "mhraTotalCitations": 1461,
+      "mhra2019Citations": 700,
+      "mhra2018Citations": 761,
+      "mhraCritical": 17,
+      "mhraMajor": 344,
+      "mhraOther": 1100,
+      "topMhraClauses": [
+        {
+          "chapter": "Chapter 4",
+          "reference": "C4.8",
+          "total": 244,
+          "c2019": 103,
+          "c2018": 141,
+          "critical": 5,
+          "major": 52,
+          "other": 187
+        },
+        {
+          "chapter": "Chapter 4",
+          "reference": "C4.3",
+          "total": 209,
+          "c2019": 103,
+          "c2018": 106,
+          "critical": 1,
+          "major": 47,
+          "other": 161
+        },
+        {
+          "chapter": "Chapter 4",
+          "reference": "C4.1",
+          "total": 199,
+          "c2019": 87,
+          "c2018": 112,
+          "critical": 1,
+          "major": 51,
+          "other": 147
+        },
+        {
+          "chapter": "Chapter 4",
+          "reference": "C4.2",
+          "total": 162,
+          "c2019": 82,
+          "c2018": 80,
+          "critical": 1,
+          "major": 39,
+          "other": 122
+        },
+        {
+          "chapter": "Chapter 4",
+          "reference": "Chapter 4 Principle",
+          "total": 139,
+          "c2019": 80,
+          "c2018": 59,
+          "critical": 3,
+          "major": 45,
+          "other": 91
+        },
+        {
+          "chapter": "Chapter 4",
+          "reference": "C4.5",
+          "total": 113,
+          "c2019": 60,
+          "c2018": 53,
+          "critical": 0,
+          "major": 15,
+          "other": 98
+        },
+        {
+          "chapter": "Chapter 4",
+          "reference": "C4.4",
+          "total": 52,
+          "c2019": 14,
+          "c2018": 38,
+          "critical": 0,
+          "major": 13,
+          "other": 39
+        },
+        {
+          "chapter": "Chapter 4",
+          "reference": "C4.29",
+          "total": 41,
+          "c2019": 19,
+          "c2018": 22,
+          "critical": 0,
+          "major": 8,
+          "other": 33
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 23
+        },
+        {
+          "name": "China",
+          "slug": "china",
+          "count": 7
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 5
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "count": 4
+        },
+        {
+          "name": "Spain",
+          "slug": "spain",
+          "count": 2
+        },
+        {
+          "name": "Czechia",
+          "slug": "czechia",
+          "count": 2
+        },
+        {
+          "name": "South Africa",
+          "slug": "south-africa",
+          "count": 2
+        },
+        {
+          "name": "Portugal",
+          "slug": "portugal",
+          "count": 1
+        }
+      ],
+      "reportIds": [
+        "eu-188112-glukem-biocare-private-limited",
+        "eu-188001-het-nederlands-kanker-instituut-anto",
+        "eu-187964-het-nederlands-kanker-instituut-anto",
+        "eu-187963-het-nederlands-kanker-instituut-anto",
+        "eu-187962-het-nederlands-kanker-instituut-anto",
+        "eu-187807-ocb-pharmaceutical-s-r-l",
+        "eu-187670-xi-an-guokang-ruijin-pharmaceutical-",
+        "eu-187127-lianyungang-guike-pharmaceutical-co-",
+        "eu-186968-belgica-de-weerd-b-v",
+        "eu-186887-ananta-medicare-limited",
+        "eu-186598-avlab-s-r-l",
+        "eu-186339-laboratorios-eurisko-s-l",
+        "eu-186348-technophage-investigacao-e-desenvolv",
+        "eu-186143-sichuan-new-hawk-biotechnology-co-lt",
+        "mhra-insp-gmp-5216519076958-0001",
+        "eu-185129-intervet-inc",
+        "eu-184851-zenzi-pharmaceutical-industries-priv",
+        "eu-184816-cadchem-laboratories-limited",
+        "eu-184408-swiss-parenterals-limited",
+        "eu-184409-swiss-parenterals-limited",
+        "eu-184031-eugia-pharma-specialities-limited",
+        "eu-183571-halewood-laboratories-private-limite",
+        "eu-181726-fagofarma-s-r-o",
+        "eu-181727-fagofarma-s-r-o",
+        "eu-181452-ningxia-taiyicin-biotech-co-ltd",
+        "eu-180434-valpharma-international-s-p-a",
+        "eu-180435-valpharma-international-s-p-a",
+        "eu-180165-indeus-life-sciences-private-limited",
+        "eu-179579-mera-cannabis-corp",
+        "eu-179568-ilko-ilac-sanayi-ve-ticaret-a-s",
+        "eu-180341-zim-laboratories-limited",
+        "eu-177261-vinlab-pharma-pty-ltd",
+        "eu-177533-karoo-bioscience-pty-ltd",
+        "eu-177178-nectar-life-sciences-limited",
+        "eu-184843-ceph-lifesciences-private-limited",
+        "mhra-uk-gmp-27485-insp-gmp-27485992430-0002",
+        "eu-175388-maithili-life-sciences-private-limit",
+        "eu-173560-maxheal-pharmaceuticals-india-limite",
+        "eu-170757-terhormon-s-p-a",
+        "eu-170831-emil-pharmaceutical-industries-priva",
+        "mhra-insp-gmp-1790713988-0036",
+        "eu-169439-akriti-pharmaceuticals-private-limit",
+        "eu-169309-everest-organics-limited",
+        "eu-168136-liaoyuan-city-baikang-pharmaceutical",
+        "eu-167786-haimen-pharma-inc",
+        "eu-166971-saga-lifesciences-limited",
+        "eu-163487-beximco-pharmaceuticals-limited",
+        "eu-162107-givaudan-lavirotte",
+        "eu-156891-bda-health-care-private-limited",
+        "eu-129602-plazmacentrum-korlatolt-felelossegu-",
+        "eu-85650-dishman-carbogen-amcis-limited",
+        "mhra-uk-gmp-34063-insp-gmp-34063627590-0001-ncr",
+        "eu-63486-mehta-api-pvt-ltd"
+      ]
+    },
+    {
+      "slug": "pharmaceutical-quality-system",
+      "label": "Chapter 1: Pharmaceutical Quality System (PQS), CAPA & Deviations",
+      "shortLabel": "PQS, CAPA & Deviations (Ch. 1)",
+      "euGmpRef": "EU GMP Part I Chapter 1 & ICH Q10",
+      "mhraChapters": [
+        "Chapter 1",
+        "Chapter 9"
+      ],
+      "learnHref": "/learn/eu-gmp-chapter-1",
+      "learnLabel": "EU GMP Chapter 1 (Pharmaceutical Quality System) guide",
+      "summary": "Systemic failures in Pharmaceutical Quality System (PQS) governance, root-cause investigations (C1.4(xiv)), CAPA effectiveness verification, Quality Risk Management (QRM), change control and senior management oversight.",
+      "qpChecklist": [
+        "Verify every deviation and OOS investigation establishes true scientific root cause (EU GMP 1.4(xiv)) rather than defaulting to operator retraining.",
+        "Audit open CAPA effectiveness checks and Product Quality Reviews (PQR, Chapter 1.10) across every EU/UK licensed dosage form.",
+        "Confirm senior management review minutes document unresolved quality risks, resource gaps and overdue change controls before inspection."
+      ],
+      "ncrCount": 52,
+      "ncrSharePct": 58,
+      "euNcrCount": 48,
+      "ukNcrCount": 4,
+      "mhraTotalCitations": 2904,
+      "mhra2019Citations": 1344,
+      "mhra2018Citations": 1560,
+      "mhraCritical": 99,
+      "mhraMajor": 1430,
+      "mhraOther": 1375,
+      "topMhraClauses": [
+        {
+          "chapter": "Chapter 1",
+          "reference": "C1.4(xiv)",
+          "total": 455,
+          "c2019": 210,
+          "c2018": 245,
+          "critical": 15,
+          "major": 225,
+          "other": 215
+        },
+        {
+          "chapter": "Chapter 1",
+          "reference": "C1.8(vii)",
+          "total": 267,
+          "c2019": 111,
+          "c2018": 156,
+          "critical": 10,
+          "major": 150,
+          "other": 107
+        },
+        {
+          "chapter": "Chapter 1",
+          "reference": "C1.4(viii)",
+          "total": 227,
+          "c2019": 101,
+          "c2018": 126,
+          "critical": 10,
+          "major": 116,
+          "other": 101
+        },
+        {
+          "chapter": "Chapter 1",
+          "reference": "C1.4(xii)",
+          "total": 184,
+          "c2019": 82,
+          "c2018": 102,
+          "critical": 5,
+          "major": 94,
+          "other": 85
+        },
+        {
+          "chapter": "Chapter 1",
+          "reference": "C1.4(xiii)",
+          "total": 122,
+          "c2019": 56,
+          "c2018": 66,
+          "critical": 2,
+          "major": 66,
+          "other": 54
+        },
+        {
+          "chapter": "Chapter 1",
+          "reference": "C1.6",
+          "total": 121,
+          "c2019": 65,
+          "c2018": 56,
+          "critical": 3,
+          "major": 72,
+          "other": 46
+        },
+        {
+          "chapter": "Chapter 1",
+          "reference": "C1.8(iv)",
+          "total": 92,
+          "c2019": 48,
+          "c2018": 44,
+          "critical": 1,
+          "major": 27,
+          "other": 64
+        },
+        {
+          "chapter": "Chapter 1",
+          "reference": "C1.5",
+          "total": 87,
+          "c2019": 40,
+          "c2018": 47,
+          "critical": 5,
+          "major": 64,
+          "other": 18
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 20
+        },
+        {
+          "name": "China",
+          "slug": "china",
+          "count": 6
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 4
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "count": 4
+        },
+        {
+          "name": "Czechia",
+          "slug": "czechia",
+          "count": 4
+        },
+        {
+          "name": "United Kingdom",
+          "slug": "united-kingdom",
+          "count": 3
+        },
+        {
+          "name": "Spain",
+          "slug": "spain",
+          "count": 2
+        },
+        {
+          "name": "South Africa",
+          "slug": "south-africa",
+          "count": 2
+        }
+      ],
+      "reportIds": [
+        "eu-188001-het-nederlands-kanker-instituut-anto",
+        "eu-187964-het-nederlands-kanker-instituut-anto",
+        "eu-187963-het-nederlands-kanker-instituut-anto",
+        "eu-187962-het-nederlands-kanker-instituut-anto",
+        "eu-187807-ocb-pharmaceutical-s-r-l",
+        "eu-187670-xi-an-guokang-ruijin-pharmaceutical-",
+        "eu-187127-lianyungang-guike-pharmaceutical-co-",
+        "mhra-insp-gmpgdpimp-32214798-0032h",
+        "mhra-insp-gmpgdpimp-32214798-0032i",
+        "eu-186598-avlab-s-r-l",
+        "eu-186339-laboratorios-eurisko-s-l",
+        "eu-186348-technophage-investigacao-e-desenvolv",
+        "eu-186143-sichuan-new-hawk-biotechnology-co-lt",
+        "mhra-insp-gmp-5216519076958-0001",
+        "eu-184851-zenzi-pharmaceutical-industries-priv",
+        "eu-184816-cadchem-laboratories-limited",
+        "eu-184408-swiss-parenterals-limited",
+        "eu-184409-swiss-parenterals-limited",
+        "eu-184031-eugia-pharma-specialities-limited",
+        "eu-183571-halewood-laboratories-private-limite",
+        "eu-183003-finecure-pharmaceuticals-limited",
+        "eu-182734-hebei-shengxue-dacheng-pharmaceutica",
+        "eu-181726-fagofarma-s-r-o",
+        "eu-181727-fagofarma-s-r-o",
+        "eu-181576-sm-biomed-sdn-bhd",
+        "eu-181452-ningxia-taiyicin-biotech-co-ltd",
+        "eu-180434-valpharma-international-s-p-a",
+        "eu-180435-valpharma-international-s-p-a",
+        "eu-180165-indeus-life-sciences-private-limited",
+        "eu-180341-zim-laboratories-limited",
+        "eu-177261-vinlab-pharma-pty-ltd",
+        "eu-177533-karoo-bioscience-pty-ltd",
+        "eu-177178-nectar-life-sciences-limited",
+        "eu-184843-ceph-lifesciences-private-limited",
+        "eu-175388-maithili-life-sciences-private-limit",
+        "eu-170757-terhormon-s-p-a",
+        "eu-170625-amara-labs-private-limited",
+        "eu-169439-akriti-pharmaceuticals-private-limit",
+        "eu-169309-everest-organics-limited",
+        "eu-168159-cubit-lifesciences-limited-liability",
+        "eu-167786-haimen-pharma-inc",
+        "eu-166971-saga-lifesciences-limited",
+        "eu-163487-beximco-pharmaceuticals-limited",
+        "eu-162107-givaudan-lavirotte",
+        "mhra-insp-gmpimp-4633414567004-0007",
+        "eu-156891-bda-health-care-private-limited",
+        "eu-141264-anthroposan-homoeopharm-produktionsg",
+        "eu-125802-legacy-pharmaceuticals-switzerland-g",
+        "eu-63960-zenabis-ltd",
+        "eu-63486-mehta-api-pvt-ltd",
+        "eu-63181-vakos-xt-a-s",
+        "eu-63220-vakos-xt-a-s"
+      ]
+    },
+    {
+      "slug": "quality-control-oos-testing",
+      "label": "Chapter 6: Quality Control Labs, OOS/OOT & Stability Testing",
+      "shortLabel": "QC Labs, OOS & Stability (Ch. 6)",
+      "euGmpRef": "EU GMP Part I Chapter 6 & MHRA OOS Guidance",
+      "mhraChapters": [
+        "Chapter 6",
+        "Annex 19"
+      ],
+      "learnHref": "/learn/eu-gmp-chapter-6",
+      "learnLabel": "EU GMP Chapter 6 (Quality Control) guide",
+      "summary": "Inadequate Out-of-Specification (OOS) and Out-of-Trend (OOT) investigations, testing into compliance, unvalidated analytical methods, missing stability pulls, poor reference-standard management and chromatographic integration issues.",
+      "qpChecklist": [
+        "Follow strict Phase I laboratory and Phase II full manufacturing OOS investigation procedures without invalidating failing results on unverified lab error.",
+        "Lock chromatographic CDS audit trails, manual integration rules and analytical method transfer/validation records under independent QC review.",
+        "Track ongoing stability schedules, chamber excursions and reference-standard expiry with automated alerts before batch certification."
+      ],
+      "ncrCount": 51,
+      "ncrSharePct": 57,
+      "euNcrCount": 51,
+      "ukNcrCount": 0,
+      "mhraTotalCitations": 609,
+      "mhra2019Citations": 252,
+      "mhra2018Citations": 357,
+      "mhraCritical": 10,
+      "mhraMajor": 191,
+      "mhraOther": 408,
+      "topMhraClauses": [
+        {
+          "chapter": "Chapter 6",
+          "reference": "C6.19",
+          "total": 73,
+          "c2019": 31,
+          "c2018": 42,
+          "critical": 1,
+          "major": 16,
+          "other": 56
+        },
+        {
+          "chapter": "Chapter 6",
+          "reference": "C6.9",
+          "total": 70,
+          "c2019": 31,
+          "c2018": 39,
+          "critical": 2,
+          "major": 26,
+          "other": 42
+        },
+        {
+          "chapter": "Chapter 6",
+          "reference": "C6.12",
+          "total": 43,
+          "c2019": 17,
+          "c2018": 26,
+          "critical": 0,
+          "major": 8,
+          "other": 35
+        },
+        {
+          "chapter": "Chapter 6",
+          "reference": "C6.15",
+          "total": 42,
+          "c2019": 17,
+          "c2018": 25,
+          "critical": 2,
+          "major": 17,
+          "other": 23
+        },
+        {
+          "chapter": "Chapter 6",
+          "reference": "C6.35",
+          "total": 40,
+          "c2019": 19,
+          "c2018": 21,
+          "critical": 1,
+          "major": 19,
+          "other": 20
+        },
+        {
+          "chapter": "Chapter 6",
+          "reference": "C6.16",
+          "total": 33,
+          "c2019": 14,
+          "c2018": 19,
+          "critical": 1,
+          "major": 9,
+          "other": 23
+        },
+        {
+          "chapter": "Chapter 6",
+          "reference": "C6.13",
+          "total": 20,
+          "c2019": 10,
+          "c2018": 10,
+          "critical": 0,
+          "major": 5,
+          "other": 15
+        },
+        {
+          "chapter": "Chapter 6",
+          "reference": "C6.7(iv)",
+          "total": 19,
+          "c2019": 10,
+          "c2018": 9,
+          "critical": 0,
+          "major": 6,
+          "other": 13
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 22
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 8
+        },
+        {
+          "name": "China",
+          "slug": "china",
+          "count": 7
+        },
+        {
+          "name": "Czechia",
+          "slug": "czechia",
+          "count": 3
+        },
+        {
+          "name": "Spain",
+          "slug": "spain",
+          "count": 1
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "count": 1
+        },
+        {
+          "name": "Portugal",
+          "slug": "portugal",
+          "count": 1
+        },
+        {
+          "name": "Sri Lanka",
+          "slug": "sri-lanka",
+          "count": 1
+        }
+      ],
+      "reportIds": [
+        "eu-188112-glukem-biocare-private-limited",
+        "eu-188001-het-nederlands-kanker-instituut-anto",
+        "eu-187964-het-nederlands-kanker-instituut-anto",
+        "eu-187963-het-nederlands-kanker-instituut-anto",
+        "eu-187962-het-nederlands-kanker-instituut-anto",
+        "eu-187807-ocb-pharmaceutical-s-r-l",
+        "eu-187670-xi-an-guokang-ruijin-pharmaceutical-",
+        "eu-187173-aculife-healthcare-private-limited",
+        "eu-186968-belgica-de-weerd-b-v",
+        "eu-186887-ananta-medicare-limited",
+        "eu-186598-avlab-s-r-l",
+        "eu-186348-technophage-investigacao-e-desenvolv",
+        "eu-186143-sichuan-new-hawk-biotechnology-co-lt",
+        "eu-185690-bio-thera-solutions-ltd",
+        "eu-185010-navesta-pharmaceuticals-pvt-ltd",
+        "eu-184851-zenzi-pharmaceutical-industries-priv",
+        "eu-184816-cadchem-laboratories-limited",
+        "eu-184499-produlab-pharma-b-v",
+        "eu-184495-veyx-pharma-b-v",
+        "eu-184498-produlab-pharma-production-b-v",
+        "eu-184408-swiss-parenterals-limited",
+        "eu-184409-swiss-parenterals-limited",
+        "eu-184062-sun-pharmaceutical-industries-limite",
+        "eu-184031-eugia-pharma-specialities-limited",
+        "eu-183571-halewood-laboratories-private-limite",
+        "eu-183003-finecure-pharmaceuticals-limited",
+        "eu-181726-fagofarma-s-r-o",
+        "eu-181727-fagofarma-s-r-o",
+        "eu-182060-world-markets-sp-z-o-o",
+        "eu-181452-ningxia-taiyicin-biotech-co-ltd",
+        "eu-180165-indeus-life-sciences-private-limited",
+        "eu-179579-mera-cannabis-corp",
+        "eu-179568-ilko-ilac-sanayi-ve-ticaret-a-s",
+        "eu-180341-zim-laboratories-limited",
+        "eu-177261-vinlab-pharma-pty-ltd",
+        "eu-177178-nectar-life-sciences-limited",
+        "eu-184843-ceph-lifesciences-private-limited",
+        "eu-175388-maithili-life-sciences-private-limit",
+        "eu-173624-algorithm-s-a-l",
+        "eu-171378-avenza-pharmaceuticals-private-limit",
+        "eu-170625-amara-labs-private-limited",
+        "eu-169439-akriti-pharmaceuticals-private-limit",
+        "eu-169309-everest-organics-limited",
+        "eu-169602-pt-novell-pharmaceutical-laboratorie",
+        "eu-168136-liaoyuan-city-baikang-pharmaceutical",
+        "eu-167786-haimen-pharma-inc",
+        "eu-166971-saga-lifesciences-limited",
+        "eu-159254-linde-gaz-romania-s-r-l",
+        "eu-156891-bda-health-care-private-limited",
+        "eu-63181-vakos-xt-a-s",
+        "eu-57137-jiangxi-dongfeng-pharmaceutical-co-l"
+      ]
+    },
+    {
+      "slug": "qualification-validation-annex-15",
+      "label": "Annex 15: Process Validation, Cleaning Validation & Qualification",
+      "shortLabel": "Validation & Qualification (Annex 15)",
+      "euGmpRef": "EU GMP Annex 15: Qualification and Validation",
+      "mhraChapters": [
+        "Annex 15"
+      ],
+      "learnHref": "/learn/eu-gmp-annex-15",
+      "learnLabel": "EU GMP Annex 15 (Qualification & Validation) guide",
+      "summary": "Incomplete IQ/OQ/PQ equipment and utility qualification, deficient commercial process validation and reproducibility evidence, inadequate cleaning validation carry-over limits and missing Ongoing Process Verification (OPV).",
+      "qpChecklist": [
+        "Verify every commercial product and equipment train has current IQ/OQ/PQ, process validation (PPQ) and Stage 3 Ongoing Process Verification (OPV) trends.",
+        "Base cleaning validation MACO/HBEL residue limits on worst-case dirty hold times, swab recovery studies and visually clean verification.",
+        "Ensure requalification schedules and change-control impact assessments trigger revalidation whenever equipment or process parameters change."
+      ],
+      "ncrCount": 43,
+      "ncrSharePct": 48,
+      "euNcrCount": 43,
+      "ukNcrCount": 0,
+      "mhraTotalCitations": 1083,
+      "mhra2019Citations": 472,
+      "mhra2018Citations": 611,
+      "mhraCritical": 17,
+      "mhraMajor": 472,
+      "mhraOther": 594,
+      "topMhraClauses": [
+        {
+          "chapter": "Annex 15",
+          "reference": "A15.4.1",
+          "total": 45,
+          "c2019": 22,
+          "c2018": 23,
+          "critical": 0,
+          "major": 14,
+          "other": 31
+        },
+        {
+          "chapter": "Annex 15",
+          "reference": "A15.2.9",
+          "total": 44,
+          "c2019": 25,
+          "c2018": 19,
+          "critical": 0,
+          "major": 13,
+          "other": 31
+        },
+        {
+          "chapter": "Annex 15",
+          "reference": "A15.11.4",
+          "total": 44,
+          "c2019": 23,
+          "c2018": 21,
+          "critical": 0,
+          "major": 23,
+          "other": 21
+        },
+        {
+          "chapter": "Annex 15",
+          "reference": "A15.1.7",
+          "total": 38,
+          "c2019": 15,
+          "c2018": 23,
+          "critical": 0,
+          "major": 18,
+          "other": 20
+        },
+        {
+          "chapter": "Annex 15",
+          "reference": "A15.2.8",
+          "total": 37,
+          "c2019": 12,
+          "c2018": 25,
+          "critical": 0,
+          "major": 10,
+          "other": 27
+        },
+        {
+          "chapter": "Annex 15",
+          "reference": "A15.2.4",
+          "total": 36,
+          "c2019": 18,
+          "c2018": 18,
+          "critical": 0,
+          "major": 12,
+          "other": 24
+        },
+        {
+          "chapter": "Annex 15",
+          "reference": "A15.4.2",
+          "total": 31,
+          "c2019": 8,
+          "c2018": 23,
+          "critical": 0,
+          "major": 6,
+          "other": 25
+        },
+        {
+          "chapter": "Annex 15",
+          "reference": "A15.5.7",
+          "total": 30,
+          "c2019": 11,
+          "c2018": 19,
+          "critical": 0,
+          "major": 12,
+          "other": 18
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 16
+        },
+        {
+          "name": "China",
+          "slug": "china",
+          "count": 7
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 4
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "count": 3
+        },
+        {
+          "name": "Czechia",
+          "slug": "czechia",
+          "count": 3
+        },
+        {
+          "name": "South Africa",
+          "slug": "south-africa",
+          "count": 2
+        },
+        {
+          "name": "Malaysia",
+          "slug": "malaysia",
+          "count": 1
+        },
+        {
+          "name": "Canada",
+          "slug": "canada",
+          "count": 1
+        }
+      ],
+      "reportIds": [
+        "eu-188112-glukem-biocare-private-limited",
+        "eu-188001-het-nederlands-kanker-instituut-anto",
+        "eu-187964-het-nederlands-kanker-instituut-anto",
+        "eu-187963-het-nederlands-kanker-instituut-anto",
+        "eu-187962-het-nederlands-kanker-instituut-anto",
+        "eu-187670-xi-an-guokang-ruijin-pharmaceutical-",
+        "eu-187173-aculife-healthcare-private-limited",
+        "eu-187127-lianyungang-guike-pharmaceutical-co-",
+        "eu-186598-avlab-s-r-l",
+        "eu-185690-bio-thera-solutions-ltd",
+        "eu-184409-swiss-parenterals-limited",
+        "eu-184062-sun-pharmaceutical-industries-limite",
+        "eu-183571-halewood-laboratories-private-limite",
+        "eu-182734-hebei-shengxue-dacheng-pharmaceutica",
+        "eu-181726-fagofarma-s-r-o",
+        "eu-181727-fagofarma-s-r-o",
+        "eu-181576-sm-biomed-sdn-bhd",
+        "eu-180434-valpharma-international-s-p-a",
+        "eu-180435-valpharma-international-s-p-a",
+        "eu-180165-indeus-life-sciences-private-limited",
+        "eu-179579-mera-cannabis-corp",
+        "eu-177261-vinlab-pharma-pty-ltd",
+        "eu-177533-karoo-bioscience-pty-ltd",
+        "eu-177178-nectar-life-sciences-limited",
+        "eu-184843-ceph-lifesciences-private-limited",
+        "eu-175388-maithili-life-sciences-private-limit",
+        "eu-173624-algorithm-s-a-l",
+        "eu-171615-anhui-bayi-chemical-industry-co-ltd",
+        "eu-171378-avenza-pharmaceuticals-private-limit",
+        "eu-170831-emil-pharmaceutical-industries-priva",
+        "eu-170625-amara-labs-private-limited",
+        "eu-169602-pt-novell-pharmaceutical-laboratorie",
+        "eu-168136-liaoyuan-city-baikang-pharmaceutical",
+        "eu-167786-haimen-pharma-inc",
+        "eu-166971-saga-lifesciences-limited",
+        "eu-163487-beximco-pharmaceuticals-limited",
+        "eu-162107-givaudan-lavirotte",
+        "eu-156891-bda-health-care-private-limited",
+        "eu-129602-plazmacentrum-korlatolt-felelossegu-",
+        "eu-125802-legacy-pharmaceuticals-switzerland-g",
+        "eu-85650-dishman-carbogen-amcis-limited",
+        "eu-63486-mehta-api-pvt-ltd",
+        "eu-63181-vakos-xt-a-s"
+      ]
+    },
+    {
+      "slug": "sterility-assurance-annex-1",
+      "label": "Annex 1: Sterility Assurance, Aseptic Processing & CCS",
+      "shortLabel": "Sterility & Annex 1 CCS",
+      "euGmpRef": "EU GMP Annex 1 (2022 Revision): Sterile Medicinal Products",
+      "mhraChapters": [
+        "Annex 1"
+      ],
+      "learnHref": "/learn/what-is-eu-gmp-annex-1",
+      "learnLabel": "EU GMP Annex 1 (Sterile Manufacturing & CCS) guide",
+      "summary": "Critical sterility assurance failures including incomplete Contamination Control Strategies (CCS), deficient aseptic process simulations (media fills), Grade A/B cleanroom monitoring gaps, HEPA filter integrity and sterilisation validation failures.",
+      "qpChecklist": [
+        "Maintain a holistic, living Contamination Control Strategy (CCS) tying facility design, PUPSIT, barrier/isolator controls and environmental monitoring together.",
+        "Validate aseptic process simulations (media fills), airflow smoke studies and worst-case interventions against commercial batch duration and crew size.",
+        "Investigate every Grade A/B microbial excursion and operator glove-print recovery immediately with documented batch impact before QP release."
+      ],
+      "ncrCount": 38,
+      "ncrSharePct": 43,
+      "euNcrCount": 37,
+      "ukNcrCount": 1,
+      "mhraTotalCitations": 777,
+      "mhra2019Citations": 329,
+      "mhra2018Citations": 448,
+      "mhraCritical": 62,
+      "mhraMajor": 430,
+      "mhraOther": 285,
+      "topMhraClauses": [
+        {
+          "chapter": "Annex 1",
+          "reference": "A1.64",
+          "total": 84,
+          "c2019": 38,
+          "c2018": 46,
+          "critical": 4,
+          "major": 46,
+          "other": 34
+        },
+        {
+          "chapter": "Annex 1",
+          "reference": "A1.18",
+          "total": 54,
+          "c2019": 19,
+          "c2018": 35,
+          "critical": 7,
+          "major": 29,
+          "other": 18
+        },
+        {
+          "chapter": "Annex 1",
+          "reference": "A1.20",
+          "total": 45,
+          "c2019": 21,
+          "c2018": 24,
+          "critical": 6,
+          "major": 21,
+          "other": 18
+        },
+        {
+          "chapter": "Annex 1",
+          "reference": "A1.46",
+          "total": 28,
+          "c2019": 9,
+          "c2018": 19,
+          "critical": 3,
+          "major": 15,
+          "other": 10
+        },
+        {
+          "chapter": "Annex 1",
+          "reference": "A1.67",
+          "total": 27,
+          "c2019": 10,
+          "c2018": 17,
+          "critical": 0,
+          "major": 13,
+          "other": 14
+        },
+        {
+          "chapter": "Annex 1",
+          "reference": "A1.8",
+          "total": 24,
+          "c2019": 11,
+          "c2018": 13,
+          "critical": 2,
+          "major": 13,
+          "other": 9
+        },
+        {
+          "chapter": "Annex 1",
+          "reference": "A1.61",
+          "total": 24,
+          "c2019": 13,
+          "c2018": 11,
+          "critical": 1,
+          "major": 13,
+          "other": 10
+        },
+        {
+          "chapter": "Annex 1",
+          "reference": "A1.37",
+          "total": 24,
+          "c2019": 12,
+          "c2018": 12,
+          "critical": 3,
+          "major": 10,
+          "other": 11
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 11
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 7
+        },
+        {
+          "name": "China",
+          "slug": "china",
+          "count": 5
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "count": 2
+        },
+        {
+          "name": "Taiwan",
+          "slug": "taiwan",
+          "count": 2
+        },
+        {
+          "name": "Spain",
+          "slug": "spain",
+          "count": 1
+        },
+        {
+          "name": "Portugal",
+          "slug": "portugal",
+          "count": 1
+        },
+        {
+          "name": "United States",
+          "slug": "united-states",
+          "count": 1
+        }
+      ],
+      "reportIds": [
+        "eu-188112-glukem-biocare-private-limited",
+        "eu-188001-het-nederlands-kanker-instituut-anto",
+        "eu-187964-het-nederlands-kanker-instituut-anto",
+        "eu-187963-het-nederlands-kanker-instituut-anto",
+        "eu-187962-het-nederlands-kanker-instituut-anto",
+        "eu-187807-ocb-pharmaceutical-s-r-l",
+        "eu-187173-aculife-healthcare-private-limited",
+        "eu-187127-lianyungang-guike-pharmaceutical-co-",
+        "eu-186887-ananta-medicare-limited",
+        "eu-186598-avlab-s-r-l",
+        "eu-186348-technophage-investigacao-e-desenvolv",
+        "eu-185690-bio-thera-solutions-ltd",
+        "eu-185129-intervet-inc",
+        "eu-185010-navesta-pharmaceuticals-pvt-ltd",
+        "eu-184499-produlab-pharma-b-v",
+        "eu-184495-veyx-pharma-b-v",
+        "eu-184498-produlab-pharma-production-b-v",
+        "eu-184408-swiss-parenterals-limited",
+        "eu-184409-swiss-parenterals-limited",
+        "eu-184031-eugia-pharma-specialities-limited",
+        "eu-183571-halewood-laboratories-private-limite",
+        "eu-182734-hebei-shengxue-dacheng-pharmaceutica",
+        "eu-180165-indeus-life-sciences-private-limited",
+        "eu-180341-zim-laboratories-limited",
+        "eu-177879-emix-limited",
+        "eu-177178-nectar-life-sciences-limited",
+        "eu-184843-ceph-lifesciences-private-limited",
+        "eu-174931-yung-shin-pharm-ind-co-ltd",
+        "eu-173624-algorithm-s-a-l",
+        "eu-170757-terhormon-s-p-a",
+        "eu-169602-pt-novell-pharmaceutical-laboratorie",
+        "eu-167786-haimen-pharma-inc",
+        "eu-163487-beximco-pharmaceuticals-limited",
+        "mhra-insp-gmp-5174718953344-0001-ncr",
+        "eu-159255-biogalenica-project-and-consulting-s",
+        "eu-125802-legacy-pharmaceuticals-switzerland-g",
+        "eu-63181-vakos-xt-a-s",
+        "eu-57137-jiangxi-dongfeng-pharmaceutical-co-l"
+      ]
+    },
+    {
+      "slug": "outsourced-activities-suppliers",
+      "label": "Chapter 7 & Part II: Outsourced Activities, CDMOs & API Suppliers",
+      "shortLabel": "CDMOs, Suppliers & APIs (Ch. 7 / Part II)",
+      "euGmpRef": "EU GMP Part I Chapter 7, Part II (APIs), Annex 8 & Annex 21",
+      "mhraChapters": [
+        "Chapter 7",
+        "Annex 8"
+      ],
+      "learnHref": "/learn/eu-gmp-chapter-7",
+      "learnLabel": "EU GMP Chapter 7 (Outsourced Activities) guide",
+      "summary": "Inadequate vendor and CDMO qualification, missing or stale Quality Technical Agreements (QTAs), unverified API/excipient supply chains, suspended EDQM CEPs and deficient incoming starting-material identification testing.",
+      "qpChecklist": [
+        "Audit every contract manufacturer, contract QC lab and API supplier on a risk-based schedule and monitor EudraGMDP and MHRA-GMDP for active NCRs.",
+        "Maintain signed Quality Technical Agreements (QTAs) defining deviation notification timelines, change-control approval and QP access to raw records.",
+        "Verify 100% container identification testing (Annex 8), excipient GMP risk assessments and EDQM Certificate of Suitability (CEP) validity before release."
+      ],
+      "ncrCount": 35,
+      "ncrSharePct": 39,
+      "euNcrCount": 34,
+      "ukNcrCount": 1,
+      "mhraTotalCitations": 557,
+      "mhra2019Citations": 263,
+      "mhra2018Citations": 294,
+      "mhraCritical": 1,
+      "mhraMajor": 127,
+      "mhraOther": 429,
+      "topMhraClauses": [
+        {
+          "chapter": "Chapter 7",
+          "reference": "C7.1",
+          "total": 81,
+          "c2019": 34,
+          "c2018": 47,
+          "critical": 0,
+          "major": 18,
+          "other": 63
+        },
+        {
+          "chapter": "Chapter 7",
+          "reference": "C7.15",
+          "total": 78,
+          "c2019": 35,
+          "c2018": 43,
+          "critical": 0,
+          "major": 18,
+          "other": 60
+        },
+        {
+          "chapter": "Chapter 7",
+          "reference": "C7.14",
+          "total": 66,
+          "c2019": 31,
+          "c2018": 35,
+          "critical": 0,
+          "major": 12,
+          "other": 54
+        },
+        {
+          "chapter": "Chapter 7",
+          "reference": "C7.5",
+          "total": 46,
+          "c2019": 21,
+          "c2018": 25,
+          "critical": 0,
+          "major": 14,
+          "other": 32
+        },
+        {
+          "chapter": "Annex 8",
+          "reference": "A8.4",
+          "total": 46,
+          "c2019": 24,
+          "c2018": 22,
+          "critical": 0,
+          "major": 6,
+          "other": 40
+        },
+        {
+          "chapter": "Chapter 7",
+          "reference": "C7.7",
+          "total": 43,
+          "c2019": 23,
+          "c2018": 20,
+          "critical": 1,
+          "major": 14,
+          "other": 28
+        },
+        {
+          "chapter": "Chapter 7",
+          "reference": "C7.4",
+          "total": 41,
+          "c2019": 18,
+          "c2018": 23,
+          "critical": 0,
+          "major": 10,
+          "other": 31
+        },
+        {
+          "chapter": "Chapter 7",
+          "reference": "Chapter 7 Principle",
+          "total": 34,
+          "c2019": 16,
+          "c2018": 18,
+          "critical": 0,
+          "major": 6,
+          "other": 28
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 15
+        },
+        {
+          "name": "China",
+          "slug": "china",
+          "count": 7
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 4
+        },
+        {
+          "name": "Poland",
+          "slug": "poland",
+          "count": 3
+        },
+        {
+          "name": "Spain",
+          "slug": "spain",
+          "count": 2
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "count": 1
+        },
+        {
+          "name": "Portugal",
+          "slug": "portugal",
+          "count": 1
+        },
+        {
+          "name": "Malaysia",
+          "slug": "malaysia",
+          "count": 1
+        }
+      ],
+      "reportIds": [
+        "eu-188112-glukem-biocare-private-limited",
+        "eu-188001-het-nederlands-kanker-instituut-anto",
+        "eu-187964-het-nederlands-kanker-instituut-anto",
+        "eu-187963-het-nederlands-kanker-instituut-anto",
+        "eu-187962-het-nederlands-kanker-instituut-anto",
+        "eu-187807-ocb-pharmaceutical-s-r-l",
+        "eu-187127-lianyungang-guike-pharmaceutical-co-",
+        "eu-186887-ananta-medicare-limited",
+        "eu-186598-avlab-s-r-l",
+        "eu-186339-laboratorios-eurisko-s-l",
+        "eu-186348-technophage-investigacao-e-desenvolv",
+        "eu-186143-sichuan-new-hawk-biotechnology-co-lt",
+        "eu-184851-zenzi-pharmaceutical-industries-priv",
+        "eu-184816-cadchem-laboratories-limited",
+        "eu-184031-eugia-pharma-specialities-limited",
+        "eu-183571-halewood-laboratories-private-limite",
+        "eu-183003-finecure-pharmaceuticals-limited",
+        "eu-182734-hebei-shengxue-dacheng-pharmaceutica",
+        "eu-181576-sm-biomed-sdn-bhd",
+        "eu-181452-ningxia-taiyicin-biotech-co-ltd",
+        "eu-180165-indeus-life-sciences-private-limited",
+        "eu-177178-nectar-life-sciences-limited",
+        "eu-184843-ceph-lifesciences-private-limited",
+        "eu-172256-przedsiebiorstwo-farmaceutyczne-okon",
+        "eu-172258-przedsiebiorstwo-farmaceutyczne-okon",
+        "eu-172257-przedsiebiorstwo-farmaceutyczne-okon",
+        "eu-171615-anhui-bayi-chemical-industry-co-ltd",
+        "eu-171378-avenza-pharmaceuticals-private-limit",
+        "eu-167786-haimen-pharma-inc",
+        "eu-156891-bda-health-care-private-limited",
+        "eu-129602-plazmacentrum-korlatolt-felelossegu-",
+        "eu-85650-dishman-carbogen-amcis-limited",
+        "mhra-uk-gmp-34063-insp-gmp-34063627590-0001-ncr",
+        "eu-63486-mehta-api-pvt-ltd",
+        "eu-57137-jiangxi-dongfeng-pharmaceutical-co-l"
+      ]
+    },
+    {
+      "slug": "qp-batch-certification-annex-16",
+      "label": "Chapter 2 & Annex 16: Qualified Person (QP) Certification & Personnel",
+      "shortLabel": "QP Certification & Personnel (Ch. 2 / Annex 16)",
+      "euGmpRef": "EU GMP Part I Chapter 2, Annex 16 & Directive 2001/83/EC Art. 51",
+      "mhraChapters": [
+        "Chapter 2",
+        "Annex 16",
+        "Annex 13"
+      ],
+      "learnHref": "/learn/eu-gmp-chapter-2",
+      "learnLabel": "EU GMP Chapter 2 (Personnel & QP Duties) guide",
+      "summary": "Failures by Qualified Persons (QPs) to verify Marketing Authorisation and GMP compliance prior to batch certification, insufficient staffing or GMP competence in QA/QC, and inadequate personnel training or gowning qualification.",
+      "qpChecklist": [
+        "Verify the QP certification dossier confirms full compliance with the Marketing Authorisation, executed batch records, deviations and supply-chain GMP status.",
+        "Document third-country QP declarations for APIs and finished drug products backed by current on-site audit reports and verified EU/UK GMP certificates.",
+        "Link role-based GMP training matrices and aseptic gowning qualifications directly to batch execution permissions so unqualified staff cannot sign off."
+      ],
+      "ncrCount": 34,
+      "ncrSharePct": 38,
+      "euNcrCount": 34,
+      "ukNcrCount": 0,
+      "mhraTotalCitations": 796,
+      "mhra2019Citations": 382,
+      "mhra2018Citations": 414,
+      "mhraCritical": 14,
+      "mhraMajor": 295,
+      "mhraOther": 487,
+      "topMhraClauses": [
+        {
+          "chapter": "Chapter 2",
+          "reference": "C2.11",
+          "total": 139,
+          "c2019": 58,
+          "c2018": 81,
+          "critical": 2,
+          "major": 26,
+          "other": 111
+        },
+        {
+          "chapter": "Chapter 2",
+          "reference": "C2.1",
+          "total": 64,
+          "c2019": 32,
+          "c2018": 32,
+          "critical": 6,
+          "major": 36,
+          "other": 22
+        },
+        {
+          "chapter": "Chapter 2",
+          "reference": "C2.10",
+          "total": 56,
+          "c2019": 31,
+          "c2018": 25,
+          "critical": 0,
+          "major": 15,
+          "other": 41
+        },
+        {
+          "chapter": "Chapter 2",
+          "reference": "C2.4",
+          "total": 24,
+          "c2019": 12,
+          "c2018": 12,
+          "critical": 5,
+          "major": 14,
+          "other": 5
+        },
+        {
+          "chapter": "Annex 16",
+          "reference": "Annex 16 Principle",
+          "total": 20,
+          "c2019": 12,
+          "c2018": 8,
+          "critical": 0,
+          "major": 5,
+          "other": 15
+        },
+        {
+          "chapter": "Chapter 2",
+          "reference": "Chapter 2 Principle",
+          "total": 17,
+          "c2019": 7,
+          "c2018": 10,
+          "critical": 0,
+          "major": 6,
+          "other": 11
+        },
+        {
+          "chapter": "Chapter 2",
+          "reference": "C2.3",
+          "total": 17,
+          "c2019": 8,
+          "c2018": 9,
+          "critical": 0,
+          "major": 7,
+          "other": 10
+        },
+        {
+          "chapter": "Chapter 2",
+          "reference": "C2.12",
+          "total": 17,
+          "c2019": 7,
+          "c2018": 10,
+          "critical": 0,
+          "major": 8,
+          "other": 9
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 10
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 8
+        },
+        {
+          "name": "China",
+          "slug": "china",
+          "count": 4
+        },
+        {
+          "name": "Spain",
+          "slug": "spain",
+          "count": 2
+        },
+        {
+          "name": "Czechia",
+          "slug": "czechia",
+          "count": 2
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "count": 1
+        },
+        {
+          "name": "United States",
+          "slug": "united-states",
+          "count": 1
+        },
+        {
+          "name": "Sri Lanka",
+          "slug": "sri-lanka",
+          "count": 1
+        }
+      ],
+      "reportIds": [
+        "eu-188001-het-nederlands-kanker-instituut-anto",
+        "eu-187964-het-nederlands-kanker-instituut-anto",
+        "eu-187963-het-nederlands-kanker-instituut-anto",
+        "eu-187962-het-nederlands-kanker-instituut-anto",
+        "eu-187807-ocb-pharmaceutical-s-r-l",
+        "eu-187127-lianyungang-guike-pharmaceutical-co-",
+        "eu-186968-belgica-de-weerd-b-v",
+        "eu-186887-ananta-medicare-limited",
+        "eu-186598-avlab-s-r-l",
+        "eu-186339-laboratorios-eurisko-s-l",
+        "eu-186143-sichuan-new-hawk-biotechnology-co-lt",
+        "eu-185129-intervet-inc",
+        "eu-185010-navesta-pharmaceuticals-pvt-ltd",
+        "eu-184851-zenzi-pharmaceutical-industries-priv",
+        "eu-184499-produlab-pharma-b-v",
+        "eu-184495-veyx-pharma-b-v",
+        "eu-184498-produlab-pharma-production-b-v",
+        "eu-184408-swiss-parenterals-limited",
+        "eu-184409-swiss-parenterals-limited",
+        "eu-184062-sun-pharmaceutical-industries-limite",
+        "eu-183003-finecure-pharmaceuticals-limited",
+        "eu-181726-fagofarma-s-r-o",
+        "eu-181727-fagofarma-s-r-o",
+        "eu-182060-world-markets-sp-z-o-o",
+        "eu-177533-karoo-bioscience-pty-ltd",
+        "eu-177178-nectar-life-sciences-limited",
+        "eu-184843-ceph-lifesciences-private-limited",
+        "eu-173560-maxheal-pharmaceuticals-india-limite",
+        "eu-171615-anhui-bayi-chemical-industry-co-ltd",
+        "eu-170831-emil-pharmaceutical-industries-priva",
+        "eu-169602-pt-novell-pharmaceutical-laboratorie",
+        "eu-167786-haimen-pharma-inc",
+        "eu-162107-givaudan-lavirotte",
+        "eu-159254-linde-gaz-romania-s-r-l"
+      ]
+    },
+    {
+      "slug": "computerised-systems-annex-11",
+      "label": "Annex 11: Computerised Systems, CSV & Electronic Audit Trails",
+      "shortLabel": "Computerised Systems (Annex 11)",
+      "euGmpRef": "EU GMP Annex 11 & Draft Annex 22 (AI in GMP)",
+      "mhraChapters": [
+        "Annex 11"
+      ],
+      "learnHref": "/learn/annex-11-requirements",
+      "learnLabel": "EU GMP Annex 11 (Computerised Systems) guide",
+      "summary": "Unvalidated GxP software and spreadsheets, shared administrator credentials, disabled or unreviewed electronic audit trails, missing backup/restore verification and poor lifecycle access governance.",
+      "qpChecklist": [
+        "Eliminate shared logins and segregate IT system administrator privileges from QA, QC and production users across all GMP systems.",
+        "Configure and review electronic audit trails prior to QP batch certification for every critical GxP system (eBR, LIMS, CDS, eQMS, BMS/EMS).",
+        "Verify periodic backup restoration tests, validated Excel spreadsheet replacement and risk-based validation documentation under Annex 11."
+      ],
+      "ncrCount": 26,
+      "ncrSharePct": 29,
+      "euNcrCount": 26,
+      "ukNcrCount": 0,
+      "mhraTotalCitations": 439,
+      "mhra2019Citations": 240,
+      "mhra2018Citations": 199,
+      "mhraCritical": 10,
+      "mhraMajor": 134,
+      "mhraOther": 295,
+      "topMhraClauses": [
+        {
+          "chapter": "Annex 11",
+          "reference": "A11.1",
+          "total": 52,
+          "c2019": 28,
+          "c2018": 24,
+          "critical": 0,
+          "major": 17,
+          "other": 35
+        },
+        {
+          "chapter": "Annex 11",
+          "reference": "A11.7.2",
+          "total": 44,
+          "c2019": 20,
+          "c2018": 24,
+          "critical": 1,
+          "major": 14,
+          "other": 29
+        },
+        {
+          "chapter": "Annex 11",
+          "reference": "A11.12.1",
+          "total": 42,
+          "c2019": 31,
+          "c2018": 11,
+          "critical": 1,
+          "major": 12,
+          "other": 29
+        },
+        {
+          "chapter": "Annex 11",
+          "reference": "A11.9",
+          "total": 30,
+          "c2019": 15,
+          "c2018": 15,
+          "critical": 1,
+          "major": 7,
+          "other": 22
+        },
+        {
+          "chapter": "Annex 11",
+          "reference": "A11.11",
+          "total": 29,
+          "c2019": 12,
+          "c2018": 17,
+          "critical": 0,
+          "major": 6,
+          "other": 23
+        },
+        {
+          "chapter": "Annex 11",
+          "reference": "Annex 11 Principle",
+          "total": 26,
+          "c2019": 15,
+          "c2018": 11,
+          "critical": 0,
+          "major": 6,
+          "other": 20
+        },
+        {
+          "chapter": "Annex 11",
+          "reference": "A11.6",
+          "total": 19,
+          "c2019": 8,
+          "c2018": 11,
+          "critical": 1,
+          "major": 8,
+          "other": 10
+        },
+        {
+          "chapter": "Annex 11",
+          "reference": "A11.2",
+          "total": 19,
+          "c2019": 10,
+          "c2018": 9,
+          "critical": 0,
+          "major": 7,
+          "other": 12
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 11
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 4
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "count": 3
+        },
+        {
+          "name": "China",
+          "slug": "china",
+          "count": 3
+        },
+        {
+          "name": "Czechia",
+          "slug": "czechia",
+          "count": 2
+        },
+        {
+          "name": "Spain",
+          "slug": "spain",
+          "count": 1
+        },
+        {
+          "name": "Portugal",
+          "slug": "portugal",
+          "count": 1
+        },
+        {
+          "name": "Hungary",
+          "slug": "hungary",
+          "count": 1
+        }
+      ],
+      "reportIds": [
+        "eu-188001-het-nederlands-kanker-instituut-anto",
+        "eu-187964-het-nederlands-kanker-instituut-anto",
+        "eu-187963-het-nederlands-kanker-instituut-anto",
+        "eu-187962-het-nederlands-kanker-instituut-anto",
+        "eu-186598-avlab-s-r-l",
+        "eu-186339-laboratorios-eurisko-s-l",
+        "eu-186348-technophage-investigacao-e-desenvolv",
+        "eu-186143-sichuan-new-hawk-biotechnology-co-lt",
+        "eu-185690-bio-thera-solutions-ltd",
+        "eu-184851-zenzi-pharmaceutical-industries-priv",
+        "eu-184408-swiss-parenterals-limited",
+        "eu-184409-swiss-parenterals-limited",
+        "eu-184031-eugia-pharma-specialities-limited",
+        "eu-183571-halewood-laboratories-private-limite",
+        "eu-181727-fagofarma-s-r-o",
+        "eu-180434-valpharma-international-s-p-a",
+        "eu-180435-valpharma-international-s-p-a",
+        "eu-177178-nectar-life-sciences-limited",
+        "eu-184843-ceph-lifesciences-private-limited",
+        "eu-171378-avenza-pharmaceuticals-private-limit",
+        "eu-170625-amara-labs-private-limited",
+        "eu-169309-everest-organics-limited",
+        "eu-167786-haimen-pharma-inc",
+        "eu-129602-plazmacentrum-korlatolt-felelossegu-",
+        "eu-63486-mehta-api-pvt-ltd",
+        "eu-63181-vakos-xt-a-s"
+      ]
+    },
+    {
+      "slug": "complaints-recalls-chapter-8",
+      "label": "Chapter 8: Quality Defects, Complaints & Product Recalls",
+      "shortLabel": "Quality Defects & Recalls (Ch. 8)",
+      "euGmpRef": "EU GMP Part I Chapter 8 & Compilation of Union Procedures",
+      "mhraChapters": [
+        "Chapter 8"
+      ],
+      "learnHref": "/learn/eu-gmp-chapter-8",
+      "learnLabel": "EU GMP Chapter 8 (Complaints & Recalls) guide",
+      "summary": "Failure to investigate serious quality defects or customer complaints thoroughly, delayed Rapid Alert / MHRA Defective Medicines Report Centre (DMRC) escalation, and weak mock-recall reconciliation or batch traceability.",
+      "qpChecklist": [
+        "Ensure serious quality defects trigger immediate risk assessment, QP escalation and Rapid Alert / MHRA DMRC notification within statutory timelines.",
+        "Maintain end-to-end batch genealogy from starting materials through finished-product distribution to support 100% reconciliation during recalls.",
+        "Perform periodic mock recalls and trend complaint rates inside annual Product Quality Reviews (PQR) to catch systemic manufacturing drift early."
+      ],
+      "ncrCount": 4,
+      "ncrSharePct": 4,
+      "euNcrCount": 3,
+      "ukNcrCount": 1,
+      "mhraTotalCitations": 530,
+      "mhra2019Citations": 245,
+      "mhra2018Citations": 285,
+      "mhraCritical": 4,
+      "mhraMajor": 210,
+      "mhraOther": 316,
+      "topMhraClauses": [
+        {
+          "chapter": "Chapter 8",
+          "reference": "C8.30",
+          "total": 96,
+          "c2019": 44,
+          "c2018": 52,
+          "critical": 0,
+          "major": 28,
+          "other": 68
+        },
+        {
+          "chapter": "Chapter 8",
+          "reference": "C8.15",
+          "total": 30,
+          "c2019": 13,
+          "c2018": 17,
+          "critical": 1,
+          "major": 12,
+          "other": 17
+        },
+        {
+          "chapter": "Chapter 8",
+          "reference": "C8.18",
+          "total": 28,
+          "c2019": 10,
+          "c2018": 18,
+          "critical": 0,
+          "major": 14,
+          "other": 14
+        },
+        {
+          "chapter": "Chapter 8",
+          "reference": "C8.13",
+          "total": 26,
+          "c2019": 16,
+          "c2018": 10,
+          "critical": 1,
+          "major": 14,
+          "other": 11
+        },
+        {
+          "chapter": "Chapter 8",
+          "reference": "C8.29",
+          "total": 26,
+          "c2019": 11,
+          "c2018": 15,
+          "critical": 0,
+          "major": 10,
+          "other": 16
+        },
+        {
+          "chapter": "Chapter 8",
+          "reference": "C8.10",
+          "total": 26,
+          "c2019": 17,
+          "c2018": 9,
+          "critical": 0,
+          "major": 14,
+          "other": 12
+        },
+        {
+          "chapter": "Chapter 8",
+          "reference": "Chapter 8 Principle",
+          "total": 24,
+          "c2019": 12,
+          "c2018": 12,
+          "critical": 0,
+          "major": 11,
+          "other": 13
+        },
+        {
+          "chapter": "Chapter 8",
+          "reference": "C8.16",
+          "total": 22,
+          "c2019": 10,
+          "c2018": 12,
+          "critical": 1,
+          "major": 12,
+          "other": 9
+        }
+      ],
+      "topCountries": [
+        {
+          "name": "India",
+          "slug": "india",
+          "count": 3
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "count": 1
+        }
+      ],
+      "reportIds": [
+        "eu-187173-aculife-healthcare-private-limited",
+        "eu-186968-belgica-de-weerd-b-v",
+        "eu-170831-emil-pharmaceutical-industries-priva",
+        "mhra-uk-gmp-34063-insp-gmp-34063627590-0001-ncr"
+      ]
+    }
+  ],
+  "mhraRegister": {
+    "sourceUrl": "https://cms.mhra.gov.uk/mhra/gmp",
+    "snapshotDate": "2026-12-07",
+    "totalRecords": 1724,
+    "gmpcCount": 1716,
+    "nonCompliantCount": 8,
+    "countriesCount": 30,
+    "latestInspectionDate": "2026-11-24",
+    "topCountries": [
+      {
+        "name": "United Kingdom",
+        "slug": "united-kingdom",
+        "total": 1108,
+        "gmpc": 1104,
+        "nonCompliant": 4,
+        "latestInspection": "2026-11-24"
+      },
+      {
+        "name": "United States",
+        "slug": "united-states",
+        "total": 262,
+        "gmpc": 262,
+        "nonCompliant": 0,
+        "latestInspection": "2025-12-08"
+      },
+      {
+        "name": "India",
+        "slug": "india",
+        "total": 208,
+        "gmpc": 206,
+        "nonCompliant": 2,
+        "latestInspection": "2026-10-23"
+      },
+      {
+        "name": "China",
+        "slug": "china",
+        "total": 47,
+        "gmpc": 46,
+        "nonCompliant": 1,
+        "latestInspection": "2026-07-13"
+      },
+      {
+        "name": "Puerto Rico",
+        "slug": "puerto-rico",
+        "total": 13,
+        "gmpc": 13,
+        "nonCompliant": 0,
+        "latestInspection": "2017-05-22"
+      },
+      {
+        "name": "Taiwan",
+        "slug": "taiwan",
+        "total": 10,
+        "gmpc": 9,
+        "nonCompliant": 1,
+        "latestInspection": "2024-07-04"
+      },
+      {
+        "name": "Singapore",
+        "slug": "singapore",
+        "total": 9,
+        "gmpc": 9,
+        "nonCompliant": 0,
+        "latestInspection": "2025-02-17"
+      },
+      {
+        "name": "South Korea",
+        "slug": "south-korea",
+        "total": 9,
+        "gmpc": 9,
+        "nonCompliant": 0,
+        "latestInspection": "2022-05-09"
+      },
+      {
+        "name": "Bangladesh",
+        "slug": "bangladesh",
+        "total": 8,
+        "gmpc": 8,
+        "nonCompliant": 0,
+        "latestInspection": "2026-01-16"
+      },
+      {
+        "name": "Brazil",
+        "slug": "brazil",
+        "total": 8,
+        "gmpc": 8,
+        "nonCompliant": 0,
+        "latestInspection": "2023-06-13"
+      },
+      {
+        "name": "Türkiye",
+        "slug": "turkiye",
+        "total": 7,
+        "gmpc": 7,
+        "nonCompliant": 0,
+        "latestInspection": "2024-11-26"
+      },
+      {
+        "name": "Japan",
+        "slug": "japan",
+        "total": 6,
+        "gmpc": 6,
+        "nonCompliant": 0,
+        "latestInspection": "2018-07-23"
+      },
+      {
+        "name": "South Africa",
+        "slug": "south-africa",
+        "total": 5,
+        "gmpc": 5,
+        "nonCompliant": 0,
+        "latestInspection": "2024-11-20"
+      },
+      {
+        "name": "Jersey",
+        "slug": "jersey",
+        "total": 3,
+        "gmpc": 3,
+        "nonCompliant": 0,
+        "latestInspection": "2026-09-02"
+      },
+      {
+        "name": "Thailand",
+        "slug": "thailand",
+        "total": 2,
+        "gmpc": 2,
+        "nonCompliant": 0,
+        "latestInspection": "2026-01-07"
+      },
+      {
+        "name": "Vietnam",
+        "slug": "vietnam",
+        "total": 2,
+        "gmpc": 2,
+        "nonCompliant": 0,
+        "latestInspection": "2025-11-18"
+      },
+      {
+        "name": "Indonesia",
+        "slug": "indonesia",
+        "total": 2,
+        "gmpc": 2,
+        "nonCompliant": 0,
+        "latestInspection": "2019-10-25"
+      },
+      {
+        "name": "Argentina",
+        "slug": "argentina",
+        "total": 2,
+        "gmpc": 2,
+        "nonCompliant": 0,
+        "latestInspection": "2015-06-15"
+      },
+      {
+        "name": "Canada",
+        "slug": "canada",
+        "total": 2,
+        "gmpc": 2,
+        "nonCompliant": 0,
+        "latestInspection": "2013-09-13"
+      },
+      {
+        "name": "Pakistan",
+        "slug": "pakistan",
+        "total": 1,
+        "gmpc": 1,
+        "nonCompliant": 0,
+        "latestInspection": "2026-05-07"
+      }
+    ]
+  }
+}

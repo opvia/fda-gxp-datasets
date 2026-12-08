@@ -16,7 +16,7 @@
 
 Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA inspection, Orange Book patent/exclusivity, Purple Book biologics/biosimilars, Class III PMA approvals & supplement tracks, medical device classification, guidance, 510(k) clearance, drug shortage, recall, warning letter, Section 503B outsourcing facility, EU MDR (2017/745), and EU GMP Annex 11 / Draft Annex 22 (AI) records, curated and verified by **[Seal](https://seal.run)**.
 
-- **Live zero-auth Remote MCP Server (35 tools, v1.12.0):** `https://seal.run/api/mcp` ([`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) | Official MCP Registry: `io.github.opvia/seal-gxp`)
+- **Live zero-auth Remote MCP Server (36 tools, v1.13.0):** `https://seal.run/api/mcp` ([`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) | Official MCP Registry: `io.github.opvia/seal-gxp`)
 - **OpenAPI 3.1 spec:** `https://seal.run/openapi.json`
 - **All 55 free interactive GxP & Pharma Data Science tools & 284 Word/Excel templates:** [seal.run/tools](https://seal.run/tools)
 - **Executive analysis:** [2026 State of FDA GxP Enforcement Report](https://seal.run/tools/fda-enforcement-report-2026)
@@ -27,6 +27,7 @@ Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA insp
 
 | Dataset | Formats | Records | Primary Source | Interactive Explorer |
 |---|---|---:|---|---|
+| **Official EU EudraGMDP & UK MHRA GMP Non-Compliance Reports (2025–2026)** | [`all 89 NCRs csv`](data/eu-uk-gmp-ncrs.csv) \| [`summary json`](data/eu-uk-gmp-summary.json) | 89 active NCRs (81 EMA + 8 UK MHRA; 49% Prohibition of Supply), 1,724 MHRA sites, 11,501 inspection citations | EMA EudraGMDP & UK MHRA-GMDP | [EU & UK GMP Explorer](https://seal.run/tools/eu-uk-gmp-inspections) |
 | **Official FDA Complete Response Letters (CRLs, 2020–2026)** | [`all 467 csv`](data/fda-complete-response-letters-2020-2026.csv) \| [`deficiencies csv`](data/fda-crl-deficiencies-summary.csv) \| [`sponsors csv`](data/fda-crl-top-sponsors.csv) \| [`json`](data/fda-crl-summary.json) | 467 NDA/BLA CRLs (**74%** Facility GMP/CMC/Sterility; **50%** zero clinical) | openFDA Transparency CRLs (`open.fda.gov`) | [FDA CRL Explorer](https://seal.run/tools/fda-crl-explorer) |
 | **Official FDA Drug Master Files (DMFs, Q3 2026)** | [`holders csv`](data/fda-dmf-top-holders.csv) \| [`subjects csv`](data/fda-dmf-top-subjects.csv) \| [`json`](data/fda-dmf-summary.json) | 22,721 active DMFs (15,811 Type II APIs, 4,239 Type III, 2,346 Type IV, 325 Type V) | U.S. FDA CDER List of DMFs (`fda.gov`) | [FDA DMF Explorer](https://seal.run/tools/fda-dmf-explorer) |
 | **Official FDA Medical Device Establishments (FEIs)** | [`countries csv`](data/fda-establishments-countries.csv) \| [`types csv`](data/fda-establishments-types.csv) \| [`json`](data/fda-establishments-summary.json) | 339,587 active listings (67k+ contract manufacturers, 33k+ sterilizers) | openFDA Device Registration & Listing (`api.fda.gov`) | [FDA Establishment Lookup](https://seal.run/tools/fda-establishment-lookup) |
