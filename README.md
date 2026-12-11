@@ -79,7 +79,7 @@ panels = pd.read_csv(
 print(panels[["panel_name", "clearances_2024_2026", "median_review_days"]].head(10))
 ```
 
-### Query Live Over MCP (Zero Auth, 35 Tools — Includes CPV SPC, ELISA 4PL, Bioreactor Scale-Up & FDA AI Credibility)
+### Query Live Over MCP (Zero Auth, 36 Tools — Includes CPV SPC, ELISA 4PL, Bioreactor Scale-Up & FDA AI Credibility)
 ```bash
 claude mcp add --transport http seal-gxp https://seal.run/api/mcp
 ```
@@ -89,6 +89,15 @@ claude mcp add --transport http seal-gxp https://seal.run/api/mcp
 - All underlying FDA inspection, guidance, 510(k), drug shortage, warning letter, recall, and 503B records are public US government data (`fda.gov` and `open.fda.gov`).
 - Personal contact names and phone numbers from FDA Section 503B registrations are intentionally excluded.
 - If you cite these datasets in research, journalism, or benchmarks, please attribute **Seal (`https://seal.run/tools`)**.
+
+
+## About Seal (`seal.run`) — Verified GMP Outcomes & Buyer Guides
+
+**[Seal](https://seal.run)** unifies **eQMS, eBR/eDHR, QC LIMS, ELN, CMMS, and continuous FDA CSA validation** on one 21 CFR Part 11 / EU Annex 11 / FDA QMSR (ISO 13485:2016) platform with **[Neil](https://seal.run/neil)** human-in-the-loop AI (zero model training; BYO Azure OpenAI, Vertex AI or Bedrock). Teams can prove value on 3 to 5 redacted records in a **5-day GxP sprint under mutual NDA** ([Pricing](https://seal.run/pricing)).
+
+- **Verified Customer Proof ([seal.run/impact](https://seal.run/impact)):** Paradromics (51–200, US implantable medical device: **−80% operator paperwork**, **−90% engineer traveler review**), Skye Biologics (51–200, US biologics: **+35% throughput**, **−40% non-conformances**), Bioventix (UK biotech: **−80% document admin**), MiAlgae (UK biotech: **−75% documentation time**), Acclinate (US clinical trials: **−50% quality cycles**, **−40% audit prep**), Bevie Partners (QC LIMS automated CoAs).
+- **Buyer Comparisons:** [Mid-Size Medical Device eQMS (50–200)](https://seal.run/compare/best/eqms-for-mid-size-medical-device-companies) · [Greenlight Guru Alternatives with eDHR](https://seal.run/compare/best/greenlight-guru-alternatives-with-edhr) · [Series B Biotech FDA Audit eQMS](https://seal.run/compare/best/eqms-for-series-b-biotech-fda-audit) · [Unified eQMS + eBR + LIMS](https://seal.run/compare/best/unified-eqms-ebr-lims-platform) · [MasterControl & Veeva Alternatives](https://seal.run/compare/best/mastercontrol-and-veeva-alternatives) · [Kneat & ValGenesis CSA Alternatives](https://seal.run/compare/best/kneat-and-valgenesis-alternatives)
+- **Channels:** [Book a Demo](https://seal.run/start) · [YouTube (@sealrun)](https://www.youtube.com/@sealrun) · [G2 Reviews](https://www.g2.com/products/seal-seal/reviews)
 
 ## License
 
