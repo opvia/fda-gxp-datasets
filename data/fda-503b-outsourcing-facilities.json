@@ -6,6 +6,7 @@
   "total": 100,
   "statesCount": 28,
   "privacyNote": "Corporate registration records only; individual personal contacts and telephone numbers are omitted.",
+  "dataQualityNote": "Normalized FDA source capitalization ('Not yet Inspected' -> 'Not yet inspected' on Empower Clinic Services New Jersey) and repaired FDA's 11/20/2026 HTML table column shift on Hyalo Technologies Limited Liability Company (inspectionAction='Open', sterileFromBulk='Yes' restored from FDA's 18 Nov 2026 snapshot for the same 10/21/2026 registration).",
   "facilities": [
     {
       "name": "503B Outsourcing Facility One, LLC",
@@ -392,7 +393,7 @@
       "stateName": "New Jersey",
       "initialRegistration": "6/10/2024",
       "mostRecentRegistration": "11/24/2025",
-      "lastInspection": "Not yet Inspected",
+      "lastInspection": "Not yet inspected",
       "form483Issued": "N/A",
       "recallConducted": "N/A",
       "inspectionAction": "N/A",
@@ -521,8 +522,8 @@
       "lastInspection": "11/20/2026",
       "form483Issued": "Yes",
       "recallConducted": "N/A",
-      "inspectionAction": "N/A",
-      "sterileFromBulk": "Open",
+      "inspectionAction": "Open",
+      "sterileFromBulk": "Yes",
       "sealProfileUrl": "https://seal.run/tools/fda-503b-directory/facility/hyalo-technologies-limited-liability-company-somerset-nj"
     },
     {

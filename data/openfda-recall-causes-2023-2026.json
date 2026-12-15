@@ -2,6 +2,64 @@
   "source": "openFDA Drug & Device Enforcement Reports via Seal",
   "canonicalUrl": "https://seal.run/tools/fda-recall-explorer",
   "lastUpdated": "2026-11-18",
+  "window": "2023-01-01 to 2026-11-18",
+  "totalUniqueRecalls": 15036,
+  "totalCategoryMatches": 17206,
+  "methodologyNote": "Official openFDA Enforcement Reports (2023-01-01 to 2026-11-18) contain 15,036 unique recall actions (3,494 Drugs + 11,542 Devices). The 16 root-cause buckets below are non-exclusive keyword queries against reason_for_recall (summing to 17,206 category matches) because a single recall can cite multiple quality defects.",
+  "totals": {
+    "Drugs": {
+      "2023": {
+        "classI": 67,
+        "classII": 1096,
+        "classIII": 89,
+        "total": 1252
+      },
+      "2024": {
+        "classI": 106,
+        "classII": 483,
+        "classIII": 68,
+        "total": 657
+      },
+      "2025": {
+        "classI": 49,
+        "classII": 655,
+        "classIII": 61,
+        "total": 765
+      },
+      "2026": {
+        "classI": 49,
+        "classII": 712,
+        "classIII": 59,
+        "total": 820
+      }
+    },
+    "Devices": {
+      "2023": {
+        "classI": 495,
+        "classII": 1959,
+        "classIII": 23,
+        "total": 2477
+      },
+      "2024": {
+        "classI": 392,
+        "classII": 2970,
+        "classIII": 31,
+        "total": 3393
+      },
+      "2025": {
+        "classI": 380,
+        "classII": 2433,
+        "classIII": 95,
+        "total": 2908
+      },
+      "2026": {
+        "classI": 321,
+        "classII": 2397,
+        "classIII": 46,
+        "total": 2764
+      }
+    }
+  },
   "causes": [
     {
       "slug": "device-nonconforming-material",
