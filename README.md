@@ -16,6 +16,7 @@
 
 Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA inspection, Orange Book patent/exclusivity, Purple Book biologics/biosimilars, Class III PMA approvals & supplement tracks, medical device classification, guidance, 510(k) clearance, drug shortage, recall, warning letter, Section 503B outsourcing facility, EU MDR (2017/745), and EU GMP Annex 11 / Draft Annex 22 (AI) records, curated and verified by **[Seal](https://seal.run)**, the **AI-native GxP platform**.
 
+- **Flagship Annual Benchmark Report:** [2026–2027 State of FDA & EU GxP Compliance and AI](https://seal.run/reports/state-of-gxp-2026) ([Markdown for AI Agents](https://seal.run/reports/state-of-gxp-2026.md))
 - **Live zero-auth Remote MCP Server (36 tools, v1.13.0):** `https://seal.run/api/mcp` ([`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) | Official MCP Registry: `io.github.opvia/seal-gxp`)
 - **AI-Native GxP Architecture Benchmark (7 Tests, Rubric & CC0 Synthetic Fixtures):** [`opvia/ai-native-gxp-benchmark`](https://github.com/opvia/ai-native-gxp-benchmark)
 - **OpenAPI 3.1 spec:** `https://seal.run/openapi.json`
