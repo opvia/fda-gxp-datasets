@@ -130,7 +130,18 @@ def validate_fda_503b() -> None:
         )
         rows = list(reader)
 
-    assert_true(len(rows) == jdata["total"] == len(jdata["facilities"]) == 100, "503B row count != 100")
+    assert_true(
+        len(rows) == jdata["total"] == len(jdata["facilities"]) and len(rows) >= 50,
+        "503B row counts disagree or fall below the source parser minimum",
+    )
+    locations = {r["state_code"] for r in rows if r["state_code"]}
+    assert_true(len(locations) == jdata["statesCount"], "503B location count mismatch")
+    assert_true(DATE_ISO_RE.fullmatch(jdata["downloaded"]) is not None, "Missing 503B source date")
+    json_keys = [
+        "name", "city", "stateCode", "stateName", "initialRegistration", "mostRecentRegistration",
+        "lastInspection", "form483Issued", "recallConducted", "inspectionAction", "sterileFromBulk",
+        "sealProfileUrl",
+    ]
 
     inspected = 0
     uninspected = 0
@@ -140,11 +151,9 @@ def validate_fda_503b() -> None:
 
     for idx, (row, jrow) in enumerate(zip(rows, jdata["facilities"]), start=2):
         assert_true(None not in row, f"Extra columns at fda-503b CSV line {idx}")
-        assert_true(row["facility_name"] == jrow["name"], f"CSV/JSON name mismatch at line {idx}")
-        assert_true(row["last_inspection"] == jrow["lastInspection"], f"CSV/JSON last_inspection mismatch at line {idx}")
-        assert_true(row["inspection_action"] == jrow["inspectionAction"], f"CSV/JSON inspection_action mismatch at line {idx}")
-        assert_true(row["sterile_from_bulk"] == jrow["sterileFromBulk"], f"CSV/JSON sterile_from_bulk mismatch at line {idx}")
-        assert_true(row["seal_profile_url"] == jrow["sealProfileUrl"], f"CSV/JSON URL mismatch at line {idx}")
+        assert_true(set(jrow) == set(json_keys), f"Unexpected 503B JSON fields at line {idx}")
+        for column, key in zip(expected_cols, json_keys, strict=True):
+            assert_true(row[column] == jrow[key], f"CSV/JSON {column} mismatch at line {idx}")
 
         assert_true(DATE_US_RE.match(row["initial_registration"]) is not None, f"Bad initial_registration at line {idx}")
         assert_true(DATE_US_RE.match(row["most_recent_registration"]) is not None, f"Bad most_recent_registration at line {idx}")

@@ -2,8 +2,8 @@
 """Export canonical EU/UK GMP NCR, FDA 503B, and openFDA recall datasets from opvia/site.
 
 Reads the canonical JSON sources that power https://seal.run/tools/* and emits
-RFC-4180 CSV and JSON files in data/ with zero blank/undefined fields, zero
-column shifts, and consistent canonical status casing.
+CSV and JSON files in data/ with matching columns and consistent status casing.
+A blank 503B location means the source did not identify it.
 """
 
 from __future__ import annotations
@@ -40,20 +40,21 @@ EU_UK_GMP_COLUMNS = [
     "sealUrl",
 ]
 
-FDA_503B_COLUMNS = [
-    "facility_name",
-    "city",
-    "state_code",
-    "state_name",
-    "initial_registration",
-    "most_recent_registration",
-    "last_inspection",
-    "form_483_issued",
-    "recall_conducted",
-    "inspection_action",
-    "sterile_from_bulk",
-    "seal_profile_url",
-]
+# Export only the shared public fields, even if the upstream schema expands.
+FDA_503B_FIELDS = {
+    "facility_name": "name",
+    "city": "city",
+    "state_code": "stateCode",
+    "state_name": "stateName",
+    "initial_registration": "initialRegistration",
+    "most_recent_registration": "mostRecentRegistration",
+    "last_inspection": "lastInspection",
+    "form_483_issued": "form483Issued",
+    "recall_conducted": "recallConducted",
+    "inspection_action": "inspectionAction",
+    "sterile_from_bulk": "sterileFromBulk",
+    "seal_profile_url": "sealProfileUrl"
+}
 
 
 def fda_503b_slug(name: str, city: str, state_code: str) -> str:
@@ -113,28 +114,15 @@ def export_fda_503b(site_dir: Path, data_dir: Path) -> int:
     out_facilities = []
     csv_path = data_dir / "fda-503b-outsourcing-facilities.csv"
     with csv_path.open("w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=FDA_503B_COLUMNS, lineterminator="\n")
+        writer = csv.DictWriter(f, fieldnames=list(FDA_503B_FIELDS), lineterminator="\n")
         writer.writeheader()
         for fac in facilities:
             slug = fda_503b_slug(fac["name"], fac["city"], fac["stateCode"])
             profile_url = f"https://seal.run/tools/fda-503b-directory/facility/{slug}"
-            writer.writerow(
-                {
-                    "facility_name": fac["name"],
-                    "city": fac["city"],
-                    "state_code": fac["stateCode"],
-                    "state_name": fac["stateName"],
-                    "initial_registration": fac["initialRegistration"],
-                    "most_recent_registration": fac["mostRecentRegistration"],
-                    "last_inspection": fac["lastInspection"],
-                    "form_483_issued": fac["form483Issued"],
-                    "recall_conducted": fac["recallConducted"],
-                    "inspection_action": fac["inspectionAction"],
-                    "sterile_from_bulk": fac["sterileFromBulk"],
-                    "seal_profile_url": profile_url,
-                }
-            )
-            out_facilities.append({**fac, "sealProfileUrl": profile_url})
+            public = {key: fac[key] for key in FDA_503B_FIELDS.values() if key != "sealProfileUrl"}
+            public["sealProfileUrl"] = profile_url
+            writer.writerow({column: public[key] for column, key in FDA_503B_FIELDS.items()})
+            out_facilities.append(public)
 
     json_payload = {
         "source": dataset["source"],
@@ -143,7 +131,7 @@ def export_fda_503b(site_dir: Path, data_dir: Path) -> int:
         "downloaded": dataset["downloaded"],
         "total": dataset["total"],
         "statesCount": dataset["statesCount"],
-        "privacyNote": "Corporate registration records only; individual personal contacts and telephone numbers are omitted.",
+        "privacyNote": "These corporate registration records omit individual contact names and phone numbers.",
         "dataQualityNote": "Normalized FDA source capitalization ('Not yet Inspected' -> 'Not yet inspected' on Empower Clinic Services New Jersey) and repaired FDA's 11/20/2026 HTML table column shift on Hyalo Technologies Limited Liability Company (inspectionAction='Open', sterileFromBulk='Yes' restored from FDA's 18 Nov 2026 snapshot for the same 10/21/2026 registration).",
         "facilities": out_facilities,
     }
