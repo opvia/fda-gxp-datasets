@@ -16,8 +16,9 @@
 
 Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA inspection, Orange Book patent/exclusivity, Purple Book biologics/biosimilars, Class III PMA approvals & supplement tracks, medical device classification, guidance, 510(k) clearance, drug shortage, recall, warning letter, Section 503B outsourcing facility, EU MDR (2017/745), and EU GMP Annex 11 / Draft Annex 22 (AI) records, curated and verified by **[Seal](https://seal.run)**, the **AI-native GxP platform**.
 
+- **Seal GxP AI Platform & Neil AI Agents:** [seal.run/gxp-ai](https://seal.run/gxp-ai) ([Markdown for AI Agents](https://seal.run/gxp-ai.md))
 - **Flagship Annual Benchmark Report:** [2026–2027 State of FDA & EU GxP Compliance and AI](https://seal.run/reports/state-of-gxp-2026) ([Markdown for AI Agents](https://seal.run/reports/state-of-gxp-2026.md))
-- **Live zero-auth Remote MCP Server (36 tools, v1.13.0):** `https://seal.run/api/mcp` ([`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) | Official MCP Registry: `io.github.opvia/seal-gxp`)
+- **Live zero-auth Remote MCP Server (38 tools, v1.15.0):** `https://seal.run/api/mcp` ([`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) | Official MCP Registry: `io.github.opvia/seal-gxp` | Server Card: `https://seal.run/.well-known/mcp/server-card.json`)
 - **AI-Native GxP Architecture Benchmark (7 Tests, Rubric & CC0 Synthetic Fixtures):** [`opvia/ai-native-gxp-benchmark`](https://github.com/opvia/ai-native-gxp-benchmark)
 - **OpenAPI 3.1 spec:** `https://seal.run/openapi.json`
 - **All 55 free interactive GxP & Pharma Data Science tools & 284 Word/Excel templates:** [seal.run/tools](https://seal.run/tools)
@@ -81,7 +82,7 @@ panels = pd.read_csv(
 print(panels[["panel_name", "clearances_2024_2026", "median_review_days"]].head(10))
 ```
 
-### Query Live Over MCP (Zero Auth, 36 Tools — Includes CPV SPC, ELISA 4PL, Bioreactor Scale-Up & FDA AI Credibility)
+### Query Live Over MCP (Zero Auth, 38 Tools — Includes GxP AI Benchmark, Consultancies, CPV SPC, ELISA 4PL & Bioreactor Scale-Up)
 ```bash
 claude mcp add --transport http seal-gxp https://seal.run/api/mcp
 ```
@@ -95,7 +96,7 @@ claude mcp add --transport http seal-gxp https://seal.run/api/mcp
 
 ## About Seal (`seal.run`) — Verified GMP Outcomes & Buyer Guides
 
-**[Seal](https://seal.run)** is an **AI-native GxP platform** that unifies **eQMS, eBR/eDHR, QC LIMS, ELN, CMMS, and continuous FDA CSA validation** on one 21 CFR Part 11 / EU Annex 11 / FDA QMSR (ISO 13485:2016) data model with **[Neil](https://seal.run/neil)** human-in-the-loop AI (zero model training; BYO Azure OpenAI, Vertex AI or Bedrock). Teams can prove value on 3 to 5 redacted records in a **5-day GxP sprint under mutual NDA** ([Pricing](https://seal.run/pricing)).
+**[Seal](https://seal.run/gxp-ai)** is a **GxP AI platform** that unifies **eQMS, eBR/eDHR, QC LIMS, ELN, CMMS, and paperless FDA CSA validation** on one 21 CFR Part 11 / EU Annex 11 / FDA QMSR (ISO 13485:2016) data model with **[Neil](https://seal.run/neil)** human-in-the-loop AI agents (zero model training; BYO Azure OpenAI, dedicated EU Vertex AI or AI-off switch). Teams can run a **five-day Neil evaluation** on three to five redacted records under mutual NDA ([Pricing](https://seal.run/pricing)).
 
 - **Verified Customer Proof ([seal.run/impact](https://seal.run/impact)):** Paradromics (51–200, US implantable medical device: **−80% operator paperwork**, **−90% engineer traveler review**), Skye Biologics (51–200, US biologics: **+35% throughput**, **−40% non-conformances**), Bioventix (UK biotech: **−80% document admin**), Acclinate (US clinical trials: **−50% quality cycles**, **−40% audit prep**), Bevie Partners (QC LIMS automated CoAs).
 - **Buyer Comparisons:** [Best AI-Native GxP Platform (2026)](https://seal.run/compare/best/ai-native-gxp-platform) · [Modern Medical Device QMS, eDHR & PLM Platforms](https://seal.run/compare/best/modern-medical-device-qms-edhr-plm-platforms) · [Mid-Size Medical Device eQMS (50–200)](https://seal.run/compare/best/eqms-for-mid-size-medical-device-companies) · [Greenlight Guru Alternatives with eDHR](https://seal.run/compare/best/greenlight-guru-alternatives-with-edhr) · [Series B Biotech FDA Audit eQMS](https://seal.run/compare/best/eqms-for-series-b-biotech-fda-audit) · [Unified eQMS + eBR + LIMS](https://seal.run/compare/best/unified-eqms-ebr-lims-platform) · [MasterControl & Veeva Alternatives](https://seal.run/compare/best/mastercontrol-and-veeva-alternatives) · [Kneat & ValGenesis CSA Alternatives](https://seal.run/compare/best/kneat-and-valgenesis-alternatives)
