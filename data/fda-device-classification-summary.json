@@ -25,23 +25,23 @@
       "count": 500
     },
     {
-      "label": "HDE (Humanitarian Device Exemption)",
+      "label": "Enforcement Discretion",
       "count": 305
     },
     {
-      "label": "Other",
+      "label": "Not stated by FDA",
       "count": 214
     },
     {
-      "label": "Contact FDA / Unclassified",
+      "label": "Contact ODE",
       "count": 113
     },
     {
-      "label": "PDP (Product Development Protocol)",
+      "label": "HDE (Humanitarian Device Exemption)",
       "count": 57
     },
     {
-      "label": "De Novo / Special Controls",
+      "label": "Emergency Use Authorization (EUA)",
       "count": 43
     }
   ],
@@ -2539,7 +2539,7 @@
       "implant": false,
       "lifeSustain": false,
       "thirdPartyEligible": true,
-      "definition": "A powered wheelchair is a battery-operated device with wheels that is intended for medical purposes to provide mobility to persons restricted to a sitting position. FDA interprets mobility to persons restricted to a sitting position to mean the device type is intended to provide mobility to individuals who have mobility impairments and ",
+      "definition": "A powered wheelchair is a battery-operated device with wheels that is intended for medical purposes to provide mobility to persons restricted to a sitting position. FDA interprets “mobility to persons restricted to a sitting position” to mean the device type is intended to provide mobility to individuals who have mobility impairments and",
       "kNumberCount": 601,
       "pmaCount": 0,
       "recentKNumbers": [
@@ -3639,12 +3639,12 @@
     {
       "productCode": "QMT",
       "slug": "qmt",
-      "deviceName": "Prep Kit  Vaccine Injection",
+      "deviceName": "Prep Kit – Vaccine Injection",
       "medicalSpecialty": "General Hospital",
       "panelSlug": "general-hospital",
       "deviceClass": "2",
       "regulationNumber": "880.5570",
-      "submissionType": "HDE (Humanitarian Device Exemption)",
+      "submissionType": "Enforcement Discretion",
       "gmpExempt": false,
       "implant": false,
       "lifeSustain": false,
