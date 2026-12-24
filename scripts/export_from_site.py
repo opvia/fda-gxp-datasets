@@ -105,6 +105,9 @@ STATED_IN_TEXT: dict[str, dict[str, str]] = {
     "129602": {"batch-recall": "No recall is necessary"},
 }
 
+# These two EudraGMDP reports name no product type, so the one in the input has no source.
+NO_SCOPE_STATED = {"129602", "85650"}
+
 # The registers print these authorities under two names. Publish one, so that reports group correctly.
 AUTHORITY_NAMES: dict[str, str] = {
     "Federal Agency for Medicines and Health Products": "Federal Agency For Medicines And Health Products",
@@ -274,7 +277,7 @@ def export_eu_uk_gmp(source_dir: Path, out_dir: Path) -> int:
                 "manufacturer": required_text(r, "m"),
                 "country": required_text(r, "ctry"),
                 "actionTaken": recorded_actions(r),
-                "scope": "; ".join(required_list(r, "pt")),
+                "scope": "Not stated" if r["ref"] in NO_SCOPE_STATED else "; ".join(required_list(r, "pt")),
                 "deficiencies": "; ".join(finding_topics(r)),
                 "sourceUrl": required_text(r, "srcUrl"),
                 "sealUrl": f"https://seal.run/tools/eu-uk-gmp-inspections/report/{slug}",
