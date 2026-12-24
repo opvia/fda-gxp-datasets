@@ -2,7 +2,7 @@
   "source": "U.S. FDA Purple Book (Database of Licensed Biological Products)",
   "sourceUrl": "https://purplebooksearch.fda.gov/downloads",
   "releaseLabel": "October 2026",
-  "lastUpdated": "2026-10-01",
+  "lastUpdated": "2026-10-28",
   "totalProductRows": 2256,
   "totalLicensedBlas": 757,
   "biologics351aCount": 661,
@@ -10,9 +10,9 @@
   "interchangeableCount": 54,
   "cderCount": 431,
   "cberCount": 326,
-  "activeRefExclusivityCount": 29,
-  "activeOrphanExclusivityCount": 119,
-  "biosimilarGroupsCount": 22,
+  "activeRefExclusivityCount": 28,
+  "activeOrphanExclusivityCount": 114,
+  "biosimilarGroupsCount": 23,
   "exclusivityCliffs": [
     {
       "year": 2026,
