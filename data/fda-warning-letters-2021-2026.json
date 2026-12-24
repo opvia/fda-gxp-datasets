@@ -11395,22 +11395,6 @@
       "sealBriefUrl": "https://seal.run/tools/fda-warning-letters/letter/becton-dickinson-and-companycarefusion-303-inc-691601-11222024"
     },
     {
-      "issued": "2024-11-22",
-      "posted": "2024-10-29",
-      "company": "Argon Medical Productions & Vertrieb Gesellschaft MBH & CO",
-      "area": "Devices",
-      "office": "Center for Devices and Radiological Health",
-      "subject": "CGMP/QSR/Medical Devices/Adulterated/Misbranded",
-      "topics": [
-        "medical-devices-qsr-qmsr",
-        "unapproved-telehealth-otc"
-      ],
-      "hasResponse": false,
-      "hasCloseout": false,
-      "fdaUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/argon-medical-productions-vertrieb-gesellschaft-mbh-co-694763-11222024",
-      "sealBriefUrl": "https://seal.run/tools/fda-warning-letters/letter/argon-medical-productions-vertrieb-gesellschaft-mbh-co-694763-11222024"
-    },
-    {
       "issued": "2024-11-21",
       "posted": "2024-12-03",
       "company": "LCC Ltd.",
@@ -11727,6 +11711,22 @@
       "hasCloseout": false,
       "fdaUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medoffice-saglik-endustri-anonim-sirketi-687586-10232024",
       "sealBriefUrl": "https://seal.run/tools/fda-warning-letters/letter/medoffice-saglik-endustri-anonim-sirketi-687586-10232024"
+    },
+    {
+      "issued": "2024-10-22",
+      "posted": "2024-10-29",
+      "company": "Argon Medical Productions & Vertrieb Gesellschaft MBH & CO",
+      "area": "Devices",
+      "office": "Center for Devices and Radiological Health",
+      "subject": "CGMP/QSR/Medical Devices/Adulterated/Misbranded",
+      "topics": [
+        "medical-devices-qsr-qmsr",
+        "unapproved-telehealth-otc"
+      ],
+      "hasResponse": false,
+      "hasCloseout": false,
+      "fdaUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/argon-medical-productions-vertrieb-gesellschaft-mbh-co-694763-11222024",
+      "sealBriefUrl": "https://seal.run/tools/fda-warning-letters/letter/argon-medical-productions-vertrieb-gesellschaft-mbh-co-694763-11222024"
     },
     {
       "issued": "2024-10-21",

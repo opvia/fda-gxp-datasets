@@ -182,6 +182,7 @@ FILES[NCRS] = Table(
         "actionTaken": Many(one_of(*EU_ACTIONS.values(), "Non-Compliance Statement Issued")),
         "scope": Many(one_of(
             "Human Medicinal Products", "Human Investigational Medicinal Products", "Veterinary Medicinal Products",
+            "Not stated",
         )),
         "deficiencies": Many(one_of(*EU_DEFICIENCY.values, "other")),
         "sourceUrl": LINK,
@@ -1588,7 +1589,7 @@ CLAIMS = {
     r"All {} Annex VIII rules": lambda d: len(d[MDR]),
     r"{} operational controls": lambda d: len(d[ANNEXES]),
     r"{} regulatory clauses & {} GxP definitions": lambda d: (len(d[CLAUSES]), len(d[GLOSSARY])),
-    r"`{}` cells still hold a missing or doubtful value": lambda d: len(KNOWN),
+    r"`{}` cells break a rule but stay as they are": lambda d: len(KNOWN),
 }
 NAMES = "|".join((  # digits in the README tables that are part of a name
     r"\]\([^)]*\)", r"`python3 [^`]*`", r"Python 3\.10", r"\(\w+ \d+ Snapshot\)", r"2017/745", r"MDCG 2021-24",
@@ -1596,7 +1597,7 @@ NAMES = "|".join((  # digits in the README tables that are part of a name
     r"351\([ak]\)", r"Form 483", r"Rule 11", r"ISO 13485(?::2016)?", r"89 FR 7496", r"Vol\. 4", r"4-Way", r"#1",
 ))
 
-# Missing or doubtful cells that only the original source can settle. The check fails if one of them changes.
+# Cells that break a rule but stay as they are, each for the reason given. The check fails if one of them changes.
 
 GUIDANCE_PAGE = "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/"
 WARNING_PAGE = "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/"
@@ -1608,14 +1609,8 @@ def known(file: str, column: str, start: str, values: dict[str, str]) -> dict[tu
 
 
 KNOWN = {
-    # A Federal Register number, a document number or a note, where one docket number belongs.
+    # FDA's pages print these, although they are not one docket number.
     **known(GUIDANCE, "docket", GUIDANCE_PAGE, {
-        "assessing-user-fees-under-over-counter-monograph-drug-user-fee-program": "2021-709",
-        "prescription-drug-user-fee-act-waivers-reductions-and-refunds-drug-and-biological-products-guidance":
-            "2019-22690",
-        "extending-expiration-dates-doxycycline-tablets-and-capsules-strategic-stockpiles": "2019-08349",
-        "rems-fdas-application-statutory-factors-determining-when-rems-necessary-guidance-industry": "2019-06663",
-        "e17-general-principles-planning-and-design-multi-regional-clinical-trials": "2018-15395",
         "ich-q3c-maintenance-procedures-guidance-industry-q3c-impurities-residual-solvents":
             "FDA-2010-N-0327 (Cumene) FDA-2015-D-3474",
         "q3br-impurities-new-drug-products-revision-3": "FDA-1996-D-0048 (Revision 1)",
@@ -1626,27 +1621,28 @@ KNOWN = {
         "good-laboratory-practice-regulations-management-briefings-post-conference-report-aug-1979":
             "FDA-1976-N-0476-0380",
     }),
-    # Quotation marks that may be FDA's own.
+    # FDA's own quotation marks.
     **known(GUIDANCE, "title", GUIDANCE_PAGE, {
         "toll-free-number-labeling-and-related-requirements-over-counter-and-prescription-drugs-marketed":
             '"Toll-Free Number Labeling and Related Requirements for Over-the-Counter and Prescription Drugs '
             'Marketed With Approved Applications"',
     }),
-    # Open, although comments closed the day before the file was updated.
+    # Comments closed the day before the file was updated. FDA's page does not settle which of the two is wrong.
     **known(GUIDANCE, "open_for_comment", GUIDANCE_PAGE, {
         "pharmacokinetics-patients-impaired-hepatic-function-study-design-data-analysis-and-impact-dosing": "true",
     }),
-    # Posted before the letter was issued, so one of the two dates is wrong.
-    **known(WARNINGS, "posted", WARNING_PAGE, {
-        "argon-medical-productions-vertrieb-gesellschaft-mbh-co-694763-11222024": "2024-10-29",
-        "cooper-institute-619233-12152021": "2021-12-14",
+    # The letter is dated 22 October 2024. FDA's index and link say 22 November, after FDA had posted it.
+    **known(WARNINGS, "issued", WARNING_PAGE, {
+        "argon-medical-productions-vertrieb-gesellschaft-mbh-co-694763-11222024": "2024-10-22",
     }),
-    # A product area, not an office.
+    # FDA gives this letter 15 December 2021, the day after it was posted.
+    **known(WARNINGS, "posted", WARNING_PAGE, {"cooper-institute-619233-12152021": "2021-12-14"}),
+    # The issuing office on FDA's page.
     **known(WARNINGS, "office", WARNING_PAGE, {"wipro-unza-singapore-private-limited-660735-12212023": "Drug"}),
-    # FDA gives this letter no application number, and a note instead of a file name.
+    # openFDA gives this letter no application number, and a note instead of a file name.
     **known(LETTERS, "application_number", "", {"unknown-2026-02-27": "Unknown"}),
     **known(LETTERS, "pdf_file", "", {"unknown-2026-02-27": "Under Review for Release"}),
-    # One more than the three classes add up to.
+    # FDA had not yet classified one recall of each firm.
     **known(FIRMS, "total_recalls", FIRM_PAGE, {
         "jiangsu-shenli-medical-production-co-ltd-device": "88", "icu-medical-inc-device": "85",
     }),
@@ -1675,7 +1671,7 @@ def main() -> int:
         print(f"\n{len(problems)} problems in {len({problem.file for problem in problems})} files.")
         return 1
     print(f"{len(files)} files and the figures in README.md match the schema.")
-    print(f"{len(KNOWN)} missing or doubtful cells need the original source; KNOWN in this script lists them.")
+    print(f"{len(KNOWN)} cells break a rule but stay as they are; KNOWN in this script gives the reasons.")
     return 0
 
 

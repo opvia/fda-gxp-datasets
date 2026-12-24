@@ -53,7 +53,7 @@ Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA insp
 
 You can rebuild the 510(k), PMA, drug shortage and MAUDE files from FDA's public API with `python3 scripts/refresh_openfda.py 510k pma shortages maude`.
 
-`python3 scripts/validate_datasets.py` (Python 3.10 or later, no packages) checks every file in `data/` against a schema, and the figures in this section and the next against the files. `24` cells still hold a missing or doubtful value that only the original source can settle; `KNOWN` in that script lists them.
+`python3 scripts/validate_datasets.py` (Python 3.10 or later, no packages) checks every file in `data/` against a schema, and the figures in this section and the next against the files. `19` cells break a rule but stay as they are, mostly because FDA publishes them so; `KNOWN` in that script gives the reasons.
 
 ---
 
