@@ -1,0 +1,2168 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "fda-gxp-datasets",
+  "title": "FDA, EU and UK GxP regulatory datasets",
+  "description": "Where each file in data/ comes from. `kind` is 'official records' (rows taken from the source, sometimes with columns added by the publisher, Seal), 'derived summary' (counts and groups that Seal worked out from official records) or 'publisher's reference' (summaries, mappings and definitions that Seal wrote, which are not legal text). `asOf` is the date the data describes: the source's own date for it where there is one, otherwise the date it was downloaded or checked. `terms` are the source's conditions for reuse. The CC0 licence covers only Seal's own work in these files, not the source material. The authorities named here have not reviewed or endorsed this repository.",
+  "homepage": "https://github.com/opvia/fda-gxp-datasets",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "CC0 1.0 Universal",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Seal (Opvia Ltd.)",
+      "path": "https://seal.run",
+      "roles": [
+        "publisher"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "eu-uk-gmp-ncrs.csv",
+      "path": "data/eu-uk-gmp-ncrs.csv",
+      "title": "EU and UK GMP non-compliance reports",
+      "description": "One row per report",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 58666,
+      "hash": "sha256:74c4a8e3a457a6986ae1e21b9168939638e386f15fee03b9bc1ff1e773faafbb",
+      "kind": "official records",
+      "authority": [
+        "National competent authorities of the EEA, through the European Medicines Agency (EMA)",
+        "Medicines and Healthcare products Regulatory Agency (MHRA)"
+      ],
+      "sources": [
+        {
+          "title": "EudraGMDP",
+          "path": "https://eudragmdp.ema.europa.eu/inspections/gmpc/searchGMPNonCompliance.do"
+        },
+        {
+          "title": "MHRA GMDP register",
+          "path": "https://cms.mhra.gov.uk/mhra/gmp"
+        },
+        {
+          "title": "MHRA good manufacturing practice inspection deficiencies",
+          "path": "https://www.gov.uk/government/statistics/good-manufacturing-practice-inspection-deficiencies",
+          "version": "2018 and 2019"
+        }
+      ],
+      "asOf": "2026-12-07",
+      "method": "Taken from the reports in EudraGMDP and the MHRA register. The publisher sorted the actions and deficiencies into categories. The inspection deficiency totals are MHRA's published figures.",
+      "limitations": [
+        "EMA warns that national authorities supply the EudraGMDP reports, and that it accepts no responsibility for them. Authorities can leave some details out of public view.",
+        "Both registers change. On 24 December 2026, EudraGMDP listed one report more than these files.",
+        "The deficiency categories are approximate. A broader search of the same text adds categories to 38 of the 89 reports."
+      ],
+      "terms": [
+        {
+          "title": "EMA legal notice",
+          "path": "https://www.ema.europa.eu/en/about-us/about-website/legal-notice",
+          "description": "EMA's own material may be reused if EMA is acknowledged as the source. This does not extend to material supplied by others."
+        },
+        {
+          "title": "MHRA GMDP conditions of use",
+          "path": "https://cms.mhra.gov.uk/terms-and-conditions",
+          "description": "These conditions apply to the MHRA register."
+        },
+        {
+          "title": "Open Government Licence v3.0",
+          "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "description": "Applies to MHRA's inspection deficiency figures. Credit the source."
+        }
+      ]
+    },
+    {
+      "name": "eu-uk-gmp-summary.json",
+      "path": "data/eu-uk-gmp-summary.json",
+      "title": "EU and UK GMP non-compliance reports",
+      "description": "Totals by year, action, deficiency and MHRA register country",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 67592,
+      "hash": "sha256:a772efd472c9a0b88e00522ab1e56c584de637356fd21240d2f0fb0f58542a06",
+      "kind": "derived summary",
+      "authority": [
+        "National competent authorities of the EEA, through the European Medicines Agency (EMA)",
+        "Medicines and Healthcare products Regulatory Agency (MHRA)"
+      ],
+      "sources": [
+        {
+          "title": "EudraGMDP",
+          "path": "https://eudragmdp.ema.europa.eu/inspections/gmpc/searchGMPNonCompliance.do"
+        },
+        {
+          "title": "MHRA GMDP register",
+          "path": "https://cms.mhra.gov.uk/mhra/gmp"
+        },
+        {
+          "title": "MHRA good manufacturing practice inspection deficiencies",
+          "path": "https://www.gov.uk/government/statistics/good-manufacturing-practice-inspection-deficiencies",
+          "version": "2018 and 2019"
+        }
+      ],
+      "asOf": "2026-12-07",
+      "method": "Taken from the reports in EudraGMDP and the MHRA register. The publisher sorted the actions and deficiencies into categories. The inspection deficiency totals are MHRA's published figures.",
+      "limitations": [
+        "EMA warns that national authorities supply the EudraGMDP reports, and that it accepts no responsibility for them. Authorities can leave some details out of public view.",
+        "Both registers change. On 24 December 2026, EudraGMDP listed one report more than these files.",
+        "The deficiency categories are approximate. A broader search of the same text adds categories to 38 of the 89 reports."
+      ],
+      "terms": [
+        {
+          "title": "EMA legal notice",
+          "path": "https://www.ema.europa.eu/en/about-us/about-website/legal-notice",
+          "description": "EMA's own material may be reused if EMA is acknowledged as the source. This does not extend to material supplied by others."
+        },
+        {
+          "title": "MHRA GMDP conditions of use",
+          "path": "https://cms.mhra.gov.uk/terms-and-conditions",
+          "description": "These conditions apply to the MHRA register."
+        },
+        {
+          "title": "Open Government Licence v3.0",
+          "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "description": "Applies to MHRA's inspection deficiency figures. Credit the source."
+        }
+      ]
+    },
+    {
+      "name": "fda-complete-response-letters-2020-2026.csv",
+      "path": "data/fda-complete-response-letters-2020-2026.csv",
+      "title": "FDA complete response letters",
+      "description": "One row per letter",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 118048,
+      "hash": "sha256:f40b74c3bf1b84e02455153156e2bedca32e2aae1232354ae8dffa5b4691af0b",
+      "kind": "official records",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA complete response letters",
+          "path": "https://open.fda.gov/apis/transparency/completeresponseletters/"
+        }
+      ],
+      "asOf": "2026-11-30",
+      "method": "Taken from openFDA. The deficiency categories are the publisher's own, from keyword searches of each letter's text.",
+      "limitations": [
+        "This is not every letter that FDA has sent. FDA is still adding letters, and removes confidential details from them.",
+        "The letters date from 2002, although the file name says 2020. 158 of the 467 are from before 2020.",
+        "A few of the 467 are other kinds of letter, such as tentative approvals.",
+        "Keyword searches can miss a deficiency or add a wrong one. 31 letters have no category."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-crl-deficiencies-summary.csv",
+      "path": "data/fda-crl-deficiencies-summary.csv",
+      "title": "FDA complete response letters",
+      "description": "One row per deficiency category",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 12701,
+      "hash": "sha256:cf958e334ce7d836d5caf22c09c9527f00200c018bd12e99fd543e0da81cbf8b",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA complete response letters",
+          "path": "https://open.fda.gov/apis/transparency/completeresponseletters/"
+        }
+      ],
+      "asOf": "2026-11-30",
+      "method": "Taken from openFDA. The deficiency categories are the publisher's own, from keyword searches of each letter's text.",
+      "limitations": [
+        "This is not every letter that FDA has sent. FDA is still adding letters, and removes confidential details from them.",
+        "The letters date from 2002, although the file name says 2020. 158 of the 467 are from before 2020.",
+        "A few of the 467 are other kinds of letter, such as tentative approvals.",
+        "Keyword searches can miss a deficiency or add a wrong one. 31 letters have no category."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-crl-top-sponsors.csv",
+      "path": "data/fda-crl-top-sponsors.csv",
+      "title": "FDA complete response letters",
+      "description": "The 40 companies with the most letters",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 10367,
+      "hash": "sha256:39fa5992caa5bca43bf7fa8187cd80db1103548a30d9ec33b5a0f538c01a655b",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA complete response letters",
+          "path": "https://open.fda.gov/apis/transparency/completeresponseletters/"
+        }
+      ],
+      "asOf": "2026-11-30",
+      "method": "Taken from openFDA. The deficiency categories are the publisher's own, from keyword searches of each letter's text.",
+      "limitations": [
+        "This is not every letter that FDA has sent. FDA is still adding letters, and removes confidential details from them.",
+        "The letters date from 2002, although the file name says 2020. 158 of the 467 are from before 2020.",
+        "A few of the 467 are other kinds of letter, such as tentative approvals.",
+        "Keyword searches can miss a deficiency or add a wrong one. 31 letters have no category."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-crl-summary.json",
+      "path": "data/fda-crl-summary.json",
+      "title": "FDA complete response letters",
+      "description": "Totals by year, category and company, with sample letters",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 324729,
+      "hash": "sha256:5ec85ff8d7ffbe6a45a3af3c7c3d93bed17924318c3a35458f66faa9c2ae0bde",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA complete response letters",
+          "path": "https://open.fda.gov/apis/transparency/completeresponseletters/"
+        }
+      ],
+      "asOf": "2026-11-30",
+      "method": "Taken from openFDA. The deficiency categories are the publisher's own, from keyword searches of each letter's text.",
+      "limitations": [
+        "This is not every letter that FDA has sent. FDA is still adding letters, and removes confidential details from them.",
+        "The letters date from 2002, although the file name says 2020. 158 of the 467 are from before 2020.",
+        "A few of the 467 are other kinds of letter, such as tentative approvals.",
+        "Keyword searches can miss a deficiency or add a wrong one. 31 letters have no category."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-dmf-top-holders.csv",
+      "path": "data/fda-dmf-top-holders.csv",
+      "title": "FDA drug master files",
+      "description": "The 40 holders with the most active files",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 11552,
+      "hash": "sha256:cc66112d096960dab1f49b687b82bab4ad9dc2c1c10005ed9b24226132a3e018",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "List of Drug Master Files",
+          "path": "https://www.fda.gov/drugs/drug-master-files-dmfs/list-drug-master-files-dmfs"
+        }
+      ],
+      "asOf": "2026-09-30",
+      "method": "Counted from FDA's quarterly list. The publisher grouped different names for the same subject.",
+      "limitations": [
+        "FDA does not approve or disapprove drug master files (21 CFR 314.420). \"Active\" is only a file's status on FDA's list.",
+        "A subject's count can be higher than a search of FDA's list for its exact name. In the list for the third quarter of 2026, semaglutide has 74 here and 60 under that exact name."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-dmf-top-subjects.csv",
+      "path": "data/fda-dmf-top-subjects.csv",
+      "title": "FDA drug master files",
+      "description": "The 50 subjects with the most active files",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 18390,
+      "hash": "sha256:22267fb20b77d3a4b42b1edcfb0839a05560c8cf60954171267c49e89f01064a",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "List of Drug Master Files",
+          "path": "https://www.fda.gov/drugs/drug-master-files-dmfs/list-drug-master-files-dmfs"
+        }
+      ],
+      "asOf": "2026-09-30",
+      "method": "Counted from FDA's quarterly list. The publisher grouped different names for the same subject.",
+      "limitations": [
+        "FDA does not approve or disapprove drug master files (21 CFR 314.420). \"Active\" is only a file's status on FDA's list.",
+        "A subject's count can be higher than a search of FDA's list for its exact name. In the list for the third quarter of 2026, semaglutide has 74 here and 60 under that exact name."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-dmf-summary.json",
+      "path": "data/fda-dmf-summary.json",
+      "title": "FDA drug master files",
+      "description": "Totals by type, status and year, with top holders and subjects",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 244878,
+      "hash": "sha256:616a89bf9a4c3946ae94361c14d530244cb6249a4faa7801538c8195bbea252f",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "List of Drug Master Files",
+          "path": "https://www.fda.gov/drugs/drug-master-files-dmfs/list-drug-master-files-dmfs"
+        }
+      ],
+      "asOf": "2026-09-30",
+      "method": "Counted from FDA's quarterly list. The publisher grouped different names for the same subject.",
+      "limitations": [
+        "FDA does not approve or disapprove drug master files (21 CFR 314.420). \"Active\" is only a file's status on FDA's list.",
+        "A subject's count can be higher than a search of FDA's list for its exact name. In the list for the third quarter of 2026, semaglutide has 74 here and 60 under that exact name."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-establishments-countries.csv",
+      "path": "data/fda-establishments-countries.csv",
+      "title": "FDA device establishment registrations and listings",
+      "description": "The 15 countries with the most listings",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1896,
+      "hash": "sha256:fb7f50acd3b9acf03f9251941ced77b2f89a6812275991b31548dd73036a6b7b",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA registrations and listings",
+          "path": "https://open.fda.gov/apis/device/registrationlisting/"
+        }
+      ],
+      "asOf": "2026-11-23",
+      "method": "Counted from openFDA's registration and listing records.",
+      "limitations": [
+        "The totals count listings, not facilities. A facility has one listing for each device it lists.",
+        "Registration does not mean that FDA has approved an establishment or its products (21 CFR 807.39).",
+        "One listing can have several establishment types, so the types add up to more than the total."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-establishments-types.csv",
+      "path": "data/fda-establishments-types.csv",
+      "title": "FDA device establishment registrations and listings",
+      "description": "One row per establishment type",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2801,
+      "hash": "sha256:88d1116ccaeb3f0114c96e089039fb01593a3c30e141c4e9bd3cf73f48e1fc75",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA registrations and listings",
+          "path": "https://open.fda.gov/apis/device/registrationlisting/"
+        }
+      ],
+      "asOf": "2026-11-23",
+      "method": "Counted from openFDA's registration and listing records.",
+      "limitations": [
+        "The totals count listings, not facilities. A facility has one listing for each device it lists.",
+        "Registration does not mean that FDA has approved an establishment or its products (21 CFR 807.39).",
+        "One listing can have several establishment types, so the types add up to more than the total."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-establishments-summary.json",
+      "path": "data/fda-establishments-summary.json",
+      "title": "FDA device establishment registrations and listings",
+      "description": "Totals by type, country, US state and product code",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 44415,
+      "hash": "sha256:165eff1e10834ae3759dab326de46ca4861ee563c0f429ac65824406d835ba2b",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA registrations and listings",
+          "path": "https://open.fda.gov/apis/device/registrationlisting/"
+        }
+      ],
+      "asOf": "2026-11-23",
+      "method": "Counted from openFDA's registration and listing records.",
+      "limitations": [
+        "The totals count listings, not facilities. A facility has one listing for each device it lists.",
+        "Registration does not mean that FDA has approved an establishment or its products (21 CFR 807.39).",
+        "One listing can have several establishment types, so the types add up to more than the total."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-maude-top-problems.csv",
+      "path": "data/fda-maude-top-problems.csv",
+      "title": "FDA medical device adverse event reports (MAUDE), 2025 to 2026",
+      "description": "The 20 most reported device problems",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 654,
+      "hash": "sha256:0494bed223f467be5dbfbe15bdd1a2437ed444d516d188d85d20b7a5b1d16924",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA device adverse events",
+          "path": "https://open.fda.gov/apis/device/event/"
+        }
+      ],
+      "asOf": "2026-12-09",
+      "method": "Counted from the reports in openFDA that FDA received in 2025 or 2026.",
+      "limitations": [
+        "FDA warns that these reports can be incomplete, inaccurate, untimely, unverified or biased. They cannot show how often an event happens, or that a device caused it.",
+        "A report can name several problems, so the problem counts overlap.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-maude-top-manufacturers.csv",
+      "path": "data/fda-maude-top-manufacturers.csv",
+      "title": "FDA medical device adverse event reports (MAUDE), 2025 to 2026",
+      "description": "The 30 manufacturers with the most reports",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 9259,
+      "hash": "sha256:007636a4b0b21ef6a184ea0864e3b7e24838476af4b431a656ec124e1c88d66e",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA device adverse events",
+          "path": "https://open.fda.gov/apis/device/event/"
+        }
+      ],
+      "asOf": "2026-12-09",
+      "method": "Counted from the reports in openFDA that FDA received in 2025 or 2026.",
+      "limitations": [
+        "FDA warns that these reports can be incomplete, inaccurate, untimely, unverified or biased. They cannot show how often an event happens, or that a device caused it.",
+        "A report can name several problems, so the problem counts overlap.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-maude-summary.json",
+      "path": "data/fda-maude-summary.json",
+      "title": "FDA medical device adverse event reports (MAUDE), 2025 to 2026",
+      "description": "Totals by year, problem and manufacturer, with sample reports",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 93008,
+      "hash": "sha256:4ffd710778645acb08d1e4490fe46918a41a5eaea6a972c96b57db39aeda14a0",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA device adverse events",
+          "path": "https://open.fda.gov/apis/device/event/"
+        }
+      ],
+      "asOf": "2026-12-09",
+      "method": "Counted from the reports in openFDA that FDA received in 2025 or 2026.",
+      "limitations": [
+        "FDA warns that these reports can be incomplete, inaccurate, untimely, unverified or biased. They cannot show how often an event happens, or that a device caused it.",
+        "A report can name several problems, so the problem counts overlap.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-orange-book-patent-cliff-2026-2032.csv",
+      "path": "data/fda-orange-book-patent-cliff-2026-2032.csv",
+      "title": "FDA Orange Book patents and exclusivities",
+      "description": "Expiring listings, one row per year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 605,
+      "hash": "sha256:cde9a7bd04b6ff59e6eae6b93463e1c8e54a79a5adf45cb9624af8248d342041",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Orange Book data files",
+          "path": "https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files"
+        }
+      ],
+      "asOf": "2026-12-11",
+      "method": "Counted from one monthly edition of FDA's data files, which `editionFilename` in the JSON file names. The publisher chose the 120 featured drugs.",
+      "limitations": [
+        "FDA publishes patent numbers and expiry dates as the applicant submitted them.",
+        "Patents are counted as listings. One patent has a listing for each product it covers.",
+        "Figures for 2026 cover the whole year, including listings that had expired by the date in `asOf`.",
+        "`active_andas` counts generics with the same active ingredient in any form, so some are not substitutes for the featured drug."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-orange-book-featured-rlds.csv",
+      "path": "data/fda-orange-book-featured-rlds.csv",
+      "title": "FDA Orange Book patents and exclusivities",
+      "description": "120 featured reference drugs",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 25797,
+      "hash": "sha256:2a8354099f61e2c90045d699bca2205d6707a00ed42f454e012dc15563857841",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Orange Book data files",
+          "path": "https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files"
+        }
+      ],
+      "asOf": "2026-12-11",
+      "method": "Counted from one monthly edition of FDA's data files, which `editionFilename` in the JSON file names. The publisher chose the 120 featured drugs.",
+      "limitations": [
+        "FDA publishes patent numbers and expiry dates as the applicant submitted them.",
+        "Patents are counted as listings. One patent has a listing for each product it covers.",
+        "Figures for 2026 cover the whole year, including listings that had expired by the date in `asOf`.",
+        "`active_andas` counts generics with the same active ingredient in any form, so some are not substitutes for the featured drug."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-orange-book-summary.json",
+      "path": "data/fda-orange-book-summary.json",
+      "title": "FDA Orange Book patents and exclusivities",
+      "description": "Totals, exclusivity types and featured drugs",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 321380,
+      "hash": "sha256:7ca87bccbff2722f0f356b1af950482179310b46dd1cc4265e9c3d16642f39c4",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Orange Book data files",
+          "path": "https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files"
+        }
+      ],
+      "asOf": "2026-12-11",
+      "method": "Counted from one monthly edition of FDA's data files, which `editionFilename` in the JSON file names. The publisher chose the 120 featured drugs.",
+      "limitations": [
+        "FDA publishes patent numbers and expiry dates as the applicant submitted them.",
+        "Patents are counted as listings. One patent has a listing for each product it covers.",
+        "Figures for 2026 cover the whole year, including listings that had expired by the date in `asOf`.",
+        "`active_andas` counts generics with the same active ingredient in any form, so some are not substitutes for the featured drug."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-purple-book-biosimilar-groups.csv",
+      "path": "data/fda-purple-book-biosimilar-groups.csv",
+      "title": "FDA Purple Book biologics and biosimilars",
+      "description": "One row per reference product with biosimilars",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 3345,
+      "hash": "sha256:94af4399a39771382cda19a7f2f30699b8ba44e76f9049e09c6316adf679647d",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Purple Book monthly data",
+          "path": "https://purplebooksearch.fda.gov/downloads"
+        }
+      ],
+      "asOf": "2026-10-28",
+      "method": "Counted from FDA's monthly file. The publisher chose the 150 featured biologics.",
+      "limitations": [
+        "FDA warns that a missing exclusivity date does not mean a product was not eligible, because it has not decided the date of first licensure for every product."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-purple-book-featured-biologics.csv",
+      "path": "data/fda-purple-book-featured-biologics.csv",
+      "title": "FDA Purple Book biologics and biosimilars",
+      "description": "150 featured biologics",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 33891,
+      "hash": "sha256:1f8ce9fa4ac267a4b22de6fe5cb26b46091e552a298417c951599a4e943e4a52",
+      "kind": "official records",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Purple Book monthly data",
+          "path": "https://purplebooksearch.fda.gov/downloads"
+        }
+      ],
+      "asOf": "2026-10-28",
+      "method": "Counted from FDA's monthly file. The publisher chose the 150 featured biologics.",
+      "limitations": [
+        "FDA warns that a missing exclusivity date does not mean a product was not eligible, because it has not decided the date of first licensure for every product."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-purple-book-summary.json",
+      "path": "data/fda-purple-book-summary.json",
+      "title": "FDA Purple Book biologics and biosimilars",
+      "description": "Totals, exclusivity expiry years and applicants",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 7266,
+      "hash": "sha256:17d84cd17314d1a537f8a9da47818ec42ad832fdd0e372c8d01c9de9bfeddb29",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Purple Book monthly data",
+          "path": "https://purplebooksearch.fda.gov/downloads"
+        }
+      ],
+      "asOf": "2026-10-28",
+      "method": "Counted from FDA's monthly file. The publisher chose the 150 featured biologics.",
+      "limitations": [
+        "FDA warns that a missing exclusivity date does not mean a product was not eligible, because it has not decided the date of first licensure for every product."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-pma-supplement-tracks-2024-2026.csv",
+      "path": "data/fda-pma-supplement-tracks-2024-2026.csv",
+      "title": "FDA premarket approvals (PMA), 2024 to 2026",
+      "description": "One row per type of submission",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2084,
+      "hash": "sha256:6052fd5ca3e69c34cfbbac8c7ed686c0800f3f049f9b21cdb2c85e632d51b98a",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA premarket approval",
+          "path": "https://open.fda.gov/apis/device/pma/"
+        }
+      ],
+      "asOf": "2026-12-14",
+      "method": "Counted from openFDA's records with a decision in 2024, 2025 or 2026. Review time is the number of calendar days from the date FDA received the submission to its decision.",
+      "limitations": [
+        "Only about 2% of these decisions are on original applications. The rest are on supplements, which change a device that already has approval.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-pma-specialty-panels-2024-2026.csv",
+      "path": "data/fda-pma-specialty-panels-2024-2026.csv",
+      "title": "FDA premarket approvals (PMA), 2024 to 2026",
+      "description": "One row per review panel",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2461,
+      "hash": "sha256:c9a2cc3657b95105b3b279578352a578d4059a30e3100e7ee19b2c29d8156996",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA premarket approval",
+          "path": "https://open.fda.gov/apis/device/pma/"
+        }
+      ],
+      "asOf": "2026-12-14",
+      "method": "Counted from openFDA's records with a decision in 2024, 2025 or 2026. Review time is the number of calendar days from the date FDA received the submission to its decision.",
+      "limitations": [
+        "Only about 2% of these decisions are on original applications. The rest are on supplements, which change a device that already has approval.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-pma-summary.json",
+      "path": "data/fda-pma-summary.json",
+      "title": "FDA premarket approvals (PMA), 2024 to 2026",
+      "description": "Totals, types of submission and top applicants",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 5131,
+      "hash": "sha256:5fc4f30bf91c1b949dea0055955d6bc6fb22f773186864cdd36e841b20f19564",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA premarket approval",
+          "path": "https://open.fda.gov/apis/device/pma/"
+        }
+      ],
+      "asOf": "2026-12-14",
+      "method": "Counted from openFDA's records with a decision in 2024, 2025 or 2026. Review time is the number of calendar days from the date FDA received the submission to its decision.",
+      "limitations": [
+        "Only about 2% of these decisions are on original applications. The rest are on supplements, which change a device that already has approval.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-device-classification-panels.csv",
+      "path": "data/fda-device-classification-panels.csv",
+      "title": "FDA medical device classification",
+      "description": "One row per review panel",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2944,
+      "hash": "sha256:eac042ca09a7f89c989c0f0705feebc27a5a3a0a055e5e1faea64178fdce8c97",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA device classification",
+          "path": "https://open.fda.gov/apis/device/classification/"
+        }
+      ],
+      "asOf": "2026-11-23",
+      "method": "Counted from openFDA's classification records, one for each FDA product code. The publisher chose the 80 featured codes.",
+      "limitations": [
+        "The 80 featured codes are not a representative sample of all the codes.",
+        "An exemption from 510(k) has limits, set out in section 9 of each classification part, such as 21 CFR 862.9."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-device-classification-featured-codes.csv",
+      "path": "data/fda-device-classification-featured-codes.csv",
+      "title": "FDA medical device classification",
+      "description": "80 featured product codes",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 16040,
+      "hash": "sha256:28292f170faee7c82ce00af5873993e3a56fdff3d68baf36ae894482c264e6a4",
+      "kind": "official records",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA device classification",
+          "path": "https://open.fda.gov/apis/device/classification/"
+        }
+      ],
+      "asOf": "2026-11-23",
+      "method": "Counted from openFDA's classification records, one for each FDA product code. The publisher chose the 80 featured codes.",
+      "limitations": [
+        "The 80 featured codes are not a representative sample of all the codes.",
+        "An exemption from 510(k) has limits, set out in section 9 of each classification part, such as 21 CFR 862.9."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-device-classification-summary.json",
+      "path": "data/fda-device-classification-summary.json",
+      "title": "FDA medical device classification",
+      "description": "Totals by class, panel and submission type",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 110219,
+      "hash": "sha256:a1518845afbc024d736316ac7598536ce4a84667779cf58c2b72f8fc04212e95",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA device classification",
+          "path": "https://open.fda.gov/apis/device/classification/"
+        }
+      ],
+      "asOf": "2026-11-23",
+      "method": "Counted from openFDA's classification records, one for each FDA product code. The publisher chose the 80 featured codes.",
+      "limitations": [
+        "The 80 featured codes are not a representative sample of all the codes.",
+        "An exemption from 510(k) has limits, set out in section 9 of each classification part, such as 21 CFR 862.9."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-guidance-documents.csv",
+      "path": "data/fda-guidance-documents.csv",
+      "title": "FDA guidance documents",
+      "description": "One row per document",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 707903,
+      "hash": "sha256:8c63523a3ad7b443b4fcef38d1d25caca27479fc0514cd971d583613d5bb78e3",
+      "kind": "official records",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Search for FDA Guidance Documents",
+          "path": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents"
+        }
+      ],
+      "asOf": "2026-12-02",
+      "method": "Taken from FDA's list, for six centers and offices: CBER, CDER, CDRH, OCE, OCP and OII. The publisher assigned the topics.",
+      "limitations": [
+        "FDA's site refuses automated downloads of the full list, so the number of documents has not been rechecked since the date in `asOf`.",
+        "Comment periods end, so check `comment_close` before relying on `open_for_comment`."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-guidance-documents.json",
+      "path": "data/fda-guidance-documents.json",
+      "title": "FDA guidance documents",
+      "description": "The same documents, with totals",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1192035,
+      "hash": "sha256:10ebb882a2bd410b22d8d29615bc672f4674b4d89bdd3f12029e96447df5f7e4",
+      "kind": "official records",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Search for FDA Guidance Documents",
+          "path": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents"
+        }
+      ],
+      "asOf": "2026-12-02",
+      "method": "Taken from FDA's list, for six centers and offices: CBER, CDER, CDRH, OCE, OCP and OII. The publisher assigned the topics.",
+      "limitations": [
+        "FDA's site refuses automated downloads of the full list, so the number of documents has not been rechecked since the date in `asOf`.",
+        "Comment periods end, so check `comment_close` before relying on `open_for_comment`."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-510k-specialty-panels-2024-2026.csv",
+      "path": "data/fda-510k-specialty-panels-2024-2026.csv",
+      "title": "FDA 510(k) clearances, 2024 to 2026",
+      "description": "One row per review panel",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7039,
+      "hash": "sha256:03a11a721106ec223e2ede58e22de57766467b85ba235d395b89cb7d6139ad6a",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA 510(k)",
+          "path": "https://open.fda.gov/apis/device/510k/"
+        },
+        {
+          "title": "openFDA device classification",
+          "path": "https://open.fda.gov/apis/device/classification/"
+        }
+      ],
+      "asOf": "2026-12-14",
+      "method": "Counted from openFDA's records with a decision in 2024, 2025 or 2026. Review time is the number of calendar days from the date FDA received the submission to its decision.",
+      "limitations": [
+        "A 510(k) clearance is not FDA approval of the device (21 CFR 807.97).",
+        "Review times include days when a submission was on hold.",
+        "`sampled_count` is the number of clearances behind a panel's review times.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-510k-top-50-product-codes-2024-2026.csv",
+      "path": "data/fda-510k-top-50-product-codes-2024-2026.csv",
+      "title": "FDA 510(k) clearances, 2024 to 2026",
+      "description": "The 50 most cleared product codes",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7297,
+      "hash": "sha256:9721388f67e597bc3f223304a4d167d3a52e4389177a1c81d63aeed2fa09a198",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA 510(k)",
+          "path": "https://open.fda.gov/apis/device/510k/"
+        },
+        {
+          "title": "openFDA device classification",
+          "path": "https://open.fda.gov/apis/device/classification/"
+        }
+      ],
+      "asOf": "2026-12-14",
+      "method": "Counted from openFDA's records with a decision in 2024, 2025 or 2026. Review time is the number of calendar days from the date FDA received the submission to its decision.",
+      "limitations": [
+        "A 510(k) clearance is not FDA approval of the device (21 CFR 807.97).",
+        "Review times include days when a submission was on hold.",
+        "`sampled_count` is the number of clearances behind a panel's review times.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-510k-benchmarks-2024-2026.json",
+      "path": "data/fda-510k-benchmarks-2024-2026.json",
+      "title": "FDA 510(k) clearances, 2024 to 2026",
+      "description": "Totals by year, panel, product code and applicant",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 254502,
+      "hash": "sha256:b4080bd2c2e1da2914b0b9a1ad73e92d363a45bf572eee32a856f504b1690d7a",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA 510(k)",
+          "path": "https://open.fda.gov/apis/device/510k/"
+        },
+        {
+          "title": "openFDA device classification",
+          "path": "https://open.fda.gov/apis/device/classification/"
+        }
+      ],
+      "asOf": "2026-12-14",
+      "method": "Counted from openFDA's records with a decision in 2024, 2025 or 2026. Review time is the number of calendar days from the date FDA received the submission to its decision.",
+      "limitations": [
+        "A 510(k) clearance is not FDA approval of the device (21 CFR 807.97).",
+        "Review times include days when a submission was on hold.",
+        "`sampled_count` is the number of clearances behind a panel's review times.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-drug-shortages.csv",
+      "path": "data/fda-drug-shortages.csv",
+      "title": "FDA drug shortages",
+      "description": "One row per drug",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 51594,
+      "hash": "sha256:7ed22b08b7d385c49d807c114e83f14b655072c3bf09e650443046bdc8c446f6",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA drug shortages",
+          "path": "https://open.fda.gov/apis/drug/drugshortages/"
+        }
+      ],
+      "asOf": "2026-12-23",
+      "method": "Grouped by drug from openFDA, which lists each package (NDC) separately. A drug counts as current if any of its packages is.",
+      "limitations": [
+        "FDA updates its list every day. Check it before relying on a drug's status.",
+        "`eligible_503b` only marks drugs with a current shortage. Section 503B sets 11 conditions for compounding (21 U.S.C. 353b), and a shortage does not meet them all, so this is not an FDA decision that a drug may be compounded."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-drug-shortages.json",
+      "path": "data/fda-drug-shortages.json",
+      "title": "FDA drug shortages",
+      "description": "The same drugs with their packages, and totals",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 767955,
+      "hash": "sha256:3c4834ffb8cafe95e17cfceb27f4a6bc2647885159c5d076a601a9d9423c92d2",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA drug shortages",
+          "path": "https://open.fda.gov/apis/drug/drugshortages/"
+        }
+      ],
+      "asOf": "2026-12-23",
+      "method": "Grouped by drug from openFDA, which lists each package (NDC) separately. A drug counts as current if any of its packages is.",
+      "limitations": [
+        "FDA updates its list every day. Check it before relying on a drug's status.",
+        "`eligible_503b` only marks drugs with a current shortage. Section 503B sets 11 conditions for compounding (21 U.S.C. 353b), and a shortage does not meet them all, so this is not an FDA decision that a drug may be compounded."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "fda-form-483-citations.csv",
+      "path": "data/fda-form-483-citations.csv",
+      "title": "FDA Form 483 citations, fiscal years 2023 to 2025",
+      "description": "One row for each rule cited",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 36941,
+      "hash": "sha256:fc6b65bb08ca21f920cc7f34d17f40f76e6ecd60585dd474d733157c3a30f1b3",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "FDA inspection observations, fiscal year 2023",
+          "path": "https://www.fda.gov/media/174101/download?attachment",
+          "version": "22 November 2023"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2024",
+          "path": "https://www.fda.gov/media/185090/download?attachment",
+          "version": "13 January 2025"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2025",
+          "path": "https://www.fda.gov/media/190190/download?attachment",
+          "version": "16 December 2025"
+        }
+      ],
+      "asOf": "2025-12-16",
+      "method": "Added up from FDA's yearly spreadsheets: every citation of 21 CFR Part 211 for drugs and Part 820 for devices. `asOf` is the date of the spreadsheet for fiscal year 2025.",
+      "limitations": [
+        "Citations of other rules, such as Part 803 for devices, are left out. They are 9% of FDA's drug and device citations for these years.",
+        "FDA warns that its spreadsheets leave out Form 483s that were prepared by hand.",
+        "A Form 483 lists what an investigator observed. It is not a final FDA decision that a rule was broken.",
+        "Fiscal years run from 1 October to 30 September. Fiscal year 2026 is not included."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-form-483-citations.json",
+      "path": "data/fda-form-483-citations.json",
+      "title": "FDA Form 483 citations, fiscal years 2023 to 2025",
+      "description": "The same rows, with Form 483 totals by program area",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 118167,
+      "hash": "sha256:6e7a6490e3b83c6a6bdc0fd9ba7dce3a7fcfd0d75027121805bfae21754740a7",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "FDA inspection observations, fiscal year 2023",
+          "path": "https://www.fda.gov/media/174101/download?attachment",
+          "version": "22 November 2023"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2024",
+          "path": "https://www.fda.gov/media/185090/download?attachment",
+          "version": "13 January 2025"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2025",
+          "path": "https://www.fda.gov/media/190190/download?attachment",
+          "version": "16 December 2025"
+        }
+      ],
+      "asOf": "2025-12-16",
+      "method": "Added up from FDA's yearly spreadsheets: every citation of 21 CFR Part 211 for drugs and Part 820 for devices. `asOf` is the date of the spreadsheet for fiscal year 2025.",
+      "limitations": [
+        "Citations of other rules, such as Part 803 for devices, are left out. They are 9% of FDA's drug and device citations for these years.",
+        "FDA warns that its spreadsheets leave out Form 483s that were prepared by hand.",
+        "A Form 483 lists what an investigator observed. It is not a final FDA decision that a rule was broken.",
+        "Fiscal years run from 1 October to 30 September. Fiscal year 2026 is not included."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-warning-letters-2021-2026.csv",
+      "path": "data/fda-warning-letters-2021-2026.csv",
+      "title": "FDA warning letters, 2021 to 2026",
+      "description": "One row per letter",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 690137,
+      "hash": "sha256:52694c1e89b408a03fe22281ca4bed3974ddb02f1f647c74175b0c3f63d82544",
+      "kind": "official records",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "FDA warning letters",
+          "path": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters"
+        }
+      ],
+      "asOf": "2026-11-24",
+      "method": "Taken from FDA's index. The publisher kept letters about drugs, devices, biologics, compounding and clinical research, and assigned the area and topics.",
+      "limitations": [
+        "FDA warns that its later contact with a recipient may have changed the regulatory status of the issues in a letter.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-warning-letters-2021-2026.json",
+      "path": "data/fda-warning-letters-2021-2026.json",
+      "title": "FDA warning letters, 2021 to 2026",
+      "description": "The same letters, with totals",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1095070,
+      "hash": "sha256:bb8bf73491937be95ec9b93bae235005fae892a8e53818a88b6493cab999d9ea",
+      "kind": "official records",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "FDA warning letters",
+          "path": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters"
+        }
+      ],
+      "asOf": "2026-11-24",
+      "method": "Taken from FDA's index. The publisher kept letters about drugs, devices, biologics, compounding and clinical research, and assigned the area and topics.",
+      "limitations": [
+        "FDA warns that its later contact with a recipient may have changed the regulatory status of the issues in a letter.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-503b-outsourcing-facilities.csv",
+      "path": "data/fda-503b-outsourcing-facilities.csv",
+      "title": "FDA registered outsourcing facilities (section 503B)",
+      "description": "One row per facility",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 20075,
+      "hash": "sha256:fed4dd4a01ad61270aeaae51580d9274f3c2b014d9e012e2c28ce23e03e2e4b8",
+      "kind": "official records",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Registered outsourcing facilities",
+          "path": "https://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities"
+        }
+      ],
+      "asOf": "2026-11-29",
+      "method": "Copied from FDA's table, without contact names and phone numbers. `dataQualityNote` in the JSON file lists the values that were corrected.",
+      "limitations": [
+        "FDA updates its table every week. Check it before relying on an entry.",
+        "FDA warns that a Form 483 is not a final agency determination, and that it has not verified `sterile_from_bulk`, which each facility reports about itself."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "fda-503b-outsourcing-facilities.json",
+      "path": "data/fda-503b-outsourcing-facilities.json",
+      "title": "FDA registered outsourcing facilities (section 503B)",
+      "description": "The same facilities, with totals",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 52785,
+      "hash": "sha256:92cbe456f3f8346f15c5736ab548c2206ae1dcb14ca92bebe57573ccdd7843f6",
+      "kind": "official records",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Registered outsourcing facilities",
+          "path": "https://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities"
+        }
+      ],
+      "asOf": "2026-11-29",
+      "method": "Copied from FDA's table, without contact names and phone numbers. `dataQualityNote` in the JSON file lists the values that were corrected.",
+      "limitations": [
+        "FDA updates its table every week. Check it before relying on an entry.",
+        "FDA warns that a Form 483 is not a final agency determination, and that it has not verified `sterile_from_bulk`, which each facility reports about itself."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "openfda-recall-causes-2023-2026.csv",
+      "path": "data/openfda-recall-causes-2023-2026.csv",
+      "title": "FDA recalls by cause, 2023 to 2026",
+      "description": "One row per cause",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2868,
+      "hash": "sha256:95a3cbe81b7987121b6749401af4b4adf2f482a06cab4512073a2f331fb60668",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA drug enforcement reports",
+          "path": "https://open.fda.gov/apis/drug/enforcement/"
+        },
+        {
+          "title": "openFDA device enforcement reports",
+          "path": "https://open.fda.gov/apis/device/enforcement/"
+        }
+      ],
+      "asOf": "2026-11-18",
+      "method": "Counted from openFDA. The 16 causes are the publisher's keyword searches of the reason for each recall.",
+      "limitations": [
+        "FDA warns against using this data to issue alerts to the public or to track the lifecycle of a recall.",
+        "FDA numbers each recalled product separately, so one recall can count several times.",
+        "A record can match several causes, so the causes add up to more than the total.",
+        "The search terms are not in this repository, so the counts by cause cannot be reproduced from it.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "openfda-recall-causes-2023-2026.json",
+      "path": "data/openfda-recall-causes-2023-2026.json",
+      "title": "FDA recalls by cause, 2023 to 2026",
+      "description": "The same causes, with totals by year and class",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 7420,
+      "hash": "sha256:6750338eaad9cb94b09b60d1099376e609c2aeb30df9af7ad3334151fd01a9b6",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA drug enforcement reports",
+          "path": "https://open.fda.gov/apis/drug/enforcement/"
+        },
+        {
+          "title": "openFDA device enforcement reports",
+          "path": "https://open.fda.gov/apis/device/enforcement/"
+        }
+      ],
+      "asOf": "2026-11-18",
+      "method": "Counted from openFDA. The 16 causes are the publisher's keyword searches of the reason for each recall.",
+      "limitations": [
+        "FDA warns against using this data to issue alerts to the public or to track the lifecycle of a recall.",
+        "FDA numbers each recalled product separately, so one recall can count several times.",
+        "A record can match several causes, so the causes add up to more than the total.",
+        "The search terms are not in this repository, so the counts by cause cannot be reproduced from it.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "openfda-top-recalling-firms-2023-2026.csv",
+      "path": "data/openfda-top-recalling-firms-2023-2026.csv",
+      "title": "Firms with the most FDA recalls, 2023 to 2026",
+      "description": "The 200 firms with the most recalls",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 26977,
+      "hash": "sha256:b3f25f7d168ed78f883b2f056194ed0af78bd1669fe3f318eb019cb9c346c26d",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA drug enforcement reports",
+          "path": "https://open.fda.gov/apis/drug/enforcement/"
+        },
+        {
+          "title": "openFDA device enforcement reports",
+          "path": "https://open.fda.gov/apis/device/enforcement/"
+        }
+      ],
+      "asOf": "2026-11-18",
+      "method": "Counted from openFDA by recalling firm.",
+      "limitations": [
+        "FDA warns against using this data to issue alerts to the public or to track the lifecycle of a recall.",
+        "FDA numbers each recalled product separately, so one recall can count several times.",
+        "Two firms' totals include one recall that FDA had not yet classified.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "openfda-top-recalling-firms-2023-2026.json",
+      "path": "data/openfda-top-recalling-firms-2023-2026.json",
+      "title": "Firms with the most FDA recalls, 2023 to 2026",
+      "description": "The same firms",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 63757,
+      "hash": "sha256:72884f3329731a5a7ba14ea6f7e1b7263b3831a0e3e7b527863a3e1fc8b3ca83",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "openFDA drug enforcement reports",
+          "path": "https://open.fda.gov/apis/drug/enforcement/"
+        },
+        {
+          "title": "openFDA device enforcement reports",
+          "path": "https://open.fda.gov/apis/device/enforcement/"
+        }
+      ],
+      "asOf": "2026-11-18",
+      "method": "Counted from openFDA by recalling firm.",
+      "limitations": [
+        "FDA warns against using this data to issue alerts to the public or to track the lifecycle of a recall.",
+        "FDA numbers each recalled product separately, so one recall can count several times.",
+        "Two firms' totals include one recall that FDA had not yet classified.",
+        "The 2026 figures stop at the date in `asOf`."
+      ],
+      "terms": [
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    },
+    {
+      "name": "qmsr-iso13485-crosswalk.csv",
+      "path": "data/qmsr-iso13485-crosswalk.csv",
+      "title": "Former 21 CFR Part 820 compared with the QMSR and ISO 13485",
+      "description": "One row per former section",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 6105,
+      "hash": "sha256:65ac1acbbd383871e42e173a95aa026807fb15b730ecf5e8ab7c1b7dcbdb4f4e",
+      "kind": "publisher's reference",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Quality Management System Regulation final rule",
+          "path": "https://www.federalregister.gov/documents/2024/02/02/2024-01709/medical-devices-quality-system-regulation-amendments",
+          "version": "89 FR 7496, in force since 2 February 2026"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2026",
+          "path": "https://www.fda.gov/media/197403/download?attachment",
+          "version": "17 December 2026"
+        }
+      ],
+      "asOf": "2026-12-17",
+      "method": "Mapped by the publisher. Each citation count adds up every clause that the row names, from FDA's spreadsheet for devices. `asOf` is the date of that spreadsheet.",
+      "limitations": [
+        "A clause named in several rows counts in each of them, so do not add the counts together.",
+        "The QMSR took effect on 2 February 2026, so its citations cover about eight months of fiscal year 2026.",
+        "FDA warns that its spreadsheets leave out Form 483s that were prepared by hand.",
+        "ISO owns the copyright in ISO 13485. These files give its clause numbers, not its text."
+      ],
+      "terms": [
+        {
+          "title": "17 U.S.C. 105",
+          "path": "https://www.copyright.gov/title17/92chap1.html#105",
+          "description": "Copyright does not protect works of the U.S. government."
+        },
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "qmsr-iso13485-crosswalk.json",
+      "path": "data/qmsr-iso13485-crosswalk.json",
+      "title": "Former 21 CFR Part 820 compared with the QMSR and ISO 13485",
+      "description": "The same rows",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 10205,
+      "hash": "sha256:86064d2d97c8cd03c6bb176b9b9196a0998a16444390324b8d688ab072b7d56d",
+      "kind": "publisher's reference",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "Quality Management System Regulation final rule",
+          "path": "https://www.federalregister.gov/documents/2024/02/02/2024-01709/medical-devices-quality-system-regulation-amendments",
+          "version": "89 FR 7496, in force since 2 February 2026"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2026",
+          "path": "https://www.fda.gov/media/197403/download?attachment",
+          "version": "17 December 2026"
+        }
+      ],
+      "asOf": "2026-12-17",
+      "method": "Mapped by the publisher. Each citation count adds up every clause that the row names, from FDA's spreadsheet for devices. `asOf` is the date of that spreadsheet.",
+      "limitations": [
+        "A clause named in several rows counts in each of them, so do not add the counts together.",
+        "The QMSR took effect on 2 February 2026, so its citations cover about eight months of fiscal year 2026.",
+        "FDA warns that its spreadsheets leave out Form 483s that were prepared by hand.",
+        "ISO owns the copyright in ISO 13485. These files give its clause numbers, not its text."
+      ],
+      "terms": [
+        {
+          "title": "17 U.S.C. 105",
+          "path": "https://www.copyright.gov/title17/92chap1.html#105",
+          "description": "Copyright does not protect works of the U.S. government."
+        },
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "eu-mdr-2017-745-annex-viii-rules.csv",
+      "path": "data/eu-mdr-2017-745-annex-viii-rules.csv",
+      "title": "EU MDR device classification rules (Annex VIII)",
+      "description": "One row per rule",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 11719,
+      "hash": "sha256:49fa69d581e511403b3f216b6bb595550923f7766a59b1124bb316a1d87ab90a",
+      "kind": "publisher's reference",
+      "authority": [
+        "European Union",
+        "Medical Device Coordination Group (MDCG)"
+      ],
+      "sources": [
+        {
+          "title": "Regulation (EU) 2017/745, Annex VIII",
+          "path": "https://eur-lex.europa.eu/eli/reg/2017/745/oj"
+        },
+        {
+          "title": "MDCG 2021-24, Guidance on classification of medical devices",
+          "path": "https://health.ec.europa.eu/system/files/2021-10/mdcg_2021-24_en_0.pdf",
+          "version": "Rev.1, April 2026"
+        }
+      ],
+      "asOf": "2026-12-24",
+      "method": "Summaries written by the publisher, and checked against both sources on the date in `asOf`.",
+      "limitations": [
+        "The summaries leave out conditions and exceptions. Use the regulation to classify a device.",
+        "MDCG guidance is not legally binding."
+      ],
+      "terms": [
+        {
+          "title": "EUR-Lex legal notice",
+          "path": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
+          "description": "Legal documents may be reused, commercially or not, unless noted."
+        },
+        {
+          "title": "European Commission legal notice",
+          "path": "https://commission.europa.eu/legal-notice_en",
+          "description": "CC BY 4.0 unless noted: give credit and say what you changed."
+        }
+      ]
+    },
+    {
+      "name": "eu-gmp-annex-11-draft-annex-22-crosswalk.csv",
+      "path": "data/eu-gmp-annex-11-draft-annex-22-crosswalk.csv",
+      "title": "EU GMP Annex 11 and draft Annex 22 compared with FDA rules",
+      "description": "One row per control",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 9212,
+      "hash": "sha256:eb744e406ba6229b1ce60d3ee693252c78c65cce09d6c176d67fec9cd3469f7b",
+      "kind": "publisher's reference",
+      "authority": [
+        "European Commission",
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "EU GMP Annex 11, Computerised Systems",
+          "path": "https://health.ec.europa.eu/system/files/2016-11/annex11_01-2011_en_0.pdf",
+          "version": "January 2011"
+        },
+        {
+          "title": "EU GMP draft Annex 22, Artificial Intelligence",
+          "path": "https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en",
+          "version": "Consultation draft, July 2025"
+        },
+        {
+          "title": "21 CFR Part 11",
+          "path": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11"
+        },
+        {
+          "title": "FDA guidance on computer software assurance",
+          "path": "https://www.fda.gov/media/188844/download",
+          "version": "February 2026"
+        }
+      ],
+      "asOf": "2026-12-24",
+      "method": "Mapped by the publisher, and checked against the sources on the date in `asOf`. The requirements, auditor checks and criticality ratings are the publisher's own wording.",
+      "limitations": [
+        "Annex 22 was still a draft on 24 December 2026, so its rows are not requirements in force.",
+        "A row can go further than the clause it cites. Read the clause before relying on it."
+      ],
+      "terms": [
+        {
+          "title": "European Commission legal notice",
+          "path": "https://commission.europa.eu/legal-notice_en",
+          "description": "CC BY 4.0 unless noted: give credit and say what you changed."
+        },
+        {
+          "title": "17 U.S.C. 105",
+          "path": "https://www.copyright.gov/title17/92chap1.html#105",
+          "description": "Copyright does not protect works of the U.S. government."
+        },
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        }
+      ]
+    },
+    {
+      "name": "gxp-regulatory-clauses.csv",
+      "path": "data/gxp-regulatory-clauses.csv",
+      "title": "GxP regulatory clauses",
+      "description": "One row per clause",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 77618,
+      "hash": "sha256:77c904828c0974797352c7ef903654a5e35a5fc4be996cd60487ee67f1c19be0",
+      "kind": "publisher's reference",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)",
+        "European Commission"
+      ],
+      "sources": [
+        {
+          "title": "21 CFR Part 11",
+          "path": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11"
+        },
+        {
+          "title": "21 CFR Part 211",
+          "path": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211"
+        },
+        {
+          "title": "EU GMP Annex 1, Manufacture of Sterile Medicinal Products",
+          "path": "https://health.ec.europa.eu/system/files/2022-08/20220825_gmp-an1_en_0.pdf",
+          "version": "August 2022"
+        },
+        {
+          "title": "EU GMP Annex 11, Computerised Systems",
+          "path": "https://health.ec.europa.eu/system/files/2016-11/annex11_01-2011_en_0.pdf",
+          "version": "January 2011"
+        },
+        {
+          "title": "Quality Management System Regulation final rule",
+          "path": "https://www.federalregister.gov/documents/2024/02/02/2024-01709/medical-devices-quality-system-regulation-amendments",
+          "version": "89 FR 7496, in force since 2 February 2026"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2023",
+          "path": "https://www.fda.gov/media/174101/download?attachment",
+          "version": "22 November 2023"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2024",
+          "path": "https://www.fda.gov/media/185090/download?attachment",
+          "version": "13 January 2025"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2025",
+          "path": "https://www.fda.gov/media/190190/download?attachment",
+          "version": "16 December 2025"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2026",
+          "path": "https://www.fda.gov/media/197403/download?attachment",
+          "version": "17 December 2026"
+        }
+      ],
+      "asOf": "2026-12-24",
+      "method": "Summaries written by the publisher. `primarySourceUrl` links each one to its source, and the citation counts come from FDA's yearly spreadsheets.",
+      "limitations": [
+        "The summaries are not legal text. Read the source before relying on one.",
+        "FDA warns that its spreadsheets leave out Form 483s that were prepared by hand."
+      ],
+      "terms": [
+        {
+          "title": "17 U.S.C. 105",
+          "path": "https://www.copyright.gov/title17/92chap1.html#105",
+          "description": "Copyright does not protect works of the U.S. government."
+        },
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        },
+        {
+          "title": "European Commission legal notice",
+          "path": "https://commission.europa.eu/legal-notice_en",
+          "description": "CC BY 4.0 unless noted: give credit and say what you changed."
+        }
+      ]
+    },
+    {
+      "name": "gxp-regulatory-clauses.json",
+      "path": "data/gxp-regulatory-clauses.json",
+      "title": "GxP regulatory clauses",
+      "description": "The same clauses",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 111922,
+      "hash": "sha256:2f19ba7cae85be1ab441710659acbe9376e31109c3bfecf141f57e5bf6b5620f",
+      "kind": "publisher's reference",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)",
+        "European Commission"
+      ],
+      "sources": [
+        {
+          "title": "21 CFR Part 11",
+          "path": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11"
+        },
+        {
+          "title": "21 CFR Part 211",
+          "path": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211"
+        },
+        {
+          "title": "EU GMP Annex 1, Manufacture of Sterile Medicinal Products",
+          "path": "https://health.ec.europa.eu/system/files/2022-08/20220825_gmp-an1_en_0.pdf",
+          "version": "August 2022"
+        },
+        {
+          "title": "EU GMP Annex 11, Computerised Systems",
+          "path": "https://health.ec.europa.eu/system/files/2016-11/annex11_01-2011_en_0.pdf",
+          "version": "January 2011"
+        },
+        {
+          "title": "Quality Management System Regulation final rule",
+          "path": "https://www.federalregister.gov/documents/2024/02/02/2024-01709/medical-devices-quality-system-regulation-amendments",
+          "version": "89 FR 7496, in force since 2 February 2026"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2023",
+          "path": "https://www.fda.gov/media/174101/download?attachment",
+          "version": "22 November 2023"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2024",
+          "path": "https://www.fda.gov/media/185090/download?attachment",
+          "version": "13 January 2025"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2025",
+          "path": "https://www.fda.gov/media/190190/download?attachment",
+          "version": "16 December 2025"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2026",
+          "path": "https://www.fda.gov/media/197403/download?attachment",
+          "version": "17 December 2026"
+        }
+      ],
+      "asOf": "2026-12-24",
+      "method": "Summaries written by the publisher. `primarySourceUrl` links each one to its source, and the citation counts come from FDA's yearly spreadsheets.",
+      "limitations": [
+        "The summaries are not legal text. Read the source before relying on one.",
+        "FDA warns that its spreadsheets leave out Form 483s that were prepared by hand."
+      ],
+      "terms": [
+        {
+          "title": "17 U.S.C. 105",
+          "path": "https://www.copyright.gov/title17/92chap1.html#105",
+          "description": "Copyright does not protect works of the U.S. government."
+        },
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        },
+        {
+          "title": "European Commission legal notice",
+          "path": "https://commission.europa.eu/legal-notice_en",
+          "description": "CC BY 4.0 unless noted: give credit and say what you changed."
+        }
+      ]
+    },
+    {
+      "name": "gxp-regulatory-glossary.csv",
+      "path": "data/gxp-regulatory-glossary.csv",
+      "title": "GxP glossary",
+      "description": "One row per term",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 47495,
+      "hash": "sha256:49edd34a5004707aa1baf050539ad9dbed3725ffc9c5dc3a6d044087fc85af81",
+      "kind": "publisher's reference",
+      "authority": [
+        "Seal (Opvia Ltd.)"
+      ],
+      "sources": [
+        {
+          "title": "Title 21 of the Code of Federal Regulations",
+          "path": "https://www.ecfr.gov/current/title-21"
+        },
+        {
+          "title": "EudraLex Volume 4, Good Manufacturing Practice guidelines",
+          "path": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en"
+        }
+      ],
+      "asOf": "2026-12-24",
+      "method": "Definitions written by the publisher. `regulatoryBasis` names the regulation, guidance or standard behind each one, which can be other than the two main sources listed here.",
+      "limitations": [
+        "The definitions are not legal text. Read the source before relying on one."
+      ],
+      "terms": [
+        {
+          "title": "17 U.S.C. 105",
+          "path": "https://www.copyright.gov/title17/92chap1.html#105",
+          "description": "Copyright does not protect works of the U.S. government."
+        },
+        {
+          "title": "European Commission legal notice",
+          "path": "https://commission.europa.eu/legal-notice_en",
+          "description": "CC BY 4.0 unless noted: give credit and say what you changed."
+        }
+      ]
+    },
+    {
+      "name": "gxp-regulatory-glossary.json",
+      "path": "data/gxp-regulatory-glossary.json",
+      "title": "GxP glossary",
+      "description": "The same terms",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 69336,
+      "hash": "sha256:e9bc3f9e8344b67f66264c2021b424490584c480e2d0c5181bedfc83f6896380",
+      "kind": "publisher's reference",
+      "authority": [
+        "Seal (Opvia Ltd.)"
+      ],
+      "sources": [
+        {
+          "title": "Title 21 of the Code of Federal Regulations",
+          "path": "https://www.ecfr.gov/current/title-21"
+        },
+        {
+          "title": "EudraLex Volume 4, Good Manufacturing Practice guidelines",
+          "path": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en"
+        }
+      ],
+      "asOf": "2026-12-24",
+      "method": "Definitions written by the publisher. `regulatoryBasis` names the regulation, guidance or standard behind each one, which can be other than the two main sources listed here.",
+      "limitations": [
+        "The definitions are not legal text. Read the source before relying on one."
+      ],
+      "terms": [
+        {
+          "title": "17 U.S.C. 105",
+          "path": "https://www.copyright.gov/title17/92chap1.html#105",
+          "description": "Copyright does not protect works of the U.S. government."
+        },
+        {
+          "title": "European Commission legal notice",
+          "path": "https://commission.europa.eu/legal-notice_en",
+          "description": "CC BY 4.0 unless noted: give credit and say what you changed."
+        }
+      ]
+    },
+    {
+      "name": "2026-fda-gxp-enforcement-summary.json",
+      "path": "data/2026-fda-gxp-enforcement-summary.json",
+      "title": "FDA GxP enforcement summary",
+      "description": "Totals and rankings",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 9507,
+      "hash": "sha256:9ea93f9417e6f78ae8d2ee8e4510cd59a8cff41e891d07931ff89ae9b3de7140",
+      "kind": "derived summary",
+      "authority": [
+        "U.S. Food and Drug Administration (FDA)"
+      ],
+      "sources": [
+        {
+          "title": "FDA inspection observations, fiscal year 2023",
+          "path": "https://www.fda.gov/media/174101/download?attachment",
+          "version": "22 November 2023"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2025",
+          "path": "https://www.fda.gov/media/190190/download?attachment",
+          "version": "16 December 2025"
+        },
+        {
+          "title": "FDA inspection observations, fiscal year 2026",
+          "path": "https://www.fda.gov/media/197403/download?attachment",
+          "version": "17 December 2026"
+        },
+        {
+          "title": "FDA warning letters",
+          "path": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters"
+        },
+        {
+          "title": "openFDA drug enforcement reports",
+          "path": "https://open.fda.gov/apis/drug/enforcement/"
+        },
+        {
+          "title": "openFDA device enforcement reports",
+          "path": "https://open.fda.gov/apis/device/enforcement/"
+        },
+        {
+          "title": "Registered outsourcing facilities",
+          "path": "https://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities"
+        }
+      ],
+      "asOf": "2026-11-24",
+      "method": "Headline totals from the same sources as the Form 483, warning letter, recall and outsourcing facility files.",
+      "limitations": [
+        "`asOf` is the date of the warning letters. The recall and facility totals are as of other days in November 2026, and the QMSR citations are for fiscal year 2026, which ended on 30 September.",
+        "FDA warns that its spreadsheets leave out Form 483s that were prepared by hand.",
+        "The recall and warning letter files explain the limits of those figures."
+      ],
+      "terms": [
+        {
+          "title": "FDA website policies",
+          "path": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "description": "In the public domain unless noted. Crediting FDA is appreciated but not required."
+        },
+        {
+          "title": "openFDA licence",
+          "path": "https://open.fda.gov/license/",
+          "description": "In the public domain under CC0 1.0 unless noted. Do not imply that FDA endorses your work."
+        }
+      ]
+    }
+  ]
+}

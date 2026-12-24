@@ -1,11 +1,11 @@
 {
   "source": "U.S. FDA Premarket Approval (PMA) Database via openFDA",
   "sourceUrl": "https://open.fda.gov/apis/device/pma/",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-14",
   "window": "2024 to 2026",
-  "totalHistoricalRecords": 57592,
-  "total2024To2026": 6518,
-  "originalPmas2024To2026": 111,
+  "totalHistoricalRecords": 57721,
+  "total2024To2026": 6647,
+  "originalPmas2024To2026": 113,
   "overallMedianReviewDays": 29,
   "originalMedianReviewDays": 303,
   "supplementTracks": [
@@ -15,7 +15,7 @@
       "label": "Original Class III PMA",
       "statutoryClock": "180 statutory FDA days (median ~300+ calendar days)",
       "useCase": "Full premarket approval for novel high-risk Class III medical devices with clinical trials and pre-approval QMSR inspection.",
-      "count2024To2026": 111,
+      "count2024To2026": 113,
       "medianReviewDays": 303
     },
     {
@@ -24,17 +24,17 @@
       "label": "30-Day Notice (Manufacturing Changes)",
       "statutoryClock": "30 days (may convert to 135-day supplement if inadequate)",
       "useCase": "Manufacturing procedure or process changes affecting safety or effectiveness under 21 CFR 814.39(f).",
-      "count2024To2026": 4089,
+      "count2024To2026": 4166,
       "medianReviewDays": 27
     },
     {
       "slug": "180-day-supplement",
-      "rawTerm": "Normal 180 Day Track",
+      "rawTerm": "Normal 180 Day Track; Normal 180 Day Track No User Fee",
       "label": "180-Day PMA Supplement",
       "statutoryClock": "180 FDA review days",
       "useCase": "Significant design, component, material, software or sterilization changes requiring preclinical or limited clinical data.",
-      "count2024To2026": 1022,
-      "medianReviewDays": 180
+      "count2024To2026": 1046,
+      "medianReviewDays": 157
     },
     {
       "slug": "real-time-supplement",
@@ -42,7 +42,7 @@
       "label": "Real-Time PMA Supplement",
       "statutoryClock": "90 FDA review days",
       "useCase": "Minor design, software or labeling updates reviewed interactively with FDA CDRH within one working day after pre-review.",
-      "count2024To2026": 775,
+      "count2024To2026": 793,
       "medianReviewDays": 88
     },
     {
@@ -51,8 +51,8 @@
       "label": "135-Day Review (Converted 30-Day Notice)",
       "statutoryClock": "135 FDA review days",
       "useCase": "Manufacturing change initially filed as a 30-Day Notice that FDA converted to a 135-day supplement for additional validation data.",
-      "count2024To2026": 232,
-      "medianReviewDays": 177
+      "count2024To2026": 238,
+      "medianReviewDays": 169
     },
     {
       "slug": "special-cbe-supplement",
@@ -60,7 +60,7 @@
       "label": "Special PMA Supplement (Changes Being Effected)",
       "statutoryClock": "Immediate upon FDA receipt (post-implementation review)",
       "useCase": "Labeling or quality control changes that strictly enhance device safety under 21 CFR 814.39(d).",
-      "count2024To2026": 207,
+      "count2024To2026": 208,
       "medianReviewDays": 28
     },
     {
@@ -69,38 +69,38 @@
       "label": "Panel-Track PMA Supplement",
       "statutoryClock": "180 to 320 FDA review days (may include Advisory Panel)",
       "useCase": "Significant new clinical indications or major design changes requiring substantial new clinical trial data.",
-      "count2024To2026": 82,
-      "medianReviewDays": 230
+      "count2024To2026": 83,
+      "medianReviewDays": 233
     }
   ],
   "topApplicants": [
     {
       "name": "Medtronic, Inc.",
-      "count": 705
+      "count": 715
     },
     {
       "name": "ABBOTT MEDICAL",
-      "count": 629
+      "count": 648
     },
     {
       "name": "Boston Scientific Corp",
-      "count": 238
+      "count": 243
+    },
+    {
+      "name": "Medtronic Neuromodulation",
+      "count": 231
     },
     {
       "name": "Medtronic Cardiac Rhythm Disease Management",
       "count": 228
     },
     {
-      "name": "Medtronic Neuromodulation",
-      "count": 227
-    },
-    {
       "name": "Boston Scientific Corporation",
-      "count": 193
+      "count": 194
     },
     {
       "name": "Edwards Lifesciences, LLC",
-      "count": 181
+      "count": 189
     },
     {
       "name": "Biotronik, Inc.",
@@ -120,7 +120,7 @@
     },
     {
       "name": "Merz North America, Inc.",
-      "count": 84
+      "count": 88
     },
     {
       "name": "DiaSorin, Inc.",
@@ -128,15 +128,19 @@
     },
     {
       "name": "Biosense Webster, Inc.",
-      "count": 67
+      "count": 76
+    },
+    {
+      "name": "Alcon Laboratories, Inc.",
+      "count": 70
     },
     {
       "name": "Depuy, Inc.",
-      "count": 64
+      "count": 65
     },
     {
       "name": "CooperVision, Inc.",
-      "count": 62
+      "count": 64
     },
     {
       "name": "Biotronik AG",
@@ -148,7 +152,7 @@
     },
     {
       "name": "Johnson & Johnson Surgical Vision, Inc.",
-      "count": 50
+      "count": 52
     },
     {
       "name": "Cordis US Corporation",
@@ -156,7 +160,7 @@
     },
     {
       "name": "Medtronic Vascular",
-      "count": 47
+      "count": 48
     },
     {
       "name": "Abbott Molecular, Inc.",
@@ -164,15 +168,11 @@
     },
     {
       "name": "Allergan",
-      "count": 44
-    },
-    {
-      "name": "ETHICON, Inc.",
-      "count": 43
+      "count": 45
     },
     {
       "name": "Bausch & Lomb, Inc.",
-      "count": 41
+      "count": 43
     }
   ],
   "explorerUrl": "https://seal.run/tools/fda-pma-explorer",
