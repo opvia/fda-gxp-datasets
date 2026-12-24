@@ -55,6 +55,8 @@ You can rebuild the 510(k), PMA, drug shortage and MAUDE files from FDA's public
 
 `python3 scripts/validate_datasets.py` (Python 3.10 or later, no packages) checks every file in `data/` against a schema, and the figures in this section and the next against the files. `16` cells break a rule but stay as they are, mostly because FDA publishes them so; `KNOWN` in that script gives the reasons.
 
+[`datapackage.json`](datapackage.json) gives every file's source, date, method, reuse terms, known limitations and checksum, and says which files are official records and which are summaries or reference text by Seal. After changing a file in `data/`, run `python3 scripts/provenance.py` and commit the result.
+
 ---
 
 ## Headline Benchmarks (December 2026 Snapshot)

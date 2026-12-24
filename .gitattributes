@@ -1,0 +1,2 @@
+# Keep the data files byte for byte, so that the checksums in datapackage.json match on every system.
+data/* -text
