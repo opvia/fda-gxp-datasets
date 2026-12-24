@@ -550,6 +550,16 @@ class Validation:
 
     # Files against each other. A rule that needs a faulty file waits until that file is fixed.
 
+    def compute(self, function: Callable, *arguments: Any) -> Any:
+        """What a function in the schema gives, or a Flaw if it met something unexpected, such as a blank."""
+        self.data.used.clear()
+        try:
+            return function(self.data, *arguments)
+        except Unavailable:
+            raise
+        except Exception as error:
+            raise Flaw(f"cannot be checked: {error}") from error
+
     def check_rows(self, name: str, table: Table) -> None:
         if name in self.data.faulty:
             return
@@ -574,11 +584,9 @@ class Validation:
         with suppress(Unavailable):
             for row in self.data[name]:
                 try:
-                    yield row, function(self.data, row)
-                except Unavailable:
-                    raise
-                except Exception as error:  # a value that the rule did not expect, such as a blank
-                    self.report_cell(name, row, column, f"cannot be checked: {error}")
+                    yield row, self.compute(function, row)
+                except Flaw as flaw:
+                    self.report_cell(name, row, column, flaw)
 
     def check_copies(self, name: str, document: Document) -> None:
         for path, shape in document.shape.items():
@@ -629,13 +637,10 @@ class Validation:
         for path, recompute in document.equal.items():
             with suppress(Unavailable):
                 for where, value, items in places(self.data[name], path):
-                    self.data.used.clear()
                     try:
-                        expected = recompute(self.data, *items)
-                    except Unavailable:
-                        raise
-                    except Exception as error:  # a value that the rule did not expect, such as a blank
-                        self.report(name, where, f"cannot be checked: {error}")
+                        expected = self.compute(recompute, *items)
+                    except Flaw as flaw:
+                        self.report(name, where, flaw)
                         continue
                     sources = " and ".join([file for file in self.data.used if file != name] or [name])
                     for leaf, found, wanted in differences(where, value, expected):
@@ -651,18 +656,11 @@ class Validation:
             claims = list(re.finditer(pattern.replace("{}", f"({FIGURE})"), readme))
             if not claims:
                 self.report("README.md", "", f"has no text matching {pattern!r}; update or remove that claim")
-            checked += [claim.span() for claim in claims]
-            with suppress(Unavailable):
-                self.data.used.clear()
-                expected = recompute(self.data)
-                expected = expected if isinstance(expected, tuple) else (expected,)
-                sources = " and ".join(self.data.used)
-                for claim in claims:
-                    for said, value in zip(claim.groups(), expected, strict=True):
-                        wanted = value if isinstance(value, str) else f"{value:,}"
-                        if said not in (None, wanted):
-                            message = f"says {said} in {claim.group()!r}, but {sources} gives {wanted}"
-                            self.report("README.md", line(claim.start()), message)
+            for claim in claims:
+                checked.append(claim.span())
+                with suppress(Unavailable):
+                    for message in self.wrong_figures(claim, recompute):
+                        self.report("README.md", line(claim.start()), message)
         for file in re.finditer(r"\bdata/([\w./-]*\w)", readme):
             if file.group(1) not in self.files:
                 self.report("README.md", line(file.start()), f"links to {file.group()}, which does not exist")
@@ -672,6 +670,17 @@ class Validation:
         for figure in re.finditer(FIGURE, readme):
             if start <= figure.start() < end and not any(a <= figure.start() < b for a, b in checked):
                 self.report("README.md", line(figure.start()), f"nothing checks the figure {figure.group()}")
+
+    def wrong_figures(self, claim: re.Match, recompute: Callable) -> Iterator[str]:
+        try:
+            expected = self.compute(recompute)
+        except Flaw as flaw:
+            yield f"{claim.group()!r} {flaw}"
+            return
+        for said, value in zip(claim.groups(), expected if isinstance(expected, tuple) else (expected,), strict=True):
+            wanted = value if isinstance(value, str) else f"{value:,}"
+            if said not in (None, wanted):
+                yield f"says {said} in {claim.group()!r}, but {' and '.join(self.data.used)} gives {wanted}"
 
 
 def places(value: Any, path: str, where: str = "", items: tuple = ()) -> Iterator[tuple[str, Any, tuple]]:

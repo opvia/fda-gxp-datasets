@@ -68,7 +68,11 @@ SMALL = Schema(
             },
         ),
     },
-    claims={r"{} letters": lambda d: len(d["letters.csv"]), r"{} areas": lambda d: len(d["areas.csv"])},
+    claims={
+        r"{} letters": lambda d: len(d["letters.csv"]),
+        r"{} areas": lambda d: len(d["areas.csv"]),
+        r"{} citations for Acme": lambda d: find(d["letters.csv"], firm="Acme, Inc.")["citations"],
+    },
     claims_between=("## Data", "## Use"),
     not_claims=r"\b20\d\d\b",
     known={("letters.csv", "c-3", "firm"): "N/A"},
@@ -97,7 +101,7 @@ Devices,1
     "README.md": """\
 # Letters
 ## Data
-[3 letters](data/letters.csv) in 2 areas, 2026
+[3 letters](data/letters.csv) in 2 areas, 2026, with 12 citations for Acme
 ## Use
 """,
 }
@@ -210,6 +214,11 @@ class SmallDataset(unittest.TestCase):
             ("2026-03-25", "", "row 2, column reply: cannot be checked: "
              "'>=' not supported between instances of 'NoneType' and 'datetime.date'"),
         ])
+        self.rejects("letters.csv", [
+            ('"Acme, Inc."', "Acme", "areas.json: busiest[0].citations: cannot be checked: "
+             "Acme, Inc. is in 0 rows instead of one", "README.md: line 3: '12 citations for Acme' cannot be checked: "
+             "Acme, Inc. is in 0 rows instead of one"),
+        ])
         self.rejects("areas.json", [
             ('"total": 3', '"total": 4', "total: is 4, but letters.csv gives 3"),
             ('"citations": 5', '"citations": 6', "busiest[1].citations: is 6, but letters.csv gives 5"),
@@ -255,6 +264,8 @@ class SmallDataset(unittest.TestCase):
         self.rejects("README.md", [
             ("3 letters", "4 letters", "line 3: says 4 in '4 letters', but letters.csv gives 3"),
             ("2026", "2026, 9 sites", "line 3: nothing checks the figure 9"),
+            ("12 citations", "1,200 citations",
+             "line 3: says 1,200 in '1,200 citations for Acme', but letters.csv gives 12"),
             ("2 areas", "areas", "has no text matching '{} areas'; update or remove that claim"),
             ("## Use", "## Usage", "lacks the headings '## Data' and '## Use'"),
             ("data/letters.csv", "data/letter.csv", "line 3: links to data/letter.csv, which does not exist"),
