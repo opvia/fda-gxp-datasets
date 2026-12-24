@@ -53,7 +53,7 @@ Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA insp
 
 You can rebuild the 510(k), PMA, drug shortage and MAUDE files from FDA's public API with `python3 scripts/refresh_openfda.py 510k pma shortages maude`.
 
-`python3 scripts/validate_datasets.py` (Python 3.10 or later, no packages) checks every file in `data/` against a schema, and the figures in this section and the next against the files. `19` cells break a rule but stay as they are, mostly because FDA publishes them so; `KNOWN` in that script gives the reasons.
+`python3 scripts/validate_datasets.py` (Python 3.10 or later, no packages) checks every file in `data/` against a schema, and the figures in this section and the next against the files. `18` cells break a rule but stay as they are, mostly because FDA publishes them so; `KNOWN` in that script gives the reasons.
 
 ---
 
@@ -65,7 +65,7 @@ You can rebuild the 510(k), PMA, drug shortage and MAUDE files from FDA's public
 
 - **FDA 510(k) Review Times (2024–2026):** `9,485` clearances with an overall median of **`128` days** (`56d` Clinical Toxicology to `239d` Pathology, across `19` panels); #1 cleared product code is **`QIH`** (Automated Radiological Image Processing Software — `250` clearances, `21 CFR 892.2050`, median `139d`). Medians cover every clearance, and De Novo grants are excluded.
 - **Active US FDA Drug Shortages:** **`70` drugs in shortage** (`1,112` package listings), of which **`53` (`75.7%`) are injectable**. `eligible_503b` means the drug is on FDA's current shortage list, which is one of the Section 503B conditions for compounding it; it is not an FDA decision.
-- **Active FDA GxP Guidances:** **`1,851` official life-sciences guidances** (`1,524` Final, `327` Draft, `5` currently open for federal docket comments)
+- **Active FDA GxP Guidances:** **`1,851` official life-sciences guidances** (`1,524` Final, `327` Draft, `4` open for federal docket comments on 2 December 2026)
 - **Drug Form 483s:** +40% from FY2023 (510) to FY2025 (713); **Biologics Form 483s:** +144% (45 to 110); **FY2026 QMSR:** ISO 13485 Clause 7.1 (Risk management) ranked #1 with `132` citations
 
 ---

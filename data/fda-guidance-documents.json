@@ -5,7 +5,7 @@
   "total": 1851,
   "finalCount": 1524,
   "draftCount": 327,
-  "openCommentCount": 5,
+  "openCommentCount": 4,
   "byCenter": {
     "CDER": 1116,
     "CBER": 755,
@@ -482,7 +482,7 @@
         "CDER"
       ],
       "status": "Draft",
-      "openForComment": true,
+      "openForComment": false,
       "commentClose": "2026-12-01",
       "docket": "FDA-2026-D-8693",
       "topics": [

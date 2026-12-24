@@ -103,6 +103,11 @@ def day(text: str) -> date:
     return date.fromisoformat(text)
 
 
+def in_words(text: str) -> str:
+    """2 December 2026 for 2026-12-02."""
+    return "{0.day} {0:%B %Y}".format(day(text))
+
+
 def years(rows: list[dict], column: str) -> tuple[str, str]:
     """The first and the last year in a column of dates."""
     days = [r[column] for r in rows]
@@ -1049,9 +1054,11 @@ FILES[GUIDANCE] = Table(
             like("the link of an FDA PDF", r"https://www\.fda\.gov/media/\d+/download", optional=True), "pdfUrl",
         ),
     },
+    equal={
+        "open_for_comment": lambda d, r:
+            r["comment_close"] is not None and r["comment_close"] >= day(d[GUIDANCE_JSON]["lastUpdated"]),
+    },
     rules={
-        "open_for_comment although comments closed on {comment_close}":
-            lambda d, r: not r["open_for_comment"] or r["comment_close"] >= day(d[GUIDANCE_JSON]["lastUpdated"]),
         **not_after_update("issued", GUIDANCE_JSON),
         "title does not fit {fda_url}": lambda d, r: fits_link(r["title"], r["fda_url"]),
     },
@@ -1535,10 +1542,11 @@ CLAIMS = {
     r"{} product codes, {} of them in the {} panels summarized":
         lambda d: (d[CLASSES]["totalProductCodes"], total(d[CLASS_PANELS], "total_codes"), len(d[CLASS_PANELS])),
     r"{} active guidances": lambda d: len(d[GUIDANCE]),
-    r"`{}` official life-sciences guidances\*\* \(`{}` Final, `{}` Draft, `{}` currently open": lambda d: (
-        len(d[GUIDANCE]), count(d[GUIDANCE], status="Final"), count(d[GUIDANCE], status="Draft"),
-        count(d[GUIDANCE], open_for_comment=True),
-    ),
+    r"`{}` official life-sciences guidances\*\* \(`{}` Final, `{}` Draft, `{}` open for .* comments on (\d+ \w+ \d+)\)":
+        lambda d: (
+            len(d[GUIDANCE]), count(d[GUIDANCE], status="Final"), count(d[GUIDANCE], status="Draft"),
+            count(d[GUIDANCE], open_for_comment=True), in_words(d[GUIDANCE_JSON]["lastUpdated"]),
+        ),
     r"Review Times \((\d+)–(\d+)\)": lambda d: tuple(d[CLEARED]["window"].split(" to ")),
     r"{} clearances, summarized for {} panels & the top {} product codes":
         lambda d: (d[CLEARED]["total2024To2026"], len(d[K_PANELS]), len(d[K_CODES])),
@@ -1578,7 +1586,7 @@ CLAIMS = {
     r"{} (?:active sites|facilities on (\d+ \w+ \d+)\. Of these, {} list a location) across {} US states":
         lambda d: (
             len(d[FACILITIES]),
-            "{0.day} {0:%B %Y}".format(day(d[FACILITIES_JSON]["downloaded"])),
+            in_words(d[FACILITIES_JSON]["downloaded"]),
             sum(r["state_code"] is not None for r in d[FACILITIES]), d[FACILITIES_JSON]["statesCount"],
         ),
     r"Device Recalls \((\d+)–(\d+)\)":
@@ -1626,10 +1634,6 @@ KNOWN = {
         "toll-free-number-labeling-and-related-requirements-over-counter-and-prescription-drugs-marketed":
             '"Toll-Free Number Labeling and Related Requirements for Over-the-Counter and Prescription Drugs '
             'Marketed With Approved Applications"',
-    }),
-    # Comments closed the day before the file was updated. FDA's page does not settle which of the two is wrong.
-    **known(GUIDANCE, "open_for_comment", GUIDANCE_PAGE, {
-        "pharmacokinetics-patients-impaired-hepatic-function-study-design-data-analysis-and-impact-dosing": "true",
     }),
     # The letter is dated 22 October 2024. FDA's index and link say 22 November, after FDA had posted it.
     **known(WARNINGS, "issued", WARNING_PAGE, {
