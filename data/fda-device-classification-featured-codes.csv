@@ -78,4 +78,4 @@
 "LKK","Pump, Infusion, Implanted, Programmable","Unknown","3","","PMA (Premarket Approval)","false","true","false","0","https://seal.run/tools/fda-device-classification/code/lkk"
 "MRM","Defibrillator, Implantable, Dual-Chamber","Unknown","3","","PMA (Premarket Approval)","false","true","true","0","https://seal.run/tools/fda-device-classification/code/mrm"
 "OUG","Medical Device Data System","General Hospital","1","880.6310","510(k) Exempt","false","false","false","1","https://seal.run/tools/fda-device-classification/code/oug"
-"QMT","Prep Kit  Vaccine Injection","General Hospital","2","880.5570","HDE (Humanitarian Device Exemption)","false","false","false","0","https://seal.run/tools/fda-device-classification/code/qmt"
+"QMT","Prep Kit – Vaccine Injection","General Hospital","2","880.5570","Enforcement Discretion","false","false","false","0","https://seal.run/tools/fda-device-classification/code/qmt"

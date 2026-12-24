@@ -5,14 +5,14 @@
   "totalLetters": 467,
   "approvedCount": 312,
   "unapprovedCount": 155,
-  "blaCount": 108,
+  "blaCount": 123,
   "ndaCount": 343,
-  "otherAppCount": 16,
+  "otherAppCount": 1,
   "anyFacilityOrCmcCount": 346,
   "facilityOrCmcOnlyCount": 233,
-  "blaFacilityCount": 75,
-  "blaCmcCount": 70,
-  "blaClinicalCount": 25,
+  "blaFacilityCount": 78,
+  "blaCmcCount": 82,
+  "blaClinicalCount": 34,
   "byYear": [
     {
       "year": "2016",
@@ -31,13 +31,13 @@
     },
     {
       "year": "2019",
-      "count": 38,
-      "facilityOrCmc": 29
+      "count": 37,
+      "facilityOrCmc": 28
     },
     {
       "year": "2020",
-      "count": 35,
-      "facilityOrCmc": 28
+      "count": 36,
+      "facilityOrCmc": 29
     },
     {
       "year": "2021",
@@ -84,7 +84,7 @@
       ],
       "count": 231,
       "sharePct": 49,
-      "blaCount": 70,
+      "blaCount": 82,
       "ndaCount": 149,
       "approvedCount": 153,
       "unapprovedCount": 78,
@@ -100,7 +100,7 @@
           "count": 5
         },
         {
-          "name": "Dr. Reddy’s Laboratories Limited",
+          "name": "Dr. Reddy’s Laboratories",
           "slug": "dr-reddys-laboratories-limited",
           "count": 4
         },
@@ -175,7 +175,7 @@
           "dt": "2026-09-09",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -192,7 +192,7 @@
           "dt": "2026-08-18",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -209,7 +209,7 @@
           "dt": "2026-08-18",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -225,7 +225,7 @@
           "dt": "2026-08-07",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -242,7 +242,7 @@
           "dt": "2026-07-02",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety"
@@ -258,7 +258,7 @@
           "dt": "2026-06-29",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -275,7 +275,7 @@
           "dt": "2026-06-26",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -307,7 +307,7 @@
           "dt": "2026-06-04",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -325,7 +325,7 @@
           "dt": "2026-05-29",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -341,7 +341,7 @@
           "dt": "2026-04-23",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -358,7 +358,7 @@
           "dt": "2026-04-22",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -374,7 +374,7 @@
           "dt": "2026-04-10",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -393,7 +393,7 @@
           "dt": "2026-02-27",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -409,7 +409,7 @@
           "dt": "2026-02-27",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -425,7 +425,7 @@
           "dt": "2026-02-26",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -438,12 +438,12 @@
         {
           "id": "bl-125745-2026-01-09",
           "a": "BL 125745",
-          "at": "Other",
+          "at": "BLA",
           "c": "Pierre Fabre Pharmaceuticals Inc.",
           "dt": "2026-01-09",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety"
@@ -459,7 +459,7 @@
           "dt": "2025-12-22",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "rems-risk-management"
@@ -497,13 +497,13 @@
       ],
       "count": 228,
       "sharePct": 49,
-      "blaCount": 75,
+      "blaCount": 78,
       "ndaCount": 150,
       "approvedCount": 146,
       "unapprovedCount": 82,
       "topCompanies": [
         {
-          "name": "Dr. Reddy’s Laboratories Limited",
+          "name": "Dr. Reddy’s Laboratories",
           "slug": "dr-reddys-laboratories-limited",
           "count": 11
         },
@@ -553,7 +553,7 @@
           "count": 4
         },
         {
-          "name": "Teva Pharmaceuticals USA",
+          "name": "Teva Pharmaceuticals",
           "slug": "teva-pharmaceuticals-usa",
           "count": 4
         },
@@ -572,7 +572,7 @@
           "dt": "2026-09-09",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -589,7 +589,7 @@
           "dt": "2026-08-18",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -606,7 +606,7 @@
           "dt": "2026-08-18",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -622,7 +622,7 @@
           "dt": "2026-08-07",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -635,11 +635,11 @@
           "id": "nda-216586-2026-07-09",
           "a": "NDA 216586",
           "at": "NDA",
-          "c": "Elevar Therapeutics, Inc.",
+          "c": "Elevar Therapeutics Inc.",
           "dt": "2026-07-09",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -654,7 +654,7 @@
           "dt": "2026-06-29",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -671,7 +671,7 @@
           "dt": "2026-06-29",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -686,7 +686,7 @@
           "dt": "2026-06-26",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -718,7 +718,7 @@
           "dt": "2026-06-23",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -733,7 +733,7 @@
           "dt": "2026-06-20",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -748,7 +748,7 @@
           "dt": "2026-06-17",
           "y": "2026",
           "s": "Approved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -763,7 +763,7 @@
           "dt": "2026-06-10",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -778,7 +778,7 @@
           "dt": "2026-06-04",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -796,7 +796,7 @@
           "dt": "2026-05-29",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -812,7 +812,7 @@
           "dt": "2026-05-15",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -827,7 +827,7 @@
           "dt": "2026-04-23",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -844,7 +844,7 @@
           "dt": "2026-04-22",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -860,7 +860,7 @@
           "dt": "2026-04-13",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -875,7 +875,7 @@
           "dt": "2026-04-10",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -901,7 +901,7 @@
       ],
       "count": 166,
       "sharePct": 36,
-      "blaCount": 25,
+      "blaCount": 34,
       "ndaCount": 132,
       "approvedCount": 111,
       "unapprovedCount": 55,
@@ -937,7 +937,7 @@
           "count": 2
         },
         {
-          "name": "AFT Pharmaceuticals Ltd",
+          "name": "AFT Pharmaceuticals",
           "slug": "aft-pharmaceuticals-ltd",
           "count": 2
         },
@@ -971,12 +971,12 @@
         {
           "id": "bl-125842-2026-11-20",
           "a": "BL 125842",
-          "at": "Other",
+          "at": "BLA",
           "c": "Capricor, Inc.",
           "dt": "2026-11-20",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology"
@@ -992,7 +992,7 @@
           "dt": "2026-11-13",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety"
           ],
@@ -1038,7 +1038,7 @@
           "dt": "2026-07-02",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety"
@@ -1054,7 +1054,7 @@
           "dt": "2026-06-15",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology",
@@ -1072,7 +1072,7 @@
           "dt": "2026-06-04",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -1085,12 +1085,12 @@
         {
           "id": "bl-125827-2026-04-10",
           "a": "BL 125827",
-          "at": "Other",
+          "at": "BLA",
           "c": "Replimune, Inc.",
           "dt": "2026-04-10",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety"
           ],
@@ -1105,7 +1105,7 @@
           "dt": "2026-04-10",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -1124,7 +1124,7 @@
           "dt": "2026-02-26",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -1142,7 +1142,7 @@
           "dt": "2026-02-13",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety"
           ],
@@ -1152,12 +1152,12 @@
         {
           "id": "bl-125840-2026-02-07",
           "a": "BL 125840",
-          "at": "Other",
+          "at": "BLA",
           "c": "REGENXBIO, Inc.",
           "dt": "2026-02-07",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety"
           ],
@@ -1172,7 +1172,7 @@
           "dt": "2026-01-30",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "device-human-factors",
@@ -1189,7 +1189,7 @@
           "dt": "2026-01-28",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety"
           ],
@@ -1199,12 +1199,12 @@
         {
           "id": "bl-125745-2026-01-09",
           "a": "BL 125745",
-          "at": "Other",
+          "at": "BLA",
           "c": "Pierre Fabre Pharmaceuticals Inc.",
           "dt": "2026-01-09",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety"
@@ -1220,12 +1220,12 @@
           "dt": "2025-12-30",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety"
           ],
           "f": "CRL_BLA761320_20251230.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Outlook Therapeutics, Inc. for BLA 761320 citing clinical efficacy safety."
+          "ex": ""
         },
         {
           "id": "nda-219624-2025-12-23",
@@ -1235,13 +1235,13 @@
           "dt": "2025-12-23",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "rems-risk-management"
           ],
           "f": "CRL_NDA219624_20251223.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Genzyme Corporation for NDA 219624 citing clinical efficacy safety, rems risk management."
+          "ex": ""
         },
         {
           "id": "bla-761458-2025-12-16",
@@ -1251,7 +1251,7 @@
           "dt": "2025-12-16",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety"
           ],
@@ -1266,7 +1266,7 @@
           "dt": "2025-12-12",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety"
           ],
@@ -1281,7 +1281,7 @@
           "dt": "2025-11-04",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology"
@@ -1304,7 +1304,7 @@
       ],
       "count": 62,
       "sharePct": 13,
-      "blaCount": 1,
+      "blaCount": 2,
       "ndaCount": 60,
       "approvedCount": 39,
       "unapprovedCount": 23,
@@ -1335,7 +1335,7 @@
           "count": 2
         },
         {
-          "name": "AFT Pharmaceuticals Ltd",
+          "name": "AFT Pharmaceuticals",
           "slug": "aft-pharmaceuticals-ltd",
           "count": 2
         },
@@ -1350,7 +1350,7 @@
           "count": 2
         },
         {
-          "name": "Teva Pharmaceuticals USA",
+          "name": "Teva Pharmaceuticals",
           "slug": "teva-pharmaceuticals-usa",
           "count": 2
         },
@@ -1374,12 +1374,12 @@
         {
           "id": "bl-125842-2026-11-20",
           "a": "BL 125842",
-          "at": "Other",
+          "at": "BLA",
           "c": "Capricor, Inc.",
           "dt": "2026-11-20",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology"
@@ -1395,7 +1395,7 @@
           "dt": "2026-06-15",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology",
@@ -1413,7 +1413,7 @@
           "dt": "2026-04-23",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -1430,7 +1430,7 @@
           "dt": "2026-02-27",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -1446,7 +1446,7 @@
           "dt": "2026-02-27",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -1462,7 +1462,7 @@
           "dt": "2025-11-04",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology"
@@ -1510,7 +1510,7 @@
           "dt": "2025-09-22",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "nonclinical-toxicology"
           ],
@@ -1525,7 +1525,7 @@
           "dt": "2025-08-27",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology",
@@ -1542,7 +1542,7 @@
           "dt": "2025-08-18",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology"
@@ -1558,7 +1558,7 @@
           "dt": "2025-06-02",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety",
@@ -1576,7 +1576,7 @@
           "dt": "2025-04-25",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -1592,7 +1592,7 @@
           "dt": "2025-01-17",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -1608,7 +1608,7 @@
           "dt": "2024-12-11",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "nonclinical-toxicology"
           ],
@@ -1623,7 +1623,7 @@
           "dt": "2024-11-27",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology"
@@ -1670,7 +1670,7 @@
           "dt": "2024-05-24",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -1712,7 +1712,7 @@
       ],
       "count": 45,
       "sharePct": 10,
-      "blaCount": 5,
+      "blaCount": 6,
       "ndaCount": 39,
       "approvedCount": 34,
       "unapprovedCount": 11,
@@ -1787,7 +1787,7 @@
           "dt": "2026-07-21",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "device-human-factors"
           ],
@@ -1802,7 +1802,7 @@
           "dt": "2026-06-15",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology",
@@ -1820,7 +1820,7 @@
           "dt": "2026-01-30",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "device-human-factors",
@@ -1837,7 +1837,7 @@
           "dt": "2025-06-02",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety",
@@ -1905,7 +1905,7 @@
           "dt": "2024-05-24",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -1924,7 +1924,7 @@
           "dt": "2024-03-08",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -1961,7 +1961,7 @@
           "dt": "2024-01-12",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "device-human-factors"
@@ -2130,13 +2130,13 @@
       ],
       "count": 40,
       "sharePct": 9,
-      "blaCount": 26,
+      "blaCount": 28,
       "ndaCount": 12,
       "approvedCount": 26,
       "unapprovedCount": 14,
       "topCompanies": [
         {
-          "name": "Dr. Reddy’s Laboratories Limited",
+          "name": "Dr. Reddy’s Laboratories",
           "slug": "dr-reddys-laboratories-limited",
           "count": 2
         },
@@ -2191,7 +2191,7 @@
           "count": 1
         },
         {
-          "name": "AFT Pharmaceuticals Ltd",
+          "name": "AFT Pharmaceuticals",
           "slug": "aft-pharmaceuticals-ltd",
           "count": 1
         }
@@ -2205,7 +2205,7 @@
           "dt": "2026-09-09",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2222,7 +2222,7 @@
           "dt": "2026-08-18",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2239,7 +2239,7 @@
           "dt": "2026-08-07",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2256,7 +2256,7 @@
           "dt": "2026-06-29",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2273,7 +2273,7 @@
           "dt": "2026-04-10",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2292,7 +2292,7 @@
           "dt": "2025-12-09",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections",
             "microbiology-sterility"
@@ -2304,7 +2304,7 @@
           "id": "bla-761376-2025-10-16",
           "a": "BLA 761376",
           "at": "BLA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories SA",
           "dt": "2025-10-16",
           "y": "2025",
           "s": "Unapproved",
@@ -2321,11 +2321,11 @@
           "id": "bla-761393-2025-03-11",
           "a": "BLA 761393",
           "at": "BLA",
-          "c": "SEIKAGAKU Corporation",
+          "c": "Seikagaku Corporation",
           "dt": "2025-03-11",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "microbiology-sterility"
@@ -2372,7 +2372,7 @@
           "id": "bla-761338-2024-09-30",
           "a": "BLA 761338",
           "at": "BLA",
-          "c": "CELLTRION, Inc.",
+          "c": "Celltrion Inc.",
           "dt": "2024-09-30",
           "y": "2024",
           "s": "Approved",
@@ -2388,7 +2388,7 @@
           "id": "bla-761376-2024-04-19",
           "a": "BLA 761376",
           "at": "BLA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories SA",
           "dt": "2024-04-19",
           "y": "2024",
           "s": "Unapproved",
@@ -2404,12 +2404,12 @@
         {
           "id": "bl-125807-2024-04-16",
           "a": "BL 125807",
-          "at": "Other",
+          "at": "BLA",
           "c": "Abeona Therapeutics, Inc.",
           "dt": "2024-04-16",
           "y": "2024",
           "s": "Approved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "microbiology-sterility"
@@ -2425,7 +2425,7 @@
           "dt": "2024-04-12",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2442,7 +2442,7 @@
           "dt": "2024-03-08",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2497,7 +2497,7 @@
           "dt": "2023-09-29",
           "y": "2023",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2632,7 +2632,7 @@
           "dt": "2026-06-04",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2650,7 +2650,7 @@
           "dt": "2026-04-10",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2669,7 +2669,7 @@
           "dt": "2026-02-26",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2687,7 +2687,7 @@
           "dt": "2026-01-30",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "device-human-factors",
@@ -2704,7 +2704,7 @@
           "dt": "2025-08-27",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology",
@@ -2721,7 +2721,7 @@
           "dt": "2025-07-28",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections",
             "clinical-pharmacology-be"
@@ -2754,7 +2754,7 @@
           "dt": "2024-03-08",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -2775,7 +2775,7 @@
           "dt": "2024-02-26",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety",
@@ -2888,7 +2888,7 @@
             "clinical-pharmacology-be"
           ],
           "f": "214581_2022_Orig1s000OtherActionLtrs.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Novitium Pharma LLC for NDA 214581 citing clinical pharmacology be."
+          "ex": ""
         },
         {
           "id": "nda-213260-2020-10-16",
@@ -3010,7 +3010,7 @@
           "count": 2
         },
         {
-          "name": "Teva Pharmaceuticals USA",
+          "name": "Teva Pharmaceuticals",
           "slug": "teva-pharmaceuticals-usa",
           "count": 2
         },
@@ -3030,7 +3030,7 @@
           "count": 1
         },
         {
-          "name": "Dr. Reddy’s Laboratories Limited",
+          "name": "Dr. Reddy’s Laboratories",
           "slug": "dr-reddys-laboratories-limited",
           "count": 1
         },
@@ -3069,7 +3069,7 @@
           "dt": "2026-06-15",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "nonclinical-toxicology",
@@ -3083,11 +3083,11 @@
           "id": "bla-761471-2025-12-30",
           "a": "BLA 761471",
           "at": "BLA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories, Inc.",
           "dt": "2025-12-30",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections",
             "rems-risk-management"
@@ -3103,13 +3103,13 @@
           "dt": "2025-12-23",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "rems-risk-management"
           ],
           "f": "CRL_NDA219624_20251223.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Genzyme Corporation for NDA 219624 citing clinical efficacy safety, rems risk management."
+          "ex": ""
         },
         {
           "id": "nda-220184-2025-12-22",
@@ -3119,7 +3119,7 @@
           "dt": "2025-12-22",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "rems-risk-management"
@@ -3131,7 +3131,7 @@
           "id": "bla-761385-2025-07-30",
           "a": "BLA 761385",
           "at": "BLA",
-          "c": "Teva Pharmaceuticals USA",
+          "c": "Teva Pharmaceuticals, Inc.",
           "dt": "2025-07-30",
           "y": "2025",
           "s": "Unapproved",
@@ -3168,7 +3168,7 @@
           "dt": "2024-12-19",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections",
             "clinical-efficacy-safety",
@@ -3202,7 +3202,7 @@
           "dt": "2024-08-08",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "clinical-efficacy-safety",
             "rems-risk-management"
@@ -3223,7 +3223,7 @@
             "rems-risk-management"
           ],
           "f": "216482_2024_Orig1s000OtherActionLtrs.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Liqmeds Worldwide Limited for NDA 216482 citing rems risk management."
+          "ex": ""
         },
         {
           "id": "nda-210136-2021-12-15",
@@ -3286,7 +3286,7 @@
             "rems-risk-management"
           ],
           "f": "210136_2024_Orig1s000OtherActionLtrs.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Braeburn Pharmaceuticals Inc. for NDA 210136 citing rems risk management."
+          "ex": ""
         },
         {
           "id": "nda-210136-2018-01-19",
@@ -3365,7 +3365,7 @@
   "topCompanies": [
     {
       "slug": "dr-reddys-laboratories-limited",
-      "name": "Dr. Reddy’s Laboratories Limited",
+      "name": "Dr. Reddy’s Laboratories",
       "totalCrls": 12,
       "blaCount": 3,
       "ndaCount": 9,
@@ -3384,11 +3384,11 @@
           "id": "bla-761471-2025-12-30",
           "a": "BLA 761471",
           "at": "BLA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories, Inc.",
           "dt": "2025-12-30",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections",
             "rems-risk-management"
@@ -3400,7 +3400,7 @@
           "id": "bla-761376-2025-10-16",
           "a": "BLA 761376",
           "at": "BLA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories SA",
           "dt": "2025-10-16",
           "y": "2025",
           "s": "Unapproved",
@@ -3417,7 +3417,7 @@
           "id": "bla-761376-2024-04-19",
           "a": "BLA 761376",
           "at": "BLA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories SA",
           "dt": "2024-04-19",
           "y": "2024",
           "s": "Unapproved",
@@ -3494,7 +3494,7 @@
           "id": "nda-210852-2019-05-03",
           "a": "NDA 210852",
           "at": "NDA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories, Inc",
           "dt": "2019-05-03",
           "y": "2019",
           "s": "Approved",
@@ -3509,7 +3509,7 @@
           "id": "nda-210852-2018-07-24",
           "a": "NDA 210852",
           "at": "NDA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories, Inc",
           "dt": "2018-07-24",
           "y": "2018",
           "s": "Approved",
@@ -3524,7 +3524,7 @@
           "id": "nda-206966-2016-08-30",
           "a": "NDA 206966",
           "at": "NDA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories, SA",
           "dt": "2016-08-30",
           "y": "2016",
           "s": "Approved",
@@ -3539,7 +3539,7 @@
           "id": "nda-206927-2016-05-04",
           "a": "NDA 206927/Original 1",
           "at": "NDA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories, Limited",
           "dt": "2016-05-04",
           "y": "2016",
           "s": "Approved",
@@ -3555,7 +3555,7 @@
           "id": "nda-206927-2014-12-17",
           "a": "NDA 206927/Original 1",
           "at": "NDA",
-          "c": "Dr. Reddy’s Laboratories Limited",
+          "c": "Dr. Reddy’s Laboratories, Limited",
           "dt": "2014-12-17",
           "y": "2014",
           "s": "Approved",
@@ -3621,7 +3621,7 @@
           "dt": "2024-05-10",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc"
           ],
@@ -3652,7 +3652,7 @@
           "dt": "2024-03-07",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc"
           ],
@@ -3679,7 +3679,7 @@
           "id": "nda-215000-2021-04-30",
           "a": "NDA 215000",
           "at": "NDA",
-          "c": "Accord Healthcare Inc.",
+          "c": "Accord Healthcare, Inc.",
           "dt": "2021-04-30",
           "y": "2021",
           "s": "Approved",
@@ -3714,7 +3714,7 @@
           "dt": "2025-11-26",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -3730,7 +3730,7 @@
           "dt": "2025-11-24",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -3773,7 +3773,7 @@
           "id": "bla-761299-2023-06-28",
           "a": "BLA 761299",
           "at": "BLA",
-          "c": "Alvotech USA Inc.",
+          "c": "Alvotech USA, Inc.",
           "dt": "2023-06-28",
           "y": "2023",
           "s": "Approved",
@@ -3788,7 +3788,7 @@
           "id": "bla-761299-2022-12-20",
           "a": "BLA 761299",
           "at": "BLA",
-          "c": "Alvotech USA Inc.",
+          "c": "Alvotech USA, Inc.",
           "dt": "2022-12-20",
           "y": "2022",
           "s": "Approved",
@@ -3825,7 +3825,7 @@
           "dt": "2025-03-26",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -3851,7 +3851,7 @@
           "id": "bla-761338-2024-09-30",
           "a": "BLA 761338",
           "at": "BLA",
-          "c": "CELLTRION, Inc.",
+          "c": "Celltrion Inc.",
           "dt": "2024-09-30",
           "y": "2024",
           "s": "Approved",
@@ -3871,7 +3871,7 @@
           "dt": "2024-06-27",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -3916,7 +3916,7 @@
     },
     {
       "slug": "teva-pharmaceuticals-usa",
-      "name": "Teva Pharmaceuticals USA",
+      "name": "Teva Pharmaceuticals",
       "totalCrls": 6,
       "blaCount": 1,
       "ndaCount": 5,
@@ -3937,7 +3937,7 @@
           "id": "bla-761385-2025-07-30",
           "a": "BLA 761385",
           "at": "BLA",
-          "c": "Teva Pharmaceuticals USA",
+          "c": "Teva Pharmaceuticals, Inc.",
           "dt": "2025-07-30",
           "y": "2025",
           "s": "Unapproved",
@@ -3953,7 +3953,7 @@
           "id": "nda-210063-2017-10-26",
           "a": "NDA 210063",
           "at": "NDA",
-          "c": "Teva Pharmaceuticals USA",
+          "c": "Teva Pharmaceuticals USA, Inc.",
           "dt": "2017-10-26",
           "y": "2017",
           "s": "Approved",
@@ -3971,7 +3971,7 @@
           "id": "nda-208574-2017-06-02",
           "a": "NDA 208574",
           "at": "NDA",
-          "c": "Teva Pharmaceuticals USA",
+          "c": "Teva Pharmaceuticals USA Inc.",
           "dt": "2017-06-02",
           "y": "2017",
           "s": "Approved",
@@ -4018,7 +4018,7 @@
           "id": "nda-208082-2016-05-27",
           "a": "NDA 208082",
           "at": "NDA",
-          "c": "Teva Pharmaceuticals USA",
+          "c": "Teva Pharmaceuticals, Inc.",
           "dt": "2016-05-27",
           "y": "2016",
           "s": "Approved",
@@ -4073,7 +4073,7 @@
           "dt": "2026-02-27",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -4089,7 +4089,7 @@
           "dt": "2026-02-27",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -4105,7 +4105,7 @@
           "dt": "2025-04-25",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -4121,7 +4121,7 @@
           "dt": "2024-12-11",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "nonclinical-toxicology"
           ],
@@ -4164,11 +4164,11 @@
           "id": "bla-761147-2025-08-05",
           "a": "BLA 761147",
           "at": "BLA",
-          "c": "Accord BioPharma Inc.",
+          "c": "Accord BioPharma, Inc.",
           "dt": "2025-08-05",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -4183,7 +4183,7 @@
           "dt": "2025-06-26",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -4215,7 +4215,7 @@
           "dt": "2024-10-29",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -4356,7 +4356,7 @@
           "dt": "2026-06-23",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -4455,7 +4455,7 @@
           "dt": "2025-01-17",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "nonclinical-toxicology"
@@ -4521,7 +4521,7 @@
           "ct": "Division of Hematology Products",
           "d": [],
           "f": "209191_2018_Orig1s000OtherActionLtrs.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Hospira, Inc. for NDA 209191 citing application review deficiencies."
+          "ex": ""
         }
       ]
     },
@@ -4549,7 +4549,7 @@
           "dt": "2025-07-30",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -4581,7 +4581,7 @@
           "dt": "2024-03-22",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety"
@@ -4597,7 +4597,7 @@
           "dt": "2024-03-22",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety"
@@ -4616,7 +4616,7 @@
           "ct": "Division of Ophthalmology",
           "d": [],
           "f": "761355_2024_Orig1s000OtherActionLtrs.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Regeneron Pharmaceuticals, Inc. for BLA 761355 citing application review deficiencies."
+          "ex": ""
         }
       ]
     },
@@ -4695,7 +4695,7 @@
           "ct": "Center for Drug Evaluation and Research",
           "d": [],
           "f": "761215Orig2s000OtherActionLtrs.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Eli Lilly and Company for BLA 761215/Original 2 citing application review deficiencies."
+          "ex": ""
         },
         {
           "id": "bla-761215-2021-12-17-2",
@@ -4708,7 +4708,7 @@
           "ct": "Center for Drug Evaluation and Research",
           "d": [],
           "f": "Pages from 761215Orig2s000.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Eli Lilly and Company for BLA 761215/Original 2 citing application review deficiencies."
+          "ex": ""
         }
       ]
     },
@@ -4737,7 +4737,7 @@
           "dt": "2026-02-27",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -4748,7 +4748,7 @@
           "id": "nda-201110-2016-11-23",
           "a": "NDA 201110",
           "at": "NDA",
-          "c": "Ferring Pharmaceuticals Inc.",
+          "c": "Ferring Pharmaceuticals, Inc.",
           "dt": "2016-11-23",
           "y": "2016",
           "s": "Approved",
@@ -5080,7 +5080,7 @@
           "dt": "2025-06-25",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -5096,7 +5096,7 @@
           "dt": "2024-10-25",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -5160,7 +5160,7 @@
           "dt": "2026-08-18",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -5176,7 +5176,7 @@
           "dt": "2026-06-04",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -5194,7 +5194,7 @@
           "dt": "2025-10-07",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -5211,7 +5211,7 @@
           "dt": "2024-07-25",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -5224,7 +5224,7 @@
     },
     {
       "slug": "aft-pharmaceuticals-ltd",
-      "name": "AFT Pharmaceuticals Ltd",
+      "name": "AFT Pharmaceuticals",
       "totalCrls": 4,
       "blaCount": 0,
       "ndaCount": 4,
@@ -5261,7 +5261,7 @@
           "id": "nda-215320-2022-06-30",
           "a": "NDA 215320",
           "at": "NDA",
-          "c": "AFT Pharmaceuticals Ltd",
+          "c": "AFT Pharmaceuticals Ltd.",
           "dt": "2022-06-30",
           "y": "2022",
           "s": "Approved",
@@ -5276,7 +5276,7 @@
           "id": "nda-209471-2020-11-06",
           "a": "NDA 209471",
           "at": "NDA",
-          "c": "AFT Pharmaceuticals Ltd",
+          "c": "AFT Pharmaceuticals, Inc.",
           "dt": "2020-11-06",
           "y": "2020",
           "s": "Approved",
@@ -5291,7 +5291,7 @@
           "id": "nda-209471-2017-12-22",
           "a": "NDA 209471",
           "at": "NDA",
-          "c": "AFT Pharmaceuticals Ltd",
+          "c": "AFT Pharmaceuticals, Ltd.",
           "dt": "2017-12-22",
           "y": "2017",
           "s": "Approved",
@@ -5332,7 +5332,7 @@
           "dt": "2024-12-23",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc"
           ],
@@ -5359,11 +5359,11 @@
           "id": "nda-218258-2024-01-23",
           "a": "NDA 218258",
           "at": "NDA",
-          "c": "Hikma Pharmaceuticals USA Inc.",
+          "c": "Hikma Pharmaceuticals USA, Inc.",
           "dt": "2024-01-23",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections",
@@ -5831,7 +5831,7 @@
           "dt": "2025-12-09",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections",
             "microbiology-sterility"
@@ -5847,7 +5847,7 @@
           "dt": "2024-12-05",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -6022,7 +6022,7 @@
           "dt": "2026-04-22",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "facility-inspections"
@@ -6081,14 +6081,14 @@
           "id": "nda-217225-2024-11-15",
           "a": "NDA 217225/S-001",
           "at": "NDA",
-          "c": "Astellas Pharma US, Inc.",
+          "c": "Astellas Pharma US, Inc",
           "dt": "2024-11-15",
           "y": "2024",
           "s": "Approved",
           "ct": "Division of Ophthalmology",
           "d": [],
           "f": "217225-s001_OtherActionLtrs.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Astellas Pharma US, Inc. for NDA 217225/S-001 citing application review deficiencies."
+          "ex": ""
         },
         {
           "id": "bla-761365-2024-01-04",
@@ -6203,8 +6203,8 @@
       },
       "letters": [
         {
-          "id": "nda-218224-2024-03-29",
-          "a": "NDA 218224",
+          "id": "nda-218524-2024-03-29",
+          "a": "NDA 218524",
           "at": "NDA",
           "c": "Baxter Healthcare Corporation",
           "dt": "2024-03-29",
@@ -6271,16 +6271,16 @@
           "dt": "2026-07-09",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [],
           "f": "CRL_BLA761308_20260709_Redacted.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Jiangsu Hengrui Pharmaceuticals Co., Ltd. for BLA 761308 citing application review deficiencies."
+          "ex": ""
         },
         {
           "id": "bla-761308-2025-03-20",
           "a": "BLA 761308",
           "at": "BLA",
-          "c": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+          "c": "Jiangsu Hengrui Pharmaceuticals Co., Ltd",
           "dt": "2025-03-20",
           "y": "2025",
           "s": "Unapproved",
@@ -6299,7 +6299,7 @@
           "dt": "2024-05-16",
           "y": "2024",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections",
             "clinical-efficacy-safety"
@@ -6342,7 +6342,7 @@
           "id": "nda-206610-2015-02-27",
           "a": "NDA 206610",
           "at": "NDA",
-          "c": "Mylan Pharmaceuticals Inc.",
+          "c": "Mylan Pharmaceuticals, Inc.",
           "dt": "2015-02-27",
           "y": "2015",
           "s": "Approved",
@@ -6365,7 +6365,7 @@
           "ct": "Division of Antiviral Products",
           "d": [],
           "f": "204311_2024_Orig1s000OtherActionLtrs.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Mylan Pharmaceuticals Inc. for NDA 204311 citing application review deficiencies."
+          "ex": ""
         }
       ]
     },
@@ -6389,7 +6389,7 @@
           "id": "nda-214324-2021-10-15",
           "a": "NDA 214324",
           "at": "NDA",
-          "c": "United Therapeutics Corporation",
+          "c": "United Therapeutics Corp.",
           "dt": "2021-10-15",
           "y": "2021",
           "s": "Approved",
@@ -6424,7 +6424,7 @@
           "dt": "2016-10-07",
           "y": "2016",
           "s": "Approved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety"
@@ -6480,7 +6480,7 @@
           "id": "bla-125522-2015-08-27",
           "a": "BLA 125522",
           "at": "BLA",
-          "c": "Amgen Inc.",
+          "c": "Amgen, Inc.",
           "dt": "2015-08-27",
           "y": "2015",
           "s": "Approved",
@@ -6510,11 +6510,11 @@
           "id": "nda-216586-2026-07-09",
           "a": "NDA 216586",
           "at": "NDA",
-          "c": "Elevar Therapeutics, Inc.",
+          "c": "Elevar Therapeutics Inc.",
           "dt": "2026-07-09",
           "y": "2026",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "facility-inspections"
           ],
@@ -6529,10 +6529,10 @@
           "dt": "2025-03-20",
           "y": "2025",
           "s": "Unapproved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [],
           "f": "CRL_NDA216586_20250320.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Elevar Therapeutics, Inc. for NDA 216586 citing application review deficiencies."
+          "ex": ""
         },
         {
           "id": "nda-216586-2024-05-16",
@@ -6545,7 +6545,7 @@
           "ct": "Center for Drug Evaluation and Research",
           "d": [],
           "f": "CRL_NDA216586_20240516.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Elevar Therapeutics, Inc. for NDA 216586 citing application review deficiencies."
+          "ex": ""
         }
       ]
     },
@@ -6573,7 +6573,7 @@
           "ct": "Division of Transplant and Ophthalmology Products",
           "d": [],
           "f": "202408_2019_Orig1s000OtherActionLtrs.pdf",
-          "ex": "Official US FDA Complete Response Letter issued to Fera Pharmaceuticals, LLC for NDA 202408 citing application review deficiencies."
+          "ex": ""
         },
         {
           "id": "nda-202408-2016-06-24",
@@ -6647,7 +6647,7 @@
           "dt": "2016-05-06",
           "y": "2016",
           "s": "Approved",
-          "ct": "CDER / CBER",
+          "ct": "",
           "d": [
             "product-quality-cmc",
             "clinical-efficacy-safety",
@@ -6670,7 +6670,7 @@
       "dt": "2026-11-13",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "clinical-efficacy-safety"
       ],
@@ -6701,7 +6701,7 @@
       "dt": "2026-09-09",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -6718,7 +6718,7 @@
       "dt": "2026-08-18",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -6735,7 +6735,7 @@
       "dt": "2026-08-18",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -6751,7 +6751,7 @@
       "dt": "2026-08-07",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -6768,20 +6768,20 @@
       "dt": "2026-07-09",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [],
       "f": "CRL_BLA761308_20260709_Redacted.pdf",
-      "ex": "Official US FDA Complete Response Letter issued to Jiangsu Hengrui Pharmaceuticals Co., Ltd. for BLA 761308 citing application review deficiencies."
+      "ex": ""
     },
     {
       "id": "nda-216586-2026-07-09",
       "a": "NDA 216586",
       "at": "NDA",
-      "c": "Elevar Therapeutics, Inc.",
+      "c": "Elevar Therapeutics Inc.",
       "dt": "2026-07-09",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -6796,7 +6796,7 @@
       "dt": "2026-07-02",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "clinical-efficacy-safety"
@@ -6812,7 +6812,7 @@
       "dt": "2026-06-29",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -6829,7 +6829,7 @@
       "dt": "2026-06-29",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -6844,7 +6844,7 @@
       "dt": "2026-06-26",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -6876,7 +6876,7 @@
       "dt": "2026-06-23",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -6891,7 +6891,7 @@
       "dt": "2026-06-20",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -6906,7 +6906,7 @@
       "dt": "2026-06-17",
       "y": "2026",
       "s": "Approved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -6921,7 +6921,7 @@
       "dt": "2026-06-10",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -6936,7 +6936,7 @@
       "dt": "2026-06-04",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -6954,7 +6954,7 @@
       "dt": "2026-05-29",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -6970,7 +6970,7 @@
       "dt": "2026-05-15",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -6985,7 +6985,7 @@
       "dt": "2026-04-23",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7002,7 +7002,7 @@
       "dt": "2026-04-22",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -7018,7 +7018,7 @@
       "dt": "2026-04-13",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7033,7 +7033,7 @@
       "dt": "2026-04-10",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7067,7 +7067,7 @@
       "dt": "2026-02-27",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7082,7 +7082,7 @@
       "dt": "2026-02-27",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "nonclinical-toxicology"
@@ -7098,7 +7098,7 @@
       "dt": "2026-02-27",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "nonclinical-toxicology"
@@ -7114,7 +7114,7 @@
       "dt": "2026-02-26",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7127,12 +7127,12 @@
     {
       "id": "bl-125745-2026-01-09",
       "a": "BL 125745",
-      "at": "Other",
+      "at": "BLA",
       "c": "Pierre Fabre Pharmaceuticals Inc.",
       "dt": "2026-01-09",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "clinical-efficacy-safety"
@@ -7148,22 +7148,22 @@
       "dt": "2025-12-30",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "clinical-efficacy-safety"
       ],
       "f": "CRL_BLA761320_20251230.pdf",
-      "ex": "Official US FDA Complete Response Letter issued to Outlook Therapeutics, Inc. for BLA 761320 citing clinical efficacy safety."
+      "ex": ""
     },
     {
       "id": "bla-761471-2025-12-30",
       "a": "BLA 761471",
       "at": "BLA",
-      "c": "Dr. Reddy’s Laboratories Limited",
+      "c": "Dr. Reddy’s Laboratories, Inc.",
       "dt": "2025-12-30",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections",
         "rems-risk-management"
@@ -7179,7 +7179,7 @@
       "dt": "2025-12-22",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "rems-risk-management"
@@ -7210,7 +7210,7 @@
       "dt": "2025-12-16",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "clinical-efficacy-safety"
       ],
@@ -7225,7 +7225,7 @@
       "dt": "2025-12-12",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "clinical-efficacy-safety"
       ],
@@ -7240,7 +7240,7 @@
       "dt": "2025-12-09",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections",
         "microbiology-sterility"
@@ -7256,7 +7256,7 @@
       "dt": "2025-11-26",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -7272,7 +7272,7 @@
       "dt": "2025-11-24",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7318,10 +7318,10 @@
       "dt": "2025-10-23",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [],
       "f": "CRL_BLA761440_20251023.pdf",
-      "ex": "Official US FDA Complete Response Letter issued to GlaxoSmithKline LLC for BLA 761440/Original 2 citing application review deficiencies."
+      "ex": ""
     },
     {
       "id": "nda-219846-2025-10-23",
@@ -7359,7 +7359,7 @@
       "id": "bla-761376-2025-10-16",
       "a": "BLA 761376",
       "at": "BLA",
-      "c": "Dr. Reddy’s Laboratories Limited",
+      "c": "Dr. Reddy’s Laboratories SA",
       "dt": "2025-10-16",
       "y": "2025",
       "s": "Unapproved",
@@ -7380,7 +7380,7 @@
       "dt": "2025-10-10",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "clinical-efficacy-safety"
       ],
@@ -7395,7 +7395,7 @@
       "dt": "2025-10-07",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7412,7 +7412,7 @@
       "dt": "2025-09-30",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7427,7 +7427,7 @@
       "dt": "2025-09-22",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -7443,10 +7443,10 @@
       "dt": "2025-08-27",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [],
       "f": "CRL_BLA761320_20250827.pdf",
-      "ex": "Official US FDA Complete Response Letter issued to Outlook Therapeutics, Inc. for BLA 761320 citing application review deficiencies."
+      "ex": ""
     },
     {
       "id": "nda-217711-2025-08-27",
@@ -7456,7 +7456,7 @@
       "dt": "2025-08-27",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections",
         "clinical-efficacy-safety"
@@ -7484,11 +7484,11 @@
       "id": "bla-761147-2025-08-05",
       "a": "BLA 761147",
       "at": "BLA",
-      "c": "Accord BioPharma Inc.",
+      "c": "Accord BioPharma, Inc.",
       "dt": "2025-08-05",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7503,7 +7503,7 @@
       "dt": "2025-07-30",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7514,7 +7514,7 @@
       "id": "bla-761385-2025-07-30",
       "a": "BLA 761385",
       "at": "BLA",
-      "c": "Teva Pharmaceuticals USA",
+      "c": "Teva Pharmaceuticals, Inc.",
       "dt": "2025-07-30",
       "y": "2025",
       "s": "Unapproved",
@@ -7534,7 +7534,7 @@
       "dt": "2025-07-30",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections",
         "clinical-efficacy-safety"
@@ -7550,7 +7550,7 @@
       "dt": "2025-07-28",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections",
         "clinical-pharmacology-be"
@@ -7561,12 +7561,12 @@
     {
       "id": "bl-125827-2025-07-21",
       "a": "BL 125827",
-      "at": "Other",
+      "at": "BLA",
       "c": "Replimune, Inc.",
       "dt": "2025-07-21",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "clinical-efficacy-safety"
@@ -7577,12 +7577,12 @@
     {
       "id": "bl-125842-2025-07-09",
       "a": "BL 125842",
-      "at": "Other",
+      "at": "BLA",
       "c": "Capricor, Inc.",
       "dt": "2025-07-09",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "clinical-efficacy-safety"
@@ -7593,12 +7593,12 @@
     {
       "id": "bl-125845-2025-07-07",
       "a": "BL 125845",
-      "at": "Other",
+      "at": "BLA",
       "c": "Ultragenyx Pharmaceutical Inc.",
       "dt": "2025-07-07",
       "y": "2025",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7612,12 +7612,12 @@
     {
       "id": "bl-125842-2026-11-20",
       "a": "BL 125842",
-      "at": "Other",
+      "at": "BLA",
       "c": "Capricor, Inc.",
       "dt": "2026-11-20",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "clinical-efficacy-safety",
         "nonclinical-toxicology"
@@ -7633,7 +7633,7 @@
       "dt": "2026-11-13",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "clinical-efficacy-safety"
       ],
@@ -7664,7 +7664,7 @@
       "dt": "2026-09-09",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7681,7 +7681,7 @@
       "dt": "2026-08-18",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7698,7 +7698,7 @@
       "dt": "2026-08-18",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -7714,7 +7714,7 @@
       "dt": "2026-08-07",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7746,7 +7746,7 @@
       "dt": "2026-07-21",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "device-human-factors"
       ],
@@ -7761,20 +7761,20 @@
       "dt": "2026-07-09",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [],
       "f": "CRL_BLA761308_20260709_Redacted.pdf",
-      "ex": "Official US FDA Complete Response Letter issued to Jiangsu Hengrui Pharmaceuticals Co., Ltd. for BLA 761308 citing application review deficiencies."
+      "ex": ""
     },
     {
       "id": "nda-216586-2026-07-09",
       "a": "NDA 216586",
       "at": "NDA",
-      "c": "Elevar Therapeutics, Inc.",
+      "c": "Elevar Therapeutics Inc.",
       "dt": "2026-07-09",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7789,7 +7789,7 @@
       "dt": "2026-07-02",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "clinical-efficacy-safety"
@@ -7805,7 +7805,7 @@
       "dt": "2026-06-29",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7822,7 +7822,7 @@
       "dt": "2026-06-29",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7837,7 +7837,7 @@
       "dt": "2026-06-26",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -7869,7 +7869,7 @@
       "dt": "2026-06-23",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7884,7 +7884,7 @@
       "dt": "2026-06-20",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7899,7 +7899,7 @@
       "dt": "2026-06-17",
       "y": "2026",
       "s": "Approved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7914,7 +7914,7 @@
       "dt": "2026-06-15",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "clinical-efficacy-safety",
         "nonclinical-toxicology",
@@ -7932,7 +7932,7 @@
       "dt": "2026-06-10",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7947,7 +7947,7 @@
       "dt": "2026-06-04",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -7965,7 +7965,7 @@
       "dt": "2026-05-29",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -7981,7 +7981,7 @@
       "dt": "2026-05-15",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -7996,7 +7996,7 @@
       "dt": "2026-04-23",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -8013,7 +8013,7 @@
       "dt": "2026-04-22",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections"
@@ -8029,7 +8029,7 @@
       "dt": "2026-04-13",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -8039,12 +8039,12 @@
     {
       "id": "bl-125827-2026-04-10",
       "a": "BL 125827",
-      "at": "Other",
+      "at": "BLA",
       "c": "Replimune, Inc.",
       "dt": "2026-04-10",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "clinical-efficacy-safety"
       ],
@@ -8059,7 +8059,7 @@
       "dt": "2026-04-10",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "facility-inspections",
@@ -8078,10 +8078,10 @@
       "dt": "2026-03-16",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [],
       "f": "CRL_NDA216442_20260316.pdf",
-      "ex": "Official US FDA Complete Response Letter issued to Aldeyra Therapeutics, Inc. for NDA 216442 citing application review deficiencies."
+      "ex": ""
     },
     {
       "id": "nda-220140-2026-03-05",
@@ -8106,7 +8106,7 @@
       "dt": "2026-02-27",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "facility-inspections"
       ],
@@ -8121,7 +8121,7 @@
       "dt": "2026-02-27",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "nonclinical-toxicology"
@@ -8137,7 +8137,7 @@
       "dt": "2026-02-27",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [
         "product-quality-cmc",
         "nonclinical-toxicology"
@@ -8153,10 +8153,10 @@
       "dt": "2026-02-27",
       "y": "2026",
       "s": "Unapproved",
-      "ct": "CDER / CBER",
+      "ct": "",
       "d": [],
       "f": "Under Review for Release",
-      "ex": "Official US FDA Complete Response Letter issued to Chiesi Farmaceutici S.p.A for Unknown citing application review deficiencies."
+      "ex": ""
     }
   ]
 }

@@ -131,7 +131,7 @@ inflectra-infliximab-dyyb,125544,Inflectra,infliximab-dyyb,"CELLTRION, Inc.",CDE
 zarxio-filgrastim-sndz,125553,Zarxio,filgrastim-sndz,Sandoz Inc.,CDER,351(k) Biosimilar,false,2015-03-06,,,Neupogen,Injection,"Intravenous, Subcutaneous",https://seal.run/tools/fda-purple-book/biologic/zarxio-filgrastim-sndz
 perjeta-pertuzumab,125409,Perjeta,pertuzumab,"Genentech, Inc.",CDER,351(a),false,2012-06-08,2024-06-08,,,Injection,Intravenous,https://seal.run/tools/fda-purple-book/biologic/perjeta-pertuzumab
 eylea-aflibercept,125387,Eylea,aflibercept,"Regeneron Pharmaceuticals, Inc.",CDER,351(a),false,2011-11-18,2024-05-18,2030-02-08,,Injection,Intravitreal,https://seal.run/tools/fda-purple-book/biologic/eylea-aflibercept
-prolia-denosumab,125320,Prolia,denosumab,Amgen Inc.,CDER,351(a),false,2010-06-01,,2021-12-05,,Injection,Subcutaneous,https://seal.run/tools/fda-purple-book/biologic/prolia-denosumab
+prolia-denosumab,125320,Prolia,denosumab,Amgen Inc.,CDER,351(a),false,2010-06-01,,,,Injection,Subcutaneous,https://seal.run/tools/fda-purple-book/biologic/prolia-denosumab
 actemra-tocilizumab,125276,Actemra,tocilizumab,"Genentech, Inc.",CDER,351(a),false,2010-01-08,,2025-02-28,,Injection,Intravenous,https://seal.run/tools/fda-purple-book/biologic/actemra-tocilizumab
 stelara-ustekinumab,125261,Stelara,ustekinumab,"Janssen Biotech, Inc.",CDER,351(a),false,2009-09-25,,,,Injection,Subcutaneous,https://seal.run/tools/fda-purple-book/biologic/stelara-ustekinumab
 simponi-golimumab,125289,Simponi,golimumab,"Janssen Biotech, Inc.",CDER,351(a),false,2009-04-24,,2032-10-07,,Injection,Subcutaneous,https://seal.run/tools/fda-purple-book/biologic/simponi-golimumab
