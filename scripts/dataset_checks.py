@@ -680,7 +680,8 @@ class Validation:
         for said, value in zip(claim.groups(), expected if isinstance(expected, tuple) else (expected,), strict=True):
             wanted = value if isinstance(value, str) else f"{value:,}"
             if said not in (None, wanted):
-                yield f"says {said} in {claim.group()!r}, but {' and '.join(self.data.used)} gives {wanted}"
+                sources = " and ".join(self.data.used) or "the schema"
+                yield f"says {said} in {claim.group()!r}, but {sources} gives {wanted}"
 
 
 def places(value: Any, path: str, where: str = "", items: tuple = ()) -> Iterator[tuple[str, Any, tuple]]:

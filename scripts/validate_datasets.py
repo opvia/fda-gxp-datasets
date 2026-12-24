@@ -660,6 +660,22 @@ FILES[ORANGE] = Document(
 BIOLOGICS, PURPLE = "fda-purple-book-featured-biologics.csv", "fda-purple-book-summary.json"
 BIOSIMILARS = "fda-purple-book-biosimilar-groups.csv"
 
+
+def reference(d: dict, r: dict, column: str, otherwise: str):
+    """What the featured list says of a group's reference product, or what the group says if it is not listed."""
+    return next((x[column] for x in select(d[BIOLOGICS], proprietary_name=r["reference_brand_name"])), r[otherwise])
+
+
+def fits_licences(d: dict, r: dict, column: str, **wanted) -> bool:
+    """One licence can cover two brands, such as Prolia and Xgeva, but the featured list names only one of them. So a
+    brand has at least the licences listed under it, and at most those listed for the same substance."""
+    brands = [
+        x["ref_product_brand"] for x in select(d[BIOLOGICS], **wanted)
+        if x["ref_product_brand"] and re.sub(r"-\w{4}$", "", x["proper_name"]) == r["reference_proper_name"]
+    ]
+    return brands.count(r["reference_brand_name"]) <= r[column] <= len(brands)
+
+
 FILES[BIOLOGICS] = Table(
     key="slug", size=150, ranked_by="approval_date",
     columns={
@@ -684,8 +700,7 @@ FILES[BIOLOGICS] = Table(
             r["slug"].removesuffix(f"-{r['bla_number']}")
             == slug(r["proprietary_name"], r["proper_name"].split()[0])
         ),
-        f"approval_date is after the month of {PURPLE}":  # a monthly release, dated by its first day
-            lambda d, r: f"{r['approval_date']:%Y-%m}" <= d[PURPLE]["lastUpdated"][:7],
+        **not_after_update("approval_date", PURPLE),
         "ref_product_brand does not go with the licence {license_type}":
             lambda d, r: (r["ref_product_brand"] is None) == (r["license_type"] == "351(a)"),
         f"ref_product_brand is not a reference product in {BIOSIMILARS}":
@@ -697,7 +712,7 @@ FILES[BIOLOGICS] = Table(
     },
 )
 FILES[BIOSIMILARS] = Table(
-    key="slug", size=22, ranked_by="biosimilar_count",
+    key="slug", size=23, ranked_by="biosimilar_count",
     columns={
         "slug": SLUG,
         **each(TEXT, "reference_brand_name reference_proper_name"),
@@ -709,10 +724,18 @@ FILES[BIOSIMILARS] = Table(
     },
     equal={
         "slug": lambda d, r: slug(r["reference_brand_name"], r["reference_proper_name"].split()[0]),
-        "biosimilar_count": lambda d, r: count(d[BIOLOGICS], ref_product_brand=r["reference_brand_name"]),
-        "interchangeable_count":
-            lambda d, r: count(d[BIOLOGICS], ref_product_brand=r["reference_brand_name"], interchangeable=True),
+        "reference_bla": lambda d, r: reference(d, r, "bla_number", "reference_bla"),
+        "reference_applicant": lambda d, r: reference(d, r, "applicant", "reference_applicant"),
+        "exclusivity_expiry": lambda d, r: reference(d, r, "ref_exclusivity_expiry", "exclusivity_expiry"),
         "seal_url": lambda d, r: f"{SEAL}/fda-purple-book/biosimilars/{r['slug']}",
+    },
+    rules={
+        f"biosimilar_count does not fit the licences for {{reference_proper_name}} in {BIOLOGICS}":
+            lambda d, r: fits_licences(d, r, "biosimilar_count"),
+        f"interchangeable_count does not fit the licences for {{reference_proper_name}} in {BIOLOGICS}":
+            lambda d, r: fits_licences(d, r, "interchangeable_count", interchangeable=True),
+        "interchangeable_count is more than the {biosimilar_count} biosimilars":
+            lambda d, r: r["interchangeable_count"] <= r["biosimilar_count"],
     },
 )
 FILES[PURPLE] = Document(
@@ -730,7 +753,7 @@ FILES[PURPLE] = Document(
     equal={
         "totalLicensedBlas": lambda d: d[PURPLE]["cderCount"] + d[PURPLE]["cberCount"],
         "biologics351aCount": lambda d: d[PURPLE]["totalLicensedBlas"] - d[PURPLE]["biosimilars351kCount"],
-        "biosimilars351kCount": lambda d: total(d[BIOSIMILARS], "biosimilar_count"),
+        "biosimilars351kCount": lambda d: len(d[BIOLOGICS]) - count(d[BIOLOGICS], license_type="351(a)"),
         "interchangeableCount": lambda d: count(d[BIOLOGICS], interchangeable=True),
         "biosimilarGroupsCount": lambda d: len(d[BIOSIMILARS]),
         "exclusivityCliffs[].topBiologics[]": lambda d, p, x: copy(
@@ -1650,8 +1673,8 @@ KNOWN = {
     **known(FIRMS, "total_recalls", FIRM_PAGE, {
         "jiangsu-shenli-medical-production-co-ltd-device": "88", "icu-medical-inc-device": "85",
     }),
-    **known(BIOSIMILARS, "reference_bla", "", {"xgeva-denosumab": "", "procrit-epoetin": ""}),
-    **known(BIOSIMILARS, "reference_applicant", "", {"xgeva-denosumab": "", "procrit-epoetin": ""}),
+    # seal.run has no page for this group yet, so its link goes to the list.
+    **known(BIOSIMILARS, "seal_url", "", {"simponi-aria-golimumab": f"{SEAL}/fda-purple-book"}),
 }
 
 # fmt: on
