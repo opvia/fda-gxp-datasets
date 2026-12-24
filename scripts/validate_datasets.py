@@ -103,6 +103,12 @@ def day(text: str) -> date:
     return date.fromisoformat(text)
 
 
+def years(rows: list[dict], column: str) -> tuple[str, str]:
+    """The first and the last year in a column of dates."""
+    days = [r[column] for r in rows]
+    return str(min(days).year), str(max(days).year)
+
+
 # fmt: off
 
 TEXT, COUNT, RATE, FLAG, DATE = Text(), Whole(), Rate(), Flag(), Day()
@@ -1145,6 +1151,7 @@ FILES[WARNINGS_JSON] = Document(
         "letters": RowsOf(WARNINGS),
     },
     equal={
+        "window": lambda d: " to ".join(years(d[WARNINGS], "issued")),
         "total": lambda d: len(d[WARNINGS]),
         "withResponse": lambda d: count(d[WARNINGS], has_response=True),
         "withCloseout": lambda d: count(d[WARNINGS], has_closeout=True),
@@ -1444,6 +1451,7 @@ FILES[REPORT] = Document(
             ) | {"href": path(r["seal_explorer_url"])}
             for r in sorted(select(d[CITED], area="Drugs"), key=lambda r: -r["fy2025_or_latest"])[:10]
         ],
+        "wlWindow": lambda d: " to ".join(years(d[WARNINGS], "issued")),
         "totalWarningLetters": lambda d: len(d[WARNINGS]),
         "wlClosed": lambda d: count(d[WARNINGS], has_closeout=True),
         "wlByArea": lambda d: [
@@ -1464,20 +1472,22 @@ FILES[REPORT] = Document(
 # Figures in README.md: the text around them, with {} for each number, and what the numbers must be.
 
 CLAIMS = {
+    r"Non-Compliance Reports \((\d+)–(\d+)\)": lambda d: years(d[NCRS], "issueDate"),
     r"`all {} NCRs csv`": lambda d: len(d[NCRS]),
     r"{} NCRs \({} EMA \+ {} UK MHRA; {}% Prohibition of Supply\)": lambda d: (
         len(d[NCRS]), count(d[NCRS], source=EMA), count(d[NCRS], source=MHRA),
         percent(count(d[NCRS], actionTaken="Prohibition of Supply"), len(d[NCRS])),
     ),
-    r"{} MHRA register records, {} MHRA inspection citations":
+    r"{} MHRA register records, {} MHRA inspection citations \(2018–2019\)":
         lambda d: (d[EU]["mhraRegister"]["totalRecords"], total(d[EU]["deficiencies"], "mhraTotalCitations")),
+    r"\(CRLs, (\d+)–(\d+)\)": lambda d: years(d[LETTERS], "letter_date"),
     r"`all {} csv`": lambda d: len(d[LETTERS]),
     r"{} letters, (\w+ \d+) to (\w+ \d+) \(\*\*{}%\*\* cite facility GMP, CMC or sterility\)": lambda d: (
         len(d[LETTERS]), f"{d[LETTERS][-1]['letter_date']:%B %Y}", f"{d[LETTERS][0]['letter_date']:%B %Y}",
         percent(count(d[LETTERS], deficiencies=QUALITY), len(d[LETTERS])),
     ),
     r"\({} letters, (\d+)–(\d+)\):\*\* \*\*`{}%` \(`{}/{}`\)\*\* cite facility GMP": lambda d: (
-        len(d[LETTERS]), d[LETTERS][-1]["year"], d[LETTERS][0]["year"],
+        len(d[LETTERS]), *years(d[LETTERS], "letter_date"),
         percent(d[CRL]["anyFacilityOrCmcCount"], len(d[LETTERS])), d[CRL]["anyFacilityOrCmcCount"], len(d[LETTERS]),
     ),
     r"\*\*`{}%` \(`{}/{}`\)\*\* do so without any clinical": lambda d: (
@@ -1488,6 +1498,7 @@ CLAIMS = {
             percent(d[CRL][f"bla{reason}Count"], d[CRL]["blaCount"]) for reason in ("Cmc", "Facility", "Clinical")
         )),
     r"FDA labels `{}` of the letters complete responses": lambda d: count(d[LETTERS], letter_type="COMPLETE RESPONSE"),
+    r"\((?:DMFs, )?(Q\d \d+)\)": lambda d: d[DMF]["quarter"],
     r"`?{}`? active DMFs": lambda d: d[DMF]["activeCount"],
     r"`?{}`? Type II APIs, `?{}`? Type III(?: packaging)?, `?{}`? Type IV(?: excipients)?, `?{}`? Type V":
         lambda d: tuple(d[DMF]["byTypeActive"][kind] for kind in ("II", "III", "IV", "V")),
@@ -1497,6 +1508,7 @@ CLAIMS = {
             for kind in ("manufacturers", "sterilizers")
         ),
     ),
+    r"Adverse Events \((\d+)–(\d+)\)": lambda d: tuple(d[MAUDE]["window"].split(" to ")),
     r"{}M\+`? (?:reports to date|MAUDE adverse event reports\*\*) \(`?{}M\+`? received in 2025–2026": lambda d: (
         d[MAUDE]["totalHistoricalRecords"] // 10**5 / 10, d[MAUDE]["total2025To2026"] // 10**5 / 10,
     ),
@@ -1506,11 +1518,14 @@ CLAIMS = {
             d[ORANGE]["discontinuedProducts"], d[ORANGE]["activePatentListings"],
             d[ORANGE]["activeExclusivityListings"],
         ),
+    r"`(EOBZIP_[\w.]+)`": lambda d: d[ORANGE]["editionFilename"],
     r"{} licensed BLAs \({} 351\(a\), {} 351\(k\) biosimilars, {} interchangeables, {} reference clusters\)":
         lambda d: tuple(d[PURPLE][key] for key in (
             "totalLicensedBlas", "biologics351aCount", "biosimilars351kCount", "interchangeableCount",
             "biosimilarGroupsCount",
         )),
+    r"Monthly Release \(`(\w+ \d+)`\)": lambda d: d[PURPLE]["releaseLabel"],
+    r"Supplement Tracks \((\d+)-(\d+)\)": lambda d: tuple(d[PMA]["window"].split(" to ")),
     r"{} PMA originals and supplements to date; {} decisions in 2024-2026, {} of them originals \(`{}d` median\)":
         lambda d: tuple(d[PMA][key] for key in (
             "totalHistoricalRecords", "total2024To2026", "originalPmas2024To2026", "originalMedianReviewDays",
@@ -1523,6 +1538,7 @@ CLAIMS = {
         len(d[GUIDANCE]), count(d[GUIDANCE], status="Final"), count(d[GUIDANCE], status="Draft"),
         count(d[GUIDANCE], open_for_comment=True),
     ),
+    r"Review Times \((\d+)–(\d+)\)": lambda d: tuple(d[CLEARED]["window"].split(" to ")),
     r"{} clearances, summarized for {} panels & the top {} product codes":
         lambda d: (d[CLEARED]["total2024To2026"], len(d[K_PANELS]), len(d[K_CODES])),
     r"`{}` clearances with an overall median of \*\*`{}` days\*\* "
@@ -1555,6 +1571,7 @@ CLAIMS = {
         lambda d: tuple(d[REPORT][f"biologics483{key}"] for key in ("PctChange", "Fy23", "Fy25")),
     r"ISO 13485 Clause ([\d.]+) \(Risk management\) ranked #1 with `{}` citations":
         lambda d: (d[REPORT]["topQmsr"][0]["reference"].split()[-1], d[REPORT]["topQmsr"][0]["total"]),
+    r"Warning Letters \((\d+)–(\d+)\)": lambda d: years(d[WARNINGS], "issued"),
     r"{} letters \(CDER": lambda d: len(d[WARNINGS]),
     # Either wording: a plain count, or a dated one that says how many facilities give a location.
     r"{} (?:active sites|facilities on (\d+ \w+ \d+)\. Of these, {} list a location) across {} US states":
@@ -1563,6 +1580,8 @@ CLAIMS = {
             "{0.day} {0:%B %Y}".format(day(d[FACILITIES_JSON]["downloaded"])),
             sum(r["state_code"] is not None for r in d[FACILITIES]), d[FACILITIES_JSON]["statesCount"],
         ),
+    r"Device Recalls \((\d+)–(\d+)\)":
+        lambda d: tuple(end(year for area in d[CAUSES_JSON]["totals"].values() for year in area) for end in (min, max)),
     r"{} classified recall records \([^)]*\) across {} root causes":
         lambda d: (d[CAUSES_JSON]["totalUniqueRecalls"], len(d[CAUSES])),
     r"{} legacy QSR sections": lambda d: len(d[CROSSWALK]),
@@ -1572,10 +1591,9 @@ CLAIMS = {
     r"`{}` cells still hold a missing or doubtful value": lambda d: len(KNOWN),
 }
 NAMES = "|".join((  # digits in the README tables that are part of a name
-    r"\]\([^)]*\)", r"`python3 [^`]*`", r"Python 3\.10", r"2017/745", r"MDCG 2021-24", r"\b(?:19|20)\d\d\b", r"Q[1-4]",
-    r"FY\d\d", r"21 CFR(?: [\d./-]+)?", r"Part \d+", r"Annex \d+(?:/\d+| & \d+)?", r"503[Bb]", r"510\(k\)",
-    r"351\([ak]\)", r"Form 483", r"Rule 11", r"ISO 13485", r"89 FR 7496", r"Vol\. 4", r"4-Way", r"#1",
-    r"EOBZIP_\d+_\d+",
+    r"\]\([^)]*\)", r"`python3 [^`]*`", r"Python 3\.10", r"\(\w+ \d+ Snapshot\)", r"2017/745", r"MDCG 2021-24",
+    r"FY\d+", r"21 CFR(?: [\d./-]+)?", r"Part \d+", r"Annex \d+(?:/\d+| & \d+)?", r"503[Bb]", r"510\(k\)",
+    r"351\([ak]\)", r"Form 483", r"Rule 11", r"ISO 13485(?::2016)?", r"89 FR 7496", r"Vol\. 4", r"4-Way", r"#1",
 ))
 
 # Missing or doubtful cells that only the original source can settle. The check fails if one of them changes.

@@ -282,10 +282,13 @@ class Document:
     equal: Mapping[str, Callable] = field(default_factory=dict)
 
 
+FIGURE = r"\d+(?:,\d{3})*(?:\.\d+)?"  # a number in README text, such as 1,608 or 75.7
+
+
 @dataclass(frozen=True)
 class Schema:
     files: Mapping[str, Table | Document]
-    # Pattern for README text -> f(data), what its groups must say. {} stands for a group that holds a number.
+    # Pattern for README text -> f(data), what its groups must say. {} stands for a group that holds a FIGURE.
     claims: Mapping[str, Callable] = field(default_factory=dict)
     claims_between: tuple[str, str] = ("", "")  # README headings; every number between them needs a claim
     not_claims: str = r"(?!)"  # README text whose digits are names, not figures
@@ -645,7 +648,7 @@ class Validation:
 
         checked = [found.span() for found in re.finditer(self.schema.not_claims, readme)]
         for pattern, recompute in self.schema.claims.items():
-            claims = list(re.finditer(pattern.replace("{}", r"(\d[\d,]*(?:\.\d+)?)"), readme))
+            claims = list(re.finditer(pattern.replace("{}", f"({FIGURE})"), readme))
             if not claims:
                 self.report("README.md", "", f"has no text matching {pattern!r}; update or remove that claim")
             checked += [claim.span() for claim in claims]
@@ -666,9 +669,9 @@ class Validation:
         start, end = (readme.find(heading) for heading in self.schema.claims_between)
         if not 0 <= start < end:
             self.report("README.md", "", f"lacks the headings {' and '.join(map(repr, self.schema.claims_between))}")
-        for number in re.finditer(r"\d[\d,.]*", readme):
-            if start <= number.start() < end and not any(a <= number.start() < b for a, b in checked):
-                self.report("README.md", line(number.start()), f"nothing checks the figure {number.group()}")
+        for figure in re.finditer(FIGURE, readme):
+            if start <= figure.start() < end and not any(a <= figure.start() < b for a, b in checked):
+                self.report("README.md", line(figure.start()), f"nothing checks the figure {figure.group()}")
 
 
 def places(value: Any, path: str, where: str = "", items: tuple = ()) -> Iterator[tuple[str, Any, tuple]]:

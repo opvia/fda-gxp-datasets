@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import validate_datasets  # noqa: E402
-from dataset_checks import Counts, Day, Flag, Many, Rate, Text, Whole  # noqa: E402
+from dataset_checks import FIGURE, Counts, Day, Flag, Many, Rate, Text, Whole  # noqa: E402
 from dataset_checks import Document, Items, RowsOf, Schema, Table, validate  # noqa: E402
 from dataset_checks import count, find, percent, total  # noqa: E402
 
@@ -396,14 +396,17 @@ class PublishedFiles(unittest.TestCase):
         start, end = (self.readme.index(heading) for heading in validate_datasets.SCHEMA.claims_between)
         names = [name.span() for name in re.finditer(validate_datasets.SCHEMA.not_claims, self.readme)]
         readme, expected = self.readme, set()
-        for figure in re.finditer(r"\d[\d,]*(?:\.\d+)?", self.readme):
+        for figure in re.finditer(FIGURE, self.readme):
             at = figure.end() - 1
             if start <= at < end and not any(a <= figure.start() < b for a, b in names):
                 readme = readme[:at] + str((int(readme[at]) + 1) % 10) + readme[at + 1 :]
                 line = self.readme.count("\n", 0, at) + 1
                 expected.add((f"line {line}", readme[figure.start() : figure.end()]))
         self.assertGreater(len(expected), 50)
-        noticed = {(problem.where, problem.message.split()[1]) for problem in self.problems(readme=readme)}
+        noticed = {
+            (problem.where, wrong) for problem in self.problems(readme=readme)
+            for wrong in re.findall(FIGURE, re.sub(r"^says (.*?) in .*", r"\1", problem.message))
+        }
         self.assertEqual(expected - noticed, set())
 
 
