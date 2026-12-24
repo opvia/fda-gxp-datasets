@@ -138,6 +138,10 @@ class ExportTest(unittest.TestCase):
             with self.subTest(text):
                 self.assertEqual(self.export_reports(report("1", text))[0]["actionTaken"], expected)
 
+    def test_a_report_that_names_no_product_type_says_so(self):
+        scopes = [row["scope"] for row in self.export_reports(report("1"), report("85650"))]
+        self.assertEqual(scopes, ["Human Medicinal Products", "Not stated"])
+
     def test_an_mhra_heading_answered_not_applicable_is_not_an_action(self):
         cases = {
             "Withdrawal of current valid GMP certificates: Not applicable – none held. Marketing authorisation "
