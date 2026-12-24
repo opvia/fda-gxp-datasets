@@ -661,9 +661,9 @@ BIOLOGICS, PURPLE = "fda-purple-book-featured-biologics.csv", "fda-purple-book-s
 BIOSIMILARS = "fda-purple-book-biosimilar-groups.csv"
 
 
-def reference(d: dict, r: dict, column: str, otherwise: str):
-    """What the featured list says of a group's reference product, or what the group says if it is not listed."""
-    return next((x[column] for x in select(d[BIOLOGICS], proprietary_name=r["reference_brand_name"])), r[otherwise])
+def licence(d: dict, column: str, otherwise: Any, **wanted):
+    """A column of the featured licence that is wanted, or `otherwise` if it is not featured."""
+    return next((x[column] for x in select(d[BIOLOGICS], **wanted)), otherwise)
 
 
 def fits_licences(d: dict, r: dict, column: str, **wanted) -> bool:
@@ -724,12 +724,19 @@ FILES[BIOSIMILARS] = Table(
     },
     equal={
         "slug": lambda d, r: slug(r["reference_brand_name"], r["reference_proper_name"].split()[0]),
-        "reference_bla": lambda d, r: reference(d, r, "bla_number", "reference_bla"),
-        "reference_applicant": lambda d, r: reference(d, r, "applicant", "reference_applicant"),
-        "exclusivity_expiry": lambda d, r: reference(d, r, "ref_exclusivity_expiry", "exclusivity_expiry"),
+        "reference_bla":
+            lambda d, r: licence(d, "bla_number", r["reference_bla"], proprietary_name=r["reference_brand_name"]),
+        "reference_applicant":
+            lambda d, r: licence(d, "applicant", r["reference_applicant"], bla_number=r["reference_bla"]),
+        "exclusivity_expiry":
+            lambda d, r: licence(d, "ref_exclusivity_expiry", r["exclusivity_expiry"], bla_number=r["reference_bla"]),
         "seal_url": lambda d, r: f"{SEAL}/fda-purple-book/biosimilars/{r['slug']}",
     },
     rules={
+        f"reference_bla is not a licence for {{reference_proper_name}} in {BIOLOGICS}": lambda d, r: (
+            licence(d, "proper_name", r["reference_proper_name"], bla_number=r["reference_bla"])
+            == r["reference_proper_name"]
+        ),
         f"biosimilar_count does not fit the licences for {{reference_proper_name}} in {BIOLOGICS}":
             lambda d, r: fits_licences(d, r, "biosimilar_count"),
         f"interchangeable_count does not fit the licences for {{reference_proper_name}} in {BIOLOGICS}":
