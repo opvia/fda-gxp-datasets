@@ -1,14 +1,14 @@
 {
   "source": "US FDA MAUDE Medical Device Adverse Event Reports (openFDA)",
   "sourceUrl": "https://open.fda.gov/apis/device/event/",
-  "lastUpdated": "2026-11-25",
+  "lastUpdated": "2026-12-09",
   "window": "2025 to 2026",
-  "totalHistoricalRecords": 26849547,
-  "total2025To2026": 6104389,
-  "malfunctions2025To2026": 3893381,
-  "injuries2025To2026": 2182058,
-  "deaths2025To2026": 24363,
-  "other2025To2026": 4587,
+  "totalHistoricalRecords": 27115485,
+  "total2025To2026": 6370327,
+  "malfunctions2025To2026": 4057301,
+  "injuries2025To2026": 2281422,
+  "deaths2025To2026": 25474,
+  "other2025To2026": 6130,
   "byYear": [
     {
       "year": "2021",
@@ -32,151 +32,151 @@
     },
     {
       "year": "2026",
-      "count": 3216386
+      "count": 3482324
     }
   ],
   "topSpecialties": [
     {
       "name": "Clinical Chemistry",
-      "count": 1845824
+      "count": 1920765
     },
     {
       "name": "Dental",
-      "count": 1399644
+      "count": 1450183
     },
     {
       "name": "General Hospital",
-      "count": 457969
+      "count": 501454
     },
     {
       "name": "Gastroenterology, Urology",
-      "count": 382480
+      "count": 400613
     },
     {
       "name": "Anesthesiology",
-      "count": 313077
+      "count": 319092
     },
     {
       "name": "General, Plastic Surgery",
-      "count": 221866
+      "count": 231632
     },
     {
       "name": "Cardiovascular",
-      "count": 216179
+      "count": 226011
     },
     {
       "name": "Orthopedic",
-      "count": 141862
-    },
-    {
-      "name": "Radiology",
-      "count": 34164
+      "count": 148131
     },
     {
       "name": "Neurology",
-      "count": 33867
+      "count": 35939
+    },
+    {
+      "name": "Radiology",
+      "count": 35288
     },
     {
       "name": "Ophthalmic",
-      "count": 31943
+      "count": 33285
     },
     {
       "name": "Physical Medicine",
-      "count": 31199
+      "count": 31815
     },
     {
       "name": "Ear, Nose, Throat",
-      "count": 29634
+      "count": 31066
     },
     {
       "name": "Obstetrics/Gynecology",
-      "count": 20056
+      "count": 20876
     },
     {
       "name": "Microbiology",
-      "count": 14867
+      "count": 15475
     }
   ],
   "topProblems": [
     {
       "name": "Failure to Osseointegrate",
-      "count": 917571
+      "count": 944211
     },
     {
       "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-      "count": 423556
+      "count": 438161
     },
     {
       "name": "Adverse Event Without Identified Device or Use Problem",
-      "count": 351690
+      "count": 374208
     },
     {
       "name": "Loss of Osseointegration",
-      "count": 320961
+      "count": 332945
     },
     {
       "name": "Wireless Communication Problem",
-      "count": 292413
+      "count": 305934
     },
     {
       "name": "Break",
-      "count": 182579
+      "count": 190152
     },
     {
       "name": "Pumping Stopped",
-      "count": 181403
+      "count": 188034
     },
     {
       "name": "Low Readings",
-      "count": 173466
+      "count": 178795
     },
     {
       "name": "Detachment of Device or Device Component",
-      "count": 166531
+      "count": 171939
     },
     {
       "name": "Loss of or Failure to Bond",
-      "count": 140710
+      "count": 156086
     },
     {
       "name": "Obstruction of Flow",
-      "count": 123413
+      "count": 129423
     },
     {
       "name": "Degraded",
-      "count": 121769
+      "count": 122690
     },
     {
       "name": "Fracture",
-      "count": 88544
+      "count": 92623
     },
     {
       "name": "Mechanical Problem",
-      "count": 86168
-    },
-    {
-      "name": "Insufficient Device Problem Information",
-      "count": 84666
-    },
-    {
-      "name": "Fluid/Blood Leak",
-      "count": 81148
-    },
-    {
-      "name": "Unintended Movement",
-      "count": 79958
+      "count": 90036
     },
     {
       "name": "Premature Separation",
-      "count": 78369
+      "count": 89923
+    },
+    {
+      "name": "Insufficient Device Problem Information",
+      "count": 89671
+    },
+    {
+      "name": "Fluid/Blood Leak",
+      "count": 89183
+    },
+    {
+      "name": "Unintended Movement",
+      "count": 84376
     },
     {
       "name": "Material Twisted/Bent",
-      "count": 78361
+      "count": 83983
     },
     {
-      "name": "Computer Software Problem",
-      "count": 72723
+      "name": "Communication or Transmission Problem",
+      "count": 74188
     }
   ],
   "topProductCodes": [
@@ -184,52 +184,52 @@
       "code": "DZE",
       "deviceName": "Implant, Endosseous, Root-Form",
       "specialty": "Dental",
-      "total2025To2026": 1375060,
-      "malfunctions": 2533,
-      "injuries": 1372464,
+      "total2025To2026": 1423576,
+      "malfunctions": 2589,
+      "injuries": 1420919,
       "deaths": 5,
       "topManufacturers": [
         {
           "name": "Nobel Biocare AB Göteborg",
-          "count": 427557
+          "count": 479353
         },
         {
           "name": "Institut Straumann AG",
-          "count": 356450
+          "count": 427686
         },
         {
-          "name": "Jjgc S.A.",
-          "count": 126473
+          "name": "JJGC S.A.",
+          "count": 127351
         },
         {
-          "name": "Institut Straumann AG",
-          "count": 68060
+          "name": "MIS Implants Technologies Ltd.",
+          "count": 75479
         },
         {
-          "name": "Mis Implants Technologies LTD.",
-          "count": 64827
+          "name": "Dentsply Implants Manufacturing GmbH",
+          "count": 72611
         }
       ],
       "topProblems": [
         {
           "name": "Failure to Osseointegrate",
-          "count": 917277
+          "count": 943911
         },
         {
           "name": "Loss of Osseointegration",
-          "count": 319814
+          "count": 331724
         },
         {
           "name": "Osseointegration Problem",
-          "count": 63124
+          "count": 70317
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 36345
+          "count": 37362
         },
         {
           "name": "Fracture",
-          "count": 19556
+          "count": 20513
         }
       ]
     },
@@ -237,48 +237,48 @@
       "code": "QBJ",
       "deviceName": "Integrated Continuous Glucose Monitoring System, Factory Calibrated",
       "specialty": "Clinical Chemistry",
-      "total2025To2026": 964451,
-      "malfunctions": 935411,
-      "injuries": 28261,
-      "deaths": 201,
+      "total2025To2026": 996680,
+      "malfunctions": 965419,
+      "injuries": 30172,
+      "deaths": 207,
       "topManufacturers": [
         {
-          "name": "Dexcom, INC.",
-          "count": 551799
-        },
-        {
-          "name": "Abbott Diabetes Care INC",
-          "count": 100356
+          "name": "Dexcom, Inc.",
+          "count": 657714
         },
         {
           "name": "Abbott Diabetes Care Inc",
-          "count": 92922
+          "count": 206537
         },
         {
-          "name": "Dexcom, Inc.",
-          "count": 86079
+          "name": "Abbott Diabetes Care Ltd",
+          "count": 131310
         },
         {
-          "name": "Abbott Diabetes Care LTD",
-          "count": 77322
+          "name": "ABBOTT DIABETES CARE LIMITED",
+          "count": 143
+        },
+        {
+          "name": "ABBOTT LABORATORIES",
+          "count": 22
         }
       ],
       "topProblems": [
         {
           "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 226757
+          "count": 236519
         },
         {
           "name": "Wireless Communication Problem",
-          "count": 203950
+          "count": 214582
         },
         {
           "name": "Low Readings",
-          "count": 169541
+          "count": 174490
         },
         {
           "name": "Detachment of Device or Device Component",
-          "count": 93880
+          "count": 95423
         },
         {
           "name": "Protective Measures Problem",
@@ -290,105 +290,52 @@
       "code": "QFG",
       "deviceName": "Alternate Controller Enabled Insulin Infusion Pump",
       "specialty": "Clinical Chemistry",
-      "total2025To2026": 674838,
-      "malfunctions": 589418,
-      "injuries": 85026,
-      "deaths": 254,
+      "total2025To2026": 710311,
+      "malfunctions": 619989,
+      "injuries": 89867,
+      "deaths": 270,
       "topManufacturers": [
         {
           "name": "Tandem Diabetes Care",
-          "count": 383899
+          "count": 469275
         },
         {
           "name": "Insulet Corporation",
-          "count": 102607
+          "count": 140541
         },
         {
-          "name": "Tandem Diabetes Care",
-          "count": 66450
+          "name": "Beta Bionics, Inc.",
+          "count": 76416
         },
         {
-          "name": "Beta Bionics INC.",
-          "count": 36597
+          "name": "Medtronic Puerto Rico Operations Co.",
+          "count": 20113
         },
         {
-          "name": "Insulet Corporation",
-          "count": 29600
+          "name": "MEDTRONIC MINIMED",
+          "count": 1209
         }
       ],
       "topProblems": [
         {
           "name": "Pumping Stopped",
-          "count": 178128
+          "count": 184605
         },
         {
           "name": "Unintended Movement",
-          "count": 64863
+          "count": 68700
         },
         {
           "name": "Loss of or Failure to Bond",
-          "count": 60732
+          "count": 64302
         },
         {
           "name": "Obstruction of Flow",
-          "count": 47519
+          "count": 50328
         },
         {
           "name": "Insufficient Device Problem Information",
-          "count": 39600
-        }
-      ]
-    },
-    {
-      "code": "OZP",
-      "deviceName": "Automated Insulin Dosing Device System, Single Hormonal Control",
-      "specialty": "Unknown",
-      "total2025To2026": 251517,
-      "malfunctions": 223368,
-      "injuries": 27935,
-      "deaths": 206,
-      "topManufacturers": [
-        {
-          "name": "Medtronic Puerto Rico Operations CO.",
-          "count": 200259
-        },
-        {
-          "name": "Medtronic Puerto Rico Operations Co.",
-          "count": 27408
-        },
-        {
-          "name": "Medtronic Minimed",
-          "count": 23816
-        },
-        {
-          "name": "Medtronic Engineering And Innovation Center (meic)",
-          "count": 10
-        },
-        {
-          "name": "Medtronic Puerto Rico Operations CO",
-          "count": 6
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Obstruction of Flow",
-          "count": 56952
-        },
-        {
-          "name": "Break",
-          "count": 32268
-        },
-        {
-          "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 27820
-        },
-        {
-          "name": "Battery Problem",
-          "count": 23532
-        },
-        {
-          "name": "Key or Button Unresponsive/not Working",
-          "count": 22466
+          "count": 41987
         }
       ]
     },
@@ -396,105 +343,158 @@
       "code": "FPA",
       "deviceName": "Set, Administration, Intravascular",
       "specialty": "General Hospital",
-      "total2025To2026": 248069,
-      "malfunctions": 170764,
-      "injuries": 76766,
-      "deaths": 417,
+      "total2025To2026": 280437,
+      "malfunctions": 191658,
+      "injuries": 88189,
+      "deaths": 439,
       "topManufacturers": [
         {
-          "name": "Unomedical A/s",
-          "count": 78728
-        },
-        {
           "name": "Unomedical Devices S.A de C.V",
-          "count": 65062
+          "count": 146981
         },
         {
-          "name": "Unomedical Devices S.A De C.v",
-          "count": 47821
+          "name": "UNOMEDICAL A/S",
+          "count": 90467
         },
         {
-          "name": "Unomedical Devices S.A. De C.v.",
-          "count": 14142
+          "name": "UNOMEDICAL UM-D",
+          "count": 10542
         },
         {
-          "name": "Unomedical Um-d",
-          "count": 10547
+          "name": "Sistemas Medicos Alaris S.A de C.V.",
+          "count": 7131
+        },
+        {
+          "name": "ICU Medical Healthcare Manufacturing S.A. de C.V.",
+          "count": 4091
         }
       ],
       "topProblems": [
         {
           "name": "Premature Separation",
-          "count": 75662
+          "count": 87065
         },
         {
           "name": "Loss of or Failure to Bond",
-          "count": 68753
+          "count": 80162
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 36524
+          "count": 41560
         },
         {
           "name": "Material Twisted/Bent",
-          "count": 31384
+          "count": 34768
         },
         {
           "name": "Fluid/Blood Leak",
-          "count": 18681
+          "count": 22901
+        }
+      ]
+    },
+    {
+      "code": "OZP",
+      "deviceName": "Automated Insulin Dosing Device System, Single Hormonal Control",
+      "specialty": "Unknown",
+      "total2025To2026": 263505,
+      "malfunctions": 230482,
+      "injuries": 32799,
+      "deaths": 215,
+      "topManufacturers": [
+        {
+          "name": "Medtronic Puerto Rico Operations Co.",
+          "count": 239146
+        },
+        {
+          "name": "Medtronic Minimed",
+          "count": 24332
+        },
+        {
+          "name": "MEDTRONIC ENGINEERING AND INNOVATION CENTER (MEIC)",
+          "count": 10
+        },
+        {
+          "name": "ASCENSIA DIABETES CARE US INC.",
+          "count": 3
+        },
+        {
+          "name": "MEDTRONIC MINIMED, INC.",
+          "count": 2
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Obstruction of Flow",
+          "count": 59065
+        },
+        {
+          "name": "Break",
+          "count": 33039
+        },
+        {
+          "name": "Incorrect, Inadequate or Imprecise Result or Readings",
+          "count": 28487
+        },
+        {
+          "name": "Battery Problem",
+          "count": 24505
+        },
+        {
+          "name": "Key or Button Unresponsive/not Working",
+          "count": 23443
         }
       ]
     },
     {
       "code": "QLG",
-      "deviceName": "Integrated Continuous Glucose Monitoring System, Factory Calibrated, Not For Use",
+      "deviceName": "Integrated Continuous Glucose Monitoring System, Factory Calibrated, Not For Use With Automated Insulin Delivery Systems",
       "specialty": "Clinical Chemistry",
-      "total2025To2026": 139799,
-      "malfunctions": 134498,
-      "injuries": 5269,
-      "deaths": 15,
+      "total2025To2026": 143112,
+      "malfunctions": 137499,
+      "injuries": 5572,
+      "deaths": 16,
       "topManufacturers": [
         {
           "name": "Abbott Diabetes Care Inc",
-          "count": 100955
-        },
-        {
-          "name": "Abbott Diabetes Care INC",
-          "count": 29621
-        },
-        {
-          "name": "Abbott Diabetes Care LTD",
-          "count": 7427
+          "count": 133230
         },
         {
           "name": "Abbott Diabetes Care Ltd",
-          "count": 1702
+          "count": 9828
         },
         {
-          "name": "Abbott Diabetes Care INC.",
-          "count": 45
+          "name": "BIGFOOT BIOMEDICAL, INC",
+          "count": 34
+        },
+        {
+          "name": "ABBOTT DIABETES CARE INC./ABBOTT LABORATORIES",
+          "count": 5
+        },
+        {
+          "name": "ABBOTT DIABETES CARE LIMITED",
+          "count": 3
         }
       ],
       "topProblems": [
         {
           "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 115872
+          "count": 118416
         },
         {
           "name": "Device Alarm System",
-          "count": 10221
+          "count": 10362
         },
         {
           "name": "Detachment of Device or Device Component",
-          "count": 6537
+          "count": 6639
         },
         {
           "name": "Low Readings",
-          "count": 2490
+          "count": 2826
         },
         {
           "name": "Unable to Obtain Readings",
-          "count": 1287
+          "count": 1354
         }
       ]
     },
@@ -502,52 +502,52 @@
       "code": "BRY",
       "deviceName": "Cabinet, Table And Tray, Anesthesia",
       "specialty": "Anesthesiology",
-      "total2025To2026": 111922,
-      "malfunctions": 111842,
+      "total2025To2026": 114154,
+      "malfunctions": 114072,
       "injuries": 18,
-      "deaths": 6,
+      "deaths": 7,
       "topManufacturers": [
         {
-          "name": "Carefusion 303, INC.",
-          "count": 104113
-        },
-        {
-          "name": "Carefusion 303",
-          "count": 7605
-        },
-        {
-          "name": "Carefusion303",
-          "count": 175
-        },
-        {
-          "name": "",
-          "count": 14
-        },
-        {
           "name": "CareFusion 303, INC.",
-          "count": 4
+          "count": 106376
+        },
+        {
+          "name": "CAREFUSION 303",
+          "count": 7579
+        },
+        {
+          "name": "CAREFUSION303",
+          "count": 174
+        },
+        {
+          "name": "OMNICELL, INC.",
+          "count": 3
+        },
+        {
+          "name": "BECTON DICKINSON /CAREFUSION 303, INC.",
+          "count": 1
         }
       ],
       "topProblems": [
         {
           "name": "Mechanical Problem",
-          "count": 24599
+          "count": 25567
         },
         {
           "name": "Application Program Problem",
-          "count": 12344
+          "count": 12577
         },
         {
           "name": "Loose or Intermittent Connection",
-          "count": 11323
+          "count": 11349
         },
         {
           "name": "Computer Software Problem",
-          "count": 10518
+          "count": 10519
         },
         {
           "name": "Circuit Failure",
-          "count": 9808
+          "count": 9857
         }
       ]
     },
@@ -555,52 +555,52 @@
       "code": "BZD",
       "deviceName": "Ventilator, Non-Continuous (Respirator)",
       "specialty": "Anesthesiology",
-      "total2025To2026": 110324,
-      "malfunctions": 103317,
-      "injuries": 6100,
+      "total2025To2026": 110714,
+      "malfunctions": 103694,
+      "injuries": 6103,
       "deaths": 885,
       "topManufacturers": [
         {
-          "name": "Respironics, INC.",
-          "count": 103644
-        },
-        {
           "name": "Respironics, Inc.",
-          "count": 6318
+          "count": 110349
         },
         {
-          "name": "Resmed Pty LTD",
-          "count": 47
+          "name": "ResMed Pty Ltd",
+          "count": 79
         },
         {
-          "name": "Resmed CORP",
-          "count": 35
+          "name": "ResMed CORP",
+          "count": 64
         },
         {
-          "name": "Resmed CORP.",
-          "count": 28
+          "name": "PHILIPS / RESPIRONICS INC.",
+          "count": 36
+        },
+        {
+          "name": "BMC Medical Co., LTD",
+          "count": 32
         }
       ],
       "topProblems": [
         {
           "name": "Degraded",
-          "count": 106488
+          "count": 106903
         },
         {
           "name": "Contamination",
-          "count": 6483
+          "count": 6482
         },
         {
           "name": "Overheating of Device",
-          "count": 1760
+          "count": 1761
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 1395
+          "count": 1406
         },
         {
           "name": "Thermal Decomposition of Device",
-          "count": 609
+          "count": 656
         }
       ]
     },
@@ -608,52 +608,52 @@
       "code": "FRN",
       "deviceName": "Pump, Infusion",
       "specialty": "General Hospital",
-      "total2025To2026": 97984,
-      "malfunctions": 96250,
-      "injuries": 1276,
-      "deaths": 163,
+      "total2025To2026": 104227,
+      "malfunctions": 102371,
+      "injuries": 1334,
+      "deaths": 169,
       "topManufacturers": [
         {
-          "name": "Carefusion Sd",
-          "count": 41847
+          "name": "CAREFUSION SD",
+          "count": 41845
         },
         {
-          "name": "Carefusion 303, INC.",
-          "count": 15843
+          "name": "CAREFUSION 303, INC.",
+          "count": 19129
         },
         {
-          "name": "Baxter Healthcare Corporation",
-          "count": 8343
+          "name": "ICU Medical, Inc.",
+          "count": 10466
         },
         {
-          "name": "Icu Medical, INC.",
-          "count": 7549
+          "name": "BAXTER HEALTHCARE CORPORATION",
+          "count": 8725
         },
         {
-          "name": "Medtronic Puerto Rico Operations CO.",
-          "count": 4349
+          "name": "Fresenius Kabi USA LLC",
+          "count": 5315
         }
       ],
       "topProblems": [
         {
           "name": "Device Sensing Problem",
-          "count": 15079
+          "count": 16026
         },
         {
           "name": "Break",
-          "count": 10587
+          "count": 11242
         },
         {
           "name": "Device Alarm System",
-          "count": 9560
+          "count": 10002
         },
         {
           "name": "Failure to Sense",
-          "count": 9041
+          "count": 9586
         },
         {
           "name": "No Apparent Adverse Event",
-          "count": 7556
+          "count": 7945
         }
       ]
     },
@@ -661,52 +661,52 @@
       "code": "NAY",
       "deviceName": "System, Surgical, Computer Controlled Instrument",
       "specialty": "Gastroenterology, Urology",
-      "total2025To2026": 91664,
-      "malfunctions": 87786,
-      "injuries": 3582,
-      "deaths": 185,
+      "total2025To2026": 94674,
+      "malfunctions": 90611,
+      "injuries": 3722,
+      "deaths": 192,
       "topManufacturers": [
         {
-          "name": "Intuitive Surgical, INC",
-          "count": 90888
+          "name": "Intuitive Surgical Inc",
+          "count": 94592
         },
         {
-          "name": "Intuitive Surgical, INC.",
-          "count": 682
-        },
-        {
-          "name": "",
-          "count": 22
-        },
-        {
-          "name": "Restore Robotics Repairs LLC",
+          "name": "RESTORE ROBOTICS REPAIRS LLC",
           "count": 21
         },
         {
-          "name": "Intuitive Surgical INC.",
-          "count": 19
+          "name": "ASENSUS SURGICAL, INC.",
+          "count": 4
+        },
+        {
+          "name": "DAVINCI / INTUITIVE SURGICAL, INC.",
+          "count": 2
+        },
+        {
+          "name": "UNK",
+          "count": 2
         }
       ],
       "topProblems": [
         {
           "name": "Material Split, Cut or Torn",
-          "count": 44379
+          "count": 45387
         },
         {
           "name": "Material Frayed",
-          "count": 9705
+          "count": 10041
         },
         {
           "name": "Visual Prompts will not Clear",
-          "count": 4516
+          "count": 4777
         },
         {
           "name": "Material Fragmentation",
-          "count": 4380
+          "count": 4454
         },
         {
           "name": "Output Problem",
-          "count": 3928
+          "count": 4170
         }
       ]
     },
@@ -714,40 +714,40 @@
       "code": "OSR",
       "deviceName": "Pacemaker/Icd/Crt Non-Implanted Components",
       "specialty": "Unknown",
-      "total2025To2026": 68350,
-      "malfunctions": 68283,
-      "injuries": 62,
+      "total2025To2026": 68513,
+      "malfunctions": 68444,
+      "injuries": 64,
       "deaths": 0,
       "topManufacturers": [
         {
-          "name": "Medtronic, INC.",
-          "count": 51973
-        },
-        {
           "name": "Medtronic, Inc.",
-          "count": 15684
+          "count": 67800
         },
         {
-          "name": "Boston Scientific Corporation",
-          "count": 241
+          "name": "MicroPort CRM S.r.l.",
+          "count": 256
         },
         {
-          "name": "Microport Crm S.r.l.",
-          "count": 220
+          "name": "BOSTON SCIENTIFIC CORPORATION",
+          "count": 248
         },
         {
-          "name": "Jabil Circuit (shanghai) LTD",
-          "count": 77
+          "name": "Jabil Circuit (Shanghai) LTD",
+          "count": 97
+        },
+        {
+          "name": "Manufactured for MicroPort CRM S.r.l.",
+          "count": 45
         }
       ],
       "topProblems": [
         {
           "name": "Computer Software Problem",
-          "count": 51558
+          "count": 51647
         },
         {
           "name": "Computer Operating System Problem",
-          "count": 43706
+          "count": 43732
         },
         {
           "name": "Display or Visual Feedback Problem",
@@ -755,11 +755,11 @@
         },
         {
           "name": "Communication or Transmission Problem",
-          "count": 903
+          "count": 928
         },
         {
           "name": "Output Problem",
-          "count": 477
+          "count": 481
         }
       ]
     },
@@ -767,52 +767,52 @@
       "code": "FTR",
       "deviceName": "Prosthesis, Breast, Noninflatable, Internal, Silicone Gel-Filled",
       "specialty": "General, Plastic Surgery",
-      "total2025To2026": 58809,
-      "malfunctions": 884,
-      "injuries": 57868,
+      "total2025To2026": 61189,
+      "malfunctions": 912,
+      "injuries": 60207,
       "deaths": 4,
       "topManufacturers": [
         {
-          "name": "Allergan (costa Rica)",
-          "count": 26991
-        },
-        {
-          "name": "Mentor Texas",
-          "count": 17315
-        },
-        {
           "name": "Allergan (Costa Rica)",
-          "count": 4691
+          "count": 32803
         },
         {
           "name": "Mentor Texas",
-          "count": 2789
+          "count": 21003
+        },
+        {
+          "name": "Establishment Labs S.A.",
+          "count": 3008
         },
         {
           "name": "Tiger Aesthetics Medical",
-          "count": 2322
+          "count": 2894
+        },
+        {
+          "name": "Sientra Inc",
+          "count": 469
         }
       ],
       "topProblems": [
         {
           "name": "Material Rupture",
-          "count": 26713
+          "count": 27839
         },
         {
           "name": "Device Appears to Trigger Rejection",
-          "count": 17658
+          "count": 18301
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 11691
+          "count": 12183
         },
         {
           "name": "Patient Device Interaction Problem",
-          "count": 2177
+          "count": 2252
         },
         {
           "name": "Migration",
-          "count": 2094
+          "count": 2171
         }
       ]
     },
@@ -820,52 +820,52 @@
       "code": "LGW",
       "deviceName": "Stimulator, Spinal-Cord, Totally Implanted For Pain Relief",
       "specialty": "Unknown",
-      "total2025To2026": 57944,
-      "malfunctions": 11261,
-      "injuries": 46353,
-      "deaths": 239,
+      "total2025To2026": 60734,
+      "malfunctions": 11494,
+      "injuries": 48879,
+      "deaths": 253,
       "topManufacturers": [
         {
+          "name": "St. Jude Medical - Neuromodulation (Puerto Rico, LLC)",
+          "count": 16474
+        },
+        {
           "name": "Boston Scientific Neuromodulation Corporation",
-          "count": 15710
+          "count": 16412
         },
         {
-          "name": "Medtronic Puerto Rico Operations CO.",
-          "count": 13796
-        },
-        {
-          "name": "St. Jude Medical - Neuromodulation (puerto Rico, LLC)",
-          "count": 13505
+          "name": "MEDTRONIC PUERTO RICO OPERATIONS CO.",
+          "count": 14524
         },
         {
           "name": "Abbott Medical",
-          "count": 5624
+          "count": 7055
         },
         {
-          "name": "St. Jude Medical - Neuromodulation (Puerto Rico, LLC)",
-          "count": 2258
+          "name": "Medtronic Neuromodulation",
+          "count": 1895
         }
       ],
       "topProblems": [
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 14090
+          "count": 14804
         },
         {
           "name": "High impedance",
-          "count": 7846
+          "count": 8244
         },
         {
           "name": "Charging Problem",
-          "count": 7380
+          "count": 7703
         },
         {
           "name": "Migration",
-          "count": 5811
+          "count": 6055
         },
         {
           "name": "Insufficient Device Problem Information",
-          "count": 4977
+          "count": 5253
         }
       ]
     },
@@ -873,52 +873,52 @@
       "code": "PQF",
       "deviceName": "Sensor, Glucose, Invasive, Non-Adjunctive",
       "specialty": "Unknown",
-      "total2025To2026": 56970,
-      "malfunctions": 56803,
-      "injuries": 167,
+      "total2025To2026": 58167,
+      "malfunctions": 57991,
+      "injuries": 175,
       "deaths": 0,
       "topManufacturers": [
         {
-          "name": "Medtronic Minimed",
-          "count": 56722
-        },
-        {
-          "name": "Medtronic Puerto Rico Operations CO.",
-          "count": 143
-        },
-        {
-          "name": "Dexcom, INC.",
-          "count": 81
+          "name": "MEDTRONIC MINIMED",
+          "count": 57905
         },
         {
           "name": "Medtronic Puerto Rico Operations Co.",
-          "count": 22
+          "count": 178
         },
         {
-          "name": "Abbott Diabetes Care INC.",
+          "name": "DEXCOM, INC.",
+          "count": 81
+        },
+        {
+          "name": "ABBOTT DIABETES CARE INC.",
+          "count": 1
+        },
+        {
+          "name": "TANDEM DIABETES CARE, INC.",
           "count": 1
         }
       ],
       "topProblems": [
         {
           "name": "Wireless Communication Problem",
-          "count": 54408
+          "count": 55548
         },
         {
           "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 2428
+          "count": 2476
         },
         {
           "name": "Display or Visual Feedback Problem",
-          "count": 2127
+          "count": 2161
         },
         {
           "name": "Battery Problem",
-          "count": 1574
+          "count": 1592
         },
         {
           "name": "Calibration Problem",
-          "count": 1151
+          "count": 1177
         }
       ]
     },
@@ -926,52 +926,52 @@
       "code": "FDS",
       "deviceName": "Gastroscope And Accessories, Flexible/Rigid",
       "specialty": "Gastroenterology, Urology",
-      "total2025To2026": 53792,
-      "malfunctions": 53612,
-      "injuries": 171,
+      "total2025To2026": 56858,
+      "malfunctions": 56675,
+      "injuries": 174,
       "deaths": 8,
       "topManufacturers": [
         {
-          "name": "Aizu Olympus CO., LTD.",
-          "count": 51832
+          "name": "AIZU OLYMPUS CO., LTD.",
+          "count": 54839
         },
         {
-          "name": "Hoya Corporation Pentax Tokyo Office",
-          "count": 1575
+          "name": "HOYA Corporation PENTAX Tokyo Office",
+          "count": 1587
         },
         {
           "name": "PENTAX Medical Corporation",
-          "count": 187
+          "count": 243
         },
         {
-          "name": "Aomori Olympus CO., LTD.",
+          "name": "AOMORI OLYMPUS CO., LTD.",
           "count": 63
         },
         {
-          "name": "Shirakawa Olympus CO., LTD.",
-          "count": 61
+          "name": "SHIRAKAWA OLYMPUS CO., LTD.",
+          "count": 63
         }
       ],
       "topProblems": [
         {
           "name": "Failure to Clean Adequately",
-          "count": 13650
+          "count": 14173
         },
         {
           "name": "Poor Quality Image",
-          "count": 7469
+          "count": 7795
         },
         {
           "name": "Communication or Transmission Problem",
-          "count": 7048
+          "count": 7546
         },
         {
           "name": "No Display/Image",
-          "count": 5971
+          "count": 6402
         },
         {
           "name": "Residue After Decontamination",
-          "count": 4987
+          "count": 5395
         }
       ]
     },
@@ -979,52 +979,52 @@
       "code": "FDF",
       "deviceName": "Colonoscope And Accessories, Flexible/Rigid",
       "specialty": "Gastroenterology, Urology",
-      "total2025To2026": 49306,
-      "malfunctions": 49117,
-      "injuries": 187,
-      "deaths": 0,
+      "total2025To2026": 51843,
+      "malfunctions": 51647,
+      "injuries": 192,
+      "deaths": 2,
       "topManufacturers": [
         {
-          "name": "Aizu Olympus CO., LTD.",
-          "count": 45945
+          "name": "AIZU OLYMPUS CO., LTD.",
+          "count": 48380
         },
         {
-          "name": "Hoya Corporation Pentax Tokyo Office",
-          "count": 2641
+          "name": "HOYA Corporation PENTAX Tokyo Office",
+          "count": 2664
         },
         {
           "name": "PENTAX Medical Corporation",
-          "count": 312
+          "count": 403
         },
         {
-          "name": "Shirakawa Olympus CO., LTD.",
-          "count": 276
+          "name": "SHIRAKAWA OLYMPUS CO., LTD.",
+          "count": 282
         },
         {
-          "name": "Boston Scientific Corporation",
-          "count": 46
+          "name": "BOSTON SCIENTIFIC CORPORATION",
+          "count": 48
         }
       ],
       "topProblems": [
         {
           "name": "Failure to Clean Adequately",
-          "count": 15709
+          "count": 16490
         },
         {
           "name": "Communication or Transmission Problem",
-          "count": 7393
+          "count": 7859
         },
         {
           "name": "No Display/Image",
-          "count": 6473
+          "count": 6865
         },
         {
           "name": "Poor Quality Image",
-          "count": 5478
+          "count": 5848
         },
         {
           "name": "Device Reprocessing Problem",
-          "count": 3716
+          "count": 3947
         }
       ]
     },
@@ -1032,52 +1032,52 @@
       "code": "DTB",
       "deviceName": "Permanent Pacemaker Electrode",
       "specialty": "Cardiovascular",
-      "total2025To2026": 47690,
-      "malfunctions": 27931,
-      "injuries": 19282,
-      "deaths": 375,
+      "total2025To2026": 49934,
+      "malfunctions": 29359,
+      "injuries": 20039,
+      "deaths": 385,
       "topManufacturers": [
         {
           "name": "Medtronic Puerto Rico Villalba",
-          "count": 22008
+          "count": 29245
         },
         {
-          "name": "Mpri",
+          "name": "MPRI",
           "count": 9431
         },
         {
-          "name": "Medtronic Puerto Rico Villalba",
-          "count": 5463
-        },
-        {
           "name": "Medtronic Singapore Operations",
-          "count": 4958
+          "count": 6100
         },
         {
           "name": "Boston Scientific Corporation",
-          "count": 2274
+          "count": 2363
+        },
+        {
+          "name": "Medtronic, Inc.",
+          "count": 1605
         }
       ],
       "topProblems": [
         {
           "name": "Under-Sensing",
-          "count": 14151
+          "count": 14898
         },
         {
           "name": "Over-Sensing",
-          "count": 8335
+          "count": 8743
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 7507
+          "count": 7818
         },
         {
           "name": "High Capture Threshold",
-          "count": 7110
+          "count": 7462
         },
         {
           "name": "Pacing Problem",
-          "count": 6657
+          "count": 7098
         }
       ]
     },
@@ -1085,158 +1085,105 @@
       "code": "LWS",
       "deviceName": "Implantable Cardioverter Defibrillator (Non-Crt)",
       "specialty": "Unknown",
-      "total2025To2026": 44224,
-      "malfunctions": 19469,
-      "injuries": 24271,
-      "deaths": 414,
+      "total2025To2026": 46118,
+      "malfunctions": 20365,
+      "injuries": 25231,
+      "deaths": 429,
       "topManufacturers": [
         {
           "name": "Boston Scientific Corporation",
-          "count": 19089
+          "count": 19914
         },
         {
           "name": "Medtronic Puerto Rico Villalba",
-          "count": 7581
+          "count": 9940
         },
         {
           "name": "Medtronic Europe Sarl",
-          "count": 3716
+          "count": 4628
         },
         {
-          "name": "Mpri",
+          "name": "MPRI",
           "count": 3031
         },
         {
-          "name": "Medtronic Puerto Rico Villalba",
-          "count": 1822
+          "name": "Medtronic Singapore Operations",
+          "count": 1848
         }
       ],
       "topProblems": [
         {
           "name": "Over-Sensing",
-          "count": 12997
+          "count": 13556
         },
         {
           "name": "Inappropriate/Inadequate Shock/Stimulation",
-          "count": 9004
+          "count": 9395
         },
         {
           "name": "High impedance",
-          "count": 7298
+          "count": 7600
         },
         {
           "name": "Signal Artifact/Noise",
-          "count": 6860
+          "count": 7178
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 5976
+          "count": 6282
         }
       ]
     },
     {
       "code": "NVN",
-      "deviceName": "Drug Eluting Permanent Right Ventricular (Rv) Or Right Atrial (Ra) Pacemaker Ele",
+      "deviceName": "Drug Eluting Permanent Right Ventricular (Rv) Or Right Atrial (Ra) Pacemaker Electrodes",
       "specialty": "Unknown",
-      "total2025To2026": 43068,
-      "malfunctions": 18575,
-      "injuries": 23861,
-      "deaths": 446,
+      "total2025To2026": 45187,
+      "malfunctions": 19451,
+      "injuries": 25015,
+      "deaths": 466,
       "topManufacturers": [
         {
           "name": "Boston Scientific Corporation",
-          "count": 11651
+          "count": 12152
         },
         {
-          "name": "St. Jude Medical, Inc.(crm-sylmar)",
+          "name": "ST. JUDE MEDICAL, INC.(CRM-SYLMAR)",
           "count": 9282
         },
         {
           "name": "Medtronic Puerto Rico Villalba",
-          "count": 5679
+          "count": 7758
         },
         {
-          "name": "Biotronik Se & CO. Kg",
-          "count": 3329
+          "name": "Abbott Medical (CRM-Sylmar)",
+          "count": 5471
         },
         {
-          "name": "Abbott Medical (crm-sylmar)",
-          "count": 2592
+          "name": "Biotronik SE & Co. KG",
+          "count": 4136
         }
       ],
       "topProblems": [
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 8521
+          "count": 8895
         },
         {
           "name": "Over-Sensing",
-          "count": 6916
+          "count": 7276
         },
         {
           "name": "Device Dislodged or Dislocated",
-          "count": 6343
+          "count": 6671
         },
         {
           "name": "Failure to Capture",
-          "count": 5291
+          "count": 5556
         },
         {
           "name": "High Capture Threshold",
-          "count": 4746
-        }
-      ]
-    },
-    {
-      "code": "PZE",
-      "deviceName": "Sensor, Glucose, Invasive, Non-Adjunctive, Factory-Calibrated, User-Initiated",
-      "specialty": "Unknown",
-      "total2025To2026": 30585,
-      "malfunctions": 29726,
-      "injuries": 853,
-      "deaths": 5,
-      "topManufacturers": [
-        {
-          "name": "Abbott Diabetes Care Inc",
-          "count": 26780
-        },
-        {
-          "name": "Abbott Diabetes Care INC",
-          "count": 3514
-        },
-        {
-          "name": "Abbott Diabetes Care Ltd",
-          "count": 268
-        },
-        {
-          "name": "Abbott Diabetes Care LTD",
-          "count": 11
-        },
-        {
-          "name": "Abbott Diabetes Care INC.",
-          "count": 9
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 20707
-        },
-        {
-          "name": "Device Alarm System",
-          "count": 7569
-        },
-        {
-          "name": "Detachment of Device or Device Component",
-          "count": 1332
-        },
-        {
-          "name": "Low Readings",
-          "count": 280
-        },
-        {
-          "name": "Unable to Obtain Readings",
-          "count": 195
+          "count": 4992
         }
       ]
     },
@@ -1244,52 +1191,101 @@
       "code": "FET",
       "deviceName": "Endoscopic Video Imaging System/Component, Gastroenterology-Urology",
       "specialty": "Gastroenterology, Urology",
-      "total2025To2026": 29565,
-      "malfunctions": 29434,
-      "injuries": 129,
+      "total2025To2026": 31018,
+      "malfunctions": 30884,
+      "injuries": 131,
       "deaths": 0,
       "topManufacturers": [
         {
-          "name": "Shirakawa Olympus CO., LTD.",
-          "count": 28860
-        },
-        {
-          "name": "Karl Storz Se & CO. Kg",
-          "count": 383
-        },
-        {
-          "name": "Karl Storz Imaging",
-          "count": 214
+          "name": "SHIRAKAWA OLYMPUS CO., LTD.",
+          "count": 30288
         },
         {
           "name": "KARL STORZ SE & Co. KG",
-          "count": 58
+          "count": 452
         },
         {
-          "name": "Boston Scientific Corporation",
+          "name": "KARL STORZ Imaging",
+          "count": 226
+        },
+        {
+          "name": "BOSTON SCIENTIFIC CORPORATION",
           "count": 23
+        },
+        {
+          "name": "AIZU OLYMPUS CO., LTD.",
+          "count": 6
         }
       ],
       "topProblems": [
         {
           "name": "No Display/Image",
-          "count": 8770
+          "count": 9255
         },
         {
           "name": "Poor Quality Image",
-          "count": 6200
+          "count": 6548
         },
         {
           "name": "Communication or Transmission Problem",
-          "count": 4759
+          "count": 5054
         },
         {
           "name": "Erratic or Intermittent Display",
-          "count": 1849
+          "count": 2006
         },
         {
           "name": "Leak/Splash",
-          "count": 1717
+          "count": 1846
+        }
+      ]
+    },
+    {
+      "code": "PZE",
+      "deviceName": "Sensor, Glucose, Invasive, Non-Adjunctive, Factory-Calibrated, User-Initiated",
+      "specialty": "Unknown",
+      "total2025To2026": 30610,
+      "malfunctions": 29729,
+      "injuries": 875,
+      "deaths": 5,
+      "topManufacturers": [
+        {
+          "name": "Abbott Diabetes Care Inc",
+          "count": 30544
+        },
+        {
+          "name": "Abbott Diabetes Care Ltd",
+          "count": 64
+        },
+        {
+          "name": "ABBOTT DIABETES CARE INC./ABBOTT LABORATORIES",
+          "count": 1
+        },
+        {
+          "name": "MEDTRONIC MINIMED",
+          "count": 1
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Incorrect, Inadequate or Imprecise Result or Readings",
+          "count": 20891
+        },
+        {
+          "name": "Device Alarm System",
+          "count": 7386
+        },
+        {
+          "name": "Detachment of Device or Device Component",
+          "count": 1339
+        },
+        {
+          "name": "Low Readings",
+          "count": 291
+        },
+        {
+          "name": "Unable to Obtain Readings",
+          "count": 197
         }
       ]
     },
@@ -1297,52 +1293,52 @@
       "code": "LWP",
       "deviceName": "Implantable Pulse Generator, Pacemaker (Non-Crt)",
       "specialty": "Unknown",
-      "total2025To2026": 28464,
-      "malfunctions": 15589,
-      "injuries": 12704,
-      "deaths": 165,
+      "total2025To2026": 30074,
+      "malfunctions": 16812,
+      "injuries": 13080,
+      "deaths": 169,
       "topManufacturers": [
         {
           "name": "Boston Scientific Corporation",
-          "count": 23226
+          "count": 24568
         },
         {
-          "name": "St. Jude Medical, Inc.(crm-sylmar)",
+          "name": "ST. JUDE MEDICAL, INC.(CRM-SYLMAR)",
           "count": 2364
         },
         {
-          "name": "Abbott Medical (crm-sylmar)",
-          "count": 756
+          "name": "Abbott Medical (CRM-Sylmar)",
+          "count": 1578
         },
         {
           "name": "Abbott",
-          "count": 681
+          "count": 722
         },
         {
-          "name": "Abbott Medical (CRM-Sylmar)",
-          "count": 618
+          "name": "MicroPort CRM S.r.l.",
+          "count": 211
         }
       ],
       "topProblems": [
         {
           "name": "Premature Discharge of Battery",
-          "count": 11823
+          "count": 12721
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 3557
+          "count": 3710
         },
         {
           "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 2975
+          "count": 3065
         },
         {
           "name": "Over-Sensing",
-          "count": 2579
+          "count": 2692
         },
         {
           "name": "Interrogation Problem",
-          "count": 1677
+          "count": 1803
         }
       ]
     },
@@ -1350,52 +1346,52 @@
       "code": "CBK",
       "deviceName": "Ventilator, Continuous, Facility Use",
       "specialty": "Anesthesiology",
-      "total2025To2026": 27236,
-      "malfunctions": 26608,
-      "injuries": 462,
-      "deaths": 150,
+      "total2025To2026": 28422,
+      "malfunctions": 27757,
+      "injuries": 486,
+      "deaths": 153,
       "topManufacturers": [
         {
-          "name": "Respironics, INC.",
-          "count": 10632
+          "name": "Respironics, Inc.",
+          "count": 13865
         },
         {
-          "name": "Datex-ohmeda, INC.",
-          "count": 3249
+          "name": "Datex-Ohmeda, Inc.",
+          "count": 3973
         },
         {
           "name": "Maquet Critical Care AB",
-          "count": 2654
+          "count": 3258
         },
         {
-          "name": "Respironics, Inc.",
-          "count": 2652
+          "name": "Ventec Life Systems, Inc",
+          "count": 1841
         },
         {
-          "name": "Ventec Life Systems, INC",
-          "count": 1485
+          "name": "Hamilton Medical AG",
+          "count": 1608
         }
       ],
       "topProblems": [
         {
           "name": "Electrical /Electronic Property Problem",
-          "count": 4410
+          "count": 4783
         },
         {
           "name": "Failure to Calibrate",
-          "count": 2982
+          "count": 3083
         },
         {
           "name": "Mechanical Problem",
-          "count": 2697
+          "count": 2796
         },
         {
           "name": "Insufficient Flow or Under Infusion",
-          "count": 2275
+          "count": 2370
         },
         {
           "name": "Circuit Failure",
-          "count": 2144
+          "count": 2235
         }
       ]
     },
@@ -1403,52 +1399,52 @@
       "code": "NPT",
       "deviceName": "Aortic Valve, Prosthesis, Percutaneously Delivered",
       "specialty": "Unknown",
-      "total2025To2026": 23654,
-      "malfunctions": 5667,
-      "injuries": 15915,
-      "deaths": 2071,
+      "total2025To2026": 24836,
+      "malfunctions": 5939,
+      "injuries": 16765,
+      "deaths": 2130,
       "topManufacturers": [
         {
           "name": "Edwards Lifesciences",
-          "count": 5945
+          "count": 7627
         },
         {
-          "name": "Medtronic Mexico S. De R.l. De Cv",
-          "count": 5122
+          "name": "Medtronic Mexico S. De R.L. De CV",
+          "count": 6874
         },
         {
           "name": "Medtronic Heart Valves Division",
-          "count": 4388
+          "count": 4415
         },
         {
           "name": "Abbott Medical",
-          "count": 2441
+          "count": 3118
         },
         {
           "name": "Edwards Lifesciences LLC",
-          "count": 1342
+          "count": 1439
         }
       ],
       "topProblems": [
         {
           "name": "Patient Device Interaction Problem",
-          "count": 5659
+          "count": 5972
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 4353
+          "count": 4519
         },
         {
           "name": "Perivalvular Leak",
-          "count": 2964
+          "count": 3127
         },
         {
           "name": "Insufficient Device Problem Information",
-          "count": 2855
+          "count": 2981
         },
         {
-          "name": "Device Dislodged or Dislocated",
-          "count": 1679
+          "name": "Intravalvular regurgitation",
+          "count": 1750
         }
       ]
     },
@@ -1456,52 +1452,52 @@
       "code": "MKJ",
       "deviceName": "Automated External Defibrillators (Non-Wearable)",
       "specialty": "Cardiovascular",
-      "total2025To2026": 23373,
-      "malfunctions": 22800,
-      "injuries": 324,
-      "deaths": 234,
+      "total2025To2026": 24405,
+      "malfunctions": 23794,
+      "injuries": 348,
+      "deaths": 242,
       "topManufacturers": [
         {
           "name": "Zoll Medical Corporation",
-          "count": 8245
+          "count": 8706
         },
         {
-          "name": "Physio-control, INC. - 3015876",
-          "count": 4246
+          "name": "Physio-Control, Inc. - 3015876",
+          "count": 5097
         },
         {
           "name": "Defibtech, L.L.C.",
-          "count": 3455
+          "count": 4383
         },
         {
           "name": "Philips North America LLC",
-          "count": 1658
+          "count": 1921
         },
         {
-          "name": "Cardiac Science Corporation",
-          "count": 1391
+          "name": "CARDIAC SCIENCE CORPORATION",
+          "count": 1434
         }
       ],
       "topProblems": [
         {
           "name": "Failure to Power Up",
-          "count": 4384
+          "count": 4669
         },
         {
           "name": "Failure of Device to Self-Test",
-          "count": 2800
+          "count": 2852
         },
         {
           "name": "Unable to Obtain Readings",
-          "count": 2299
+          "count": 2392
         },
         {
           "name": "Premature Discharge of Battery",
-          "count": 1880
+          "count": 1962
         },
         {
           "name": "Defibrillation/Stimulation Problem",
-          "count": 1527
+          "count": 1591
         }
       ]
     },
@@ -1509,52 +1505,44 @@
       "code": "MVK",
       "deviceName": "Wearable Automated External Defibrillator",
       "specialty": "Unknown",
-      "total2025To2026": 22673,
-      "malfunctions": 15683,
-      "injuries": 6522,
-      "deaths": 466,
+      "total2025To2026": 23667,
+      "malfunctions": 16396,
+      "injuries": 6775,
+      "deaths": 494,
       "topManufacturers": [
         {
-          "name": "Zoll Manufacturing Corporation",
-          "count": 18466
-        },
-        {
           "name": "ZOLL Manufacturing Corporation",
-          "count": 3245
+          "count": 22622
         },
         {
-          "name": "Kestra Medical Technologies, INC.",
-          "count": 946
+          "name": "KESTRA MEDICAL TECHNOLOGIES, INC.",
+          "count": 1029
         },
         {
           "name": "Element Science, Inc.",
-          "count": 9
-        },
-        {
-          "name": "Element Science, INC.",
-          "count": 4
+          "count": 15
         }
       ],
       "topProblems": [
         {
           "name": "Circuit Failure",
-          "count": 4959
+          "count": 5223
         },
         {
           "name": "Battery Problem",
-          "count": 4410
+          "count": 4569
         },
         {
           "name": "Patient Device Interaction Problem",
-          "count": 3556
+          "count": 3682
         },
         {
           "name": "Incorrect Interpretation of Signal",
-          "count": 2128
+          "count": 2221
         },
         {
           "name": "Charging Problem",
-          "count": 1840
+          "count": 1906
         }
       ]
     },
@@ -1562,52 +1550,52 @@
       "code": "OZD",
       "deviceName": "Temporary Non-Roller Type Left Heart Support Blood Pump",
       "specialty": "Unknown",
-      "total2025To2026": 22425,
-      "malfunctions": 8444,
-      "injuries": 10271,
-      "deaths": 3708,
+      "total2025To2026": 23426,
+      "malfunctions": 8929,
+      "injuries": 10677,
+      "deaths": 3816,
       "topManufacturers": [
         {
-          "name": "Abiomed, INC.",
-          "count": 10396
-        },
-        {
-          "name": "Abiomed, INC. - 1220648",
-          "count": 8863
-        },
-        {
           "name": "Abiomed, Inc. - 1220648",
-          "count": 2825
+          "count": 12586
         },
         {
-          "name": "Abiomed, INC",
-          "count": 170
+          "name": "Abiomed, Inc.",
+          "count": 10772
         },
         {
-          "name": "Abiomed INC.",
-          "count": 46
+          "name": "Abiomed Europe GmbH - 3007904765",
+          "count": 45
+        },
+        {
+          "name": "ABIOMED",
+          "count": 5
+        },
+        {
+          "name": "TouchPoint Medical",
+          "count": 3
         }
       ],
       "topProblems": [
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 7273
-        },
-        {
-          "name": "Patient Device Interaction Problem",
-          "count": 2841
+          "count": 7548
         },
         {
           "name": "Device Sensing Problem",
-          "count": 2781
+          "count": 2899
+        },
+        {
+          "name": "Patient Device Interaction Problem",
+          "count": 2842
         },
         {
           "name": "Restricted Flow rate",
-          "count": 1754
+          "count": 1802
         },
         {
           "name": "Malposition of Device",
-          "count": 1684
+          "count": 1769
         }
       ]
     },
@@ -1615,52 +1603,52 @@
       "code": "GDW",
       "deviceName": "Staple, Implantable",
       "specialty": "General, Plastic Surgery",
-      "total2025To2026": 21310,
-      "malfunctions": 18481,
-      "injuries": 2716,
-      "deaths": 89,
+      "total2025To2026": 22321,
+      "malfunctions": 19363,
+      "injuries": 2831,
+      "deaths": 92,
       "topManufacturers": [
         {
-          "name": "Ethicon Endo-surgery, LLC.",
-          "count": 7596
+          "name": "Ethicon Endo-Surgery, LLC.",
+          "count": 9090
         },
         {
           "name": "Covidien Surgical",
-          "count": 3685
+          "count": 4820
         },
         {
           "name": "Covidien",
-          "count": 2753
+          "count": 3575
         },
         {
-          "name": "Covidien LP LLC North Haven",
-          "count": 1608
+          "name": "COVIDIEN LP LLC NORTH HAVEN",
+          "count": 1615
         },
         {
-          "name": "Ethicon Endo-Surgery, LLC.",
-          "count": 1081
+          "name": "US SURGICAL PUERTO RICO",
+          "count": 1010
         }
       ],
       "topProblems": [
         {
           "name": "Failure to Fire",
-          "count": 6726
+          "count": 7022
         },
         {
           "name": "Failure to Form Staple",
-          "count": 3345
+          "count": 3543
         },
         {
           "name": "Difficult to Open or Close",
-          "count": 2334
+          "count": 2429
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 2112
+          "count": 2189
         },
         {
           "name": "Misfire",
-          "count": 1915
+          "count": 2016
         }
       ]
     },
@@ -1668,52 +1656,52 @@
       "code": "NVY",
       "deviceName": "Permanent Defibrillator Electrodes",
       "specialty": "Unknown",
-      "total2025To2026": 21207,
-      "malfunctions": 10175,
-      "injuries": 10751,
-      "deaths": 191,
+      "total2025To2026": 22287,
+      "malfunctions": 10670,
+      "injuries": 11287,
+      "deaths": 203,
       "topManufacturers": [
         {
           "name": "Boston Scientific Corporation",
-          "count": 7253
-        },
-        {
-          "name": "St. Jude Medical, Inc.(crm-sylmar)",
-          "count": 3368
-        },
-        {
-          "name": "Biotronik Se & CO. Kg",
-          "count": 2587
+          "count": 7523
         },
         {
           "name": "Medtronic Puerto Rico Villalba",
-          "count": 2344
+          "count": 3507
         },
         {
-          "name": "Abbott",
-          "count": 999
+          "name": "ST. JUDE MEDICAL, INC.(CRM-SYLMAR)",
+          "count": 3368
+        },
+        {
+          "name": "Biotronik SE & Co. KG",
+          "count": 3212
+        },
+        {
+          "name": "Abbott Medical (CRM-Sylmar)",
+          "count": 2030
         }
       ],
       "topProblems": [
         {
           "name": "High impedance",
-          "count": 5838
+          "count": 6096
         },
         {
           "name": "Over-Sensing",
-          "count": 4976
+          "count": 5270
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 3181
+          "count": 3348
         },
         {
           "name": "Signal Artifact/Noise",
-          "count": 1970
+          "count": 2105
         },
         {
           "name": "Device Dislodged or Dislocated",
-          "count": 1854
+          "count": 1940
         }
       ]
     },
@@ -1721,52 +1709,52 @@
       "code": "LZG",
       "deviceName": "Pump, Infusion, Insulin",
       "specialty": "General Hospital",
-      "total2025To2026": 20992,
-      "malfunctions": 19713,
-      "injuries": 1238,
+      "total2025To2026": 21747,
+      "malfunctions": 20410,
+      "injuries": 1292,
       "deaths": 12,
       "topManufacturers": [
         {
           "name": "Insulet Corporation",
-          "count": 11617
-        },
-        {
-          "name": "Medtronic Puerto Rico Operations CO.",
-          "count": 6031
-        },
-        {
-          "name": "Insulet Corporation",
-          "count": 1741
+          "count": 13726
         },
         {
           "name": "Medtronic Puerto Rico Operations Co.",
-          "count": 1174
+          "count": 7576
         },
         {
-          "name": "Medtronic Minimed",
-          "count": 173
+          "name": "MEDTRONIC MINIMED",
+          "count": 182
+        },
+        {
+          "name": "ROCHE DIABETES CARE, INC.",
+          "count": 133
+        },
+        {
+          "name": "Tandem Diabetes Care",
+          "count": 58
         }
       ],
       "topProblems": [
         {
           "name": "Unintended Movement",
-          "count": 4854
+          "count": 4974
         },
         {
           "name": "Loss of or Failure to Bond",
-          "count": 4372
+          "count": 4482
         },
         {
           "name": "Obstruction of Flow",
-          "count": 2420
+          "count": 2552
         },
         {
           "name": "Material Twisted/Bent",
-          "count": 2252
+          "count": 2305
         },
         {
           "name": "Mechanical Problem",
-          "count": 2024
+          "count": 2131
         }
       ]
     }
@@ -1774,20 +1762,20 @@
   "topManufacturers": [
     {
       "slug": "dexcom-inc",
-      "name": "Dexcom, INC.",
+      "name": "Dexcom, Inc.",
       "queryTerm": "DEXCOM, INC.",
-      "total2025To2026": 554181,
-      "malfunctions": 626751,
-      "injuries": 13614,
-      "deaths": 77,
+      "total2025To2026": 660472,
+      "malfunctions": 645721,
+      "injuries": 14384,
+      "deaths": 78,
       "topProductCodes": [
         {
           "code": "QBJ",
-          "count": 637973
+          "count": 657714
         },
         {
           "code": "SAF",
-          "count": 2538
+          "count": 2599
         },
         {
           "code": "PQF",
@@ -1805,15 +1793,15 @@
       "topProblems": [
         {
           "name": "Wireless Communication Problem",
-          "count": 203908
+          "count": 214531
         },
         {
           "name": "Detachment of Device or Device Component",
-          "count": 89058
+          "count": 90380
         },
         {
           "name": "Low Readings",
-          "count": 66966
+          "count": 70420
         },
         {
           "name": "Protective Measures Problem",
@@ -1821,7 +1809,44 @@
         },
         {
           "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 31737
+          "count": 32219
+        }
+      ]
+    },
+    {
+      "slug": "nobel-biocare-ab-goteborg",
+      "name": "Nobel Biocare AB Göteborg",
+      "queryTerm": "NOBEL BIOCARE AB GÖTEBORG",
+      "total2025To2026": 479353,
+      "malfunctions": 527,
+      "injuries": 478826,
+      "deaths": 0,
+      "topProductCodes": [
+        {
+          "code": "DZE",
+          "count": 479353
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Failure to Osseointegrate",
+          "count": 305666
+        },
+        {
+          "name": "Loss of Osseointegration",
+          "count": 136801
+        },
+        {
+          "name": "Osseointegration Problem",
+          "count": 27605
+        },
+        {
+          "name": "Fracture",
+          "count": 5599
+        },
+        {
+          "name": "Migration",
+          "count": 3001
         }
       ]
     },
@@ -1829,52 +1854,48 @@
       "slug": "tandem-diabetes-care",
       "name": "Tandem Diabetes Care",
       "queryTerm": "TANDEM DIABETES CARE",
-      "total2025To2026": 384818,
-      "malfunctions": 401695,
-      "injuries": 49686,
+      "total2025To2026": 470223,
+      "malfunctions": 418532,
+      "injuries": 51624,
       "deaths": 67,
       "topProductCodes": [
         {
           "code": "QFG",
-          "count": 450490
+          "count": 469275
         },
         {
           "code": "OZO",
-          "count": 637
+          "count": 634
         },
         {
           "code": "OYC",
-          "count": 255
+          "count": 256
         },
         {
           "code": "LZG",
-          "count": 65
-        },
-        {
-          "code": "FPA",
-          "count": 2
+          "count": 58
         }
       ],
       "topProblems": [
         {
           "name": "Pumping Stopped",
-          "count": 177983
+          "count": 184243
         },
         {
           "name": "Obstruction of Flow",
-          "count": 40404
-        },
-        {
-          "name": "Charging Problem",
-          "count": 29054
+          "count": 42156
         },
         {
           "name": "Failure to Charge",
-          "count": 28587
+          "count": 30333
+        },
+        {
+          "name": "Charging Problem",
+          "count": 30235
         },
         {
           "name": "Incorrect Measurement",
-          "count": 24770
+          "count": 25697
         }
       ]
     },
@@ -1882,14 +1903,14 @@
       "slug": "institut-straumann-ag",
       "name": "Institut Straumann AG",
       "queryTerm": "INSTITUT STRAUMANN AG",
-      "total2025To2026": 356502,
+      "total2025To2026": 427742,
       "malfunctions": 0,
-      "injuries": 424567,
+      "injuries": 427742,
       "deaths": 0,
       "topProductCodes": [
         {
           "code": "DZE",
-          "count": 424511
+          "count": 427686
         },
         {
           "code": "OAT",
@@ -1907,76 +1928,23 @@
       "topProblems": [
         {
           "name": "Failure to Osseointegrate",
-          "count": 297274
+          "count": 299195
         },
         {
           "name": "Loss of Osseointegration",
-          "count": 100494
+          "count": 101220
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 19385
+          "count": 19806
         },
         {
           "name": "Fracture",
-          "count": 5049
+          "count": 5077
         },
         {
           "name": "Difficult to Insert",
-          "count": 2738
-        }
-      ]
-    },
-    {
-      "slug": "medtronic-puerto-rico-operations-co",
-      "name": "Medtronic Puerto Rico Operations CO.",
-      "queryTerm": "MEDTRONIC PUERTO RICO OPERATIONS CO.",
-      "total2025To2026": 281617,
-      "malfunctions": 274811,
-      "injuries": 50122,
-      "deaths": 306,
-      "topProductCodes": [
-        {
-          "code": "OZP",
-          "count": 227673
-        },
-        {
-          "code": "QFG",
-          "count": 17176
-        },
-        {
-          "code": "OYC",
-          "count": 17071
-        },
-        {
-          "code": "LGW",
-          "count": 13838
-        },
-        {
-          "code": "LKK",
-          "count": 10433
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Obstruction of Flow",
-          "count": 67193
-        },
-        {
-          "name": "Break",
-          "count": 39632
-        },
-        {
-          "name": "Battery Problem",
-          "count": 32047
-        },
-        {
-          "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 28685
-        },
-        {
-          "name": "Key or Button Unresponsive/not Working",
-          "count": 27022
+          "count": 2818
         }
       ]
     },
@@ -1984,309 +1952,105 @@
       "slug": "abbott-diabetes-care-inc",
       "name": "Abbott Diabetes Care Inc",
       "queryTerm": "Abbott Diabetes Care Inc",
-      "total2025To2026": 221776,
-      "malfunctions": 345602,
-      "injuries": 17095,
-      "deaths": 97,
+      "total2025To2026": 377934,
+      "malfunctions": 359390,
+      "injuries": 18370,
+      "deaths": 101,
       "topProductCodes": [
         {
           "code": "QBJ",
-          "count": 194757
+          "count": 206537
         },
         {
           "code": "QLG",
-          "count": 130630
+          "count": 133230
         },
         {
           "code": "PZE",
-          "count": 30305
+          "count": 30544
         },
         {
           "code": "NBW",
-          "count": 7051
+          "count": 7498
         },
         {
           "code": "SAF",
-          "count": 105
+          "count": 104
         }
       ],
       "topProblems": [
         {
           "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 272834
+          "count": 284171
         },
         {
           "name": "Low Readings",
-          "count": 37428
+          "count": 39141
         },
         {
           "name": "Device Alarm System",
-          "count": 20595
+          "count": 20883
         },
         {
           "name": "Detachment of Device or Device Component",
-          "count": 12749
+          "count": 13113
         },
         {
           "name": "Failure to Power Up",
-          "count": 6622
+          "count": 7019
         }
       ]
     },
     {
-      "slug": "aizu-olympus-co-ltd",
-      "name": "Aizu Olympus CO., LTD.",
-      "queryTerm": "AIZU OLYMPUS CO., LTD.",
-      "total2025To2026": 133799,
-      "malfunctions": 133039,
-      "injuries": 740,
-      "deaths": 25,
+      "slug": "medtronic-puerto-rico-operations-co",
+      "name": "Medtronic Puerto Rico Operations Co.",
+      "queryTerm": "MEDTRONIC PUERTO RICO OPERATIONS CO.",
+      "total2025To2026": 343682,
+      "malfunctions": 286102,
+      "injuries": 57251,
+      "deaths": 317,
       "topProductCodes": [
         {
-          "code": "FDS",
-          "count": 51835
+          "code": "OZP",
+          "count": 239146
         },
         {
-          "code": "FDF",
-          "count": 45947
+          "code": "QFG",
+          "count": 20113
         },
         {
-          "code": "EOQ",
-          "count": 13963
+          "code": "OYC",
+          "count": 17746
         },
         {
-          "code": "FDT",
-          "count": 12337
+          "code": "LGW",
+          "count": 14524
         },
         {
-          "code": "GCJ",
-          "count": 4625
+          "code": "LKK",
+          "count": 10854
         }
       ],
       "topProblems": [
         {
-          "name": "Failure to Clean Adequately",
-          "count": 32290
-        },
-        {
-          "name": "Communication or Transmission Problem",
-          "count": 17013
-        },
-        {
-          "name": "No Display/Image",
-          "count": 16330
-        },
-        {
-          "name": "Poor Quality Image",
-          "count": 15008
-        },
-        {
-          "name": "Device Reprocessing Problem",
-          "count": 10307
-        }
-      ]
-    },
-    {
-      "slug": "jjgc-s-a",
-      "name": "Jjgc S.A.",
-      "queryTerm": "JJGC S.A.",
-      "total2025To2026": 126488,
-      "malfunctions": 0,
-      "injuries": 126488,
-      "deaths": 0,
-      "topProductCodes": [
-        {
-          "code": "DZE",
-          "count": 126473
-        },
-        {
-          "code": "OAT",
-          "count": 13
-        },
-        {
-          "code": "DZA",
-          "count": 2
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Failure to Osseointegrate",
-          "count": 101112
-        },
-        {
-          "name": "Loss of Osseointegration",
-          "count": 17121
-        },
-        {
-          "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 5891
-        },
-        {
-          "name": "Difficult to Insert",
-          "count": 1500
-        },
-        {
-          "name": "Fracture",
-          "count": 1015
-        }
-      ]
-    },
-    {
-      "slug": "respironics-inc",
-      "name": "Respironics, INC.",
-      "queryTerm": "RESPIRONICS, INC.",
-      "total2025To2026": 126103,
-      "malfunctions": 130240,
-      "injuries": 6212,
-      "deaths": 1221,
-      "topProductCodes": [
-        {
-          "code": "BZD",
-          "count": 110032
-        },
-        {
-          "code": "CBK",
-          "count": 13296
-        },
-        {
-          "code": "MNT",
-          "count": 8119
-        },
-        {
-          "code": "MNS",
-          "count": 5697
-        },
-        {
-          "code": "CAW",
-          "count": 416
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Degraded",
-          "count": 112594
-        },
-        {
-          "name": "Electrical /Electronic Property Problem",
-          "count": 7732
-        },
-        {
-          "name": "Contamination",
-          "count": 6745
-        },
-        {
-          "name": "Circuit Failure",
-          "count": 4685
-        },
-        {
-          "name": "Failure to Calibrate",
-          "count": 2943
-        }
-      ]
-    },
-    {
-      "slug": "boston-scientific-corporation",
-      "name": "Boston Scientific Corporation",
-      "queryTerm": "BOSTON SCIENTIFIC CORPORATION",
-      "total2025To2026": 123937,
-      "malfunctions": 63187,
-      "injuries": 59245,
-      "deaths": 1567,
-      "topProductCodes": [
-        {
-          "code": "LWP",
-          "count": 23228
-        },
-        {
-          "code": "LWS",
-          "count": 19093
-        },
-        {
-          "code": "NVN",
-          "count": 11657
-        },
-        {
-          "code": "NVY",
-          "count": 7255
-        },
-        {
-          "code": "NIK",
-          "count": 4518
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 27047
-        },
-        {
-          "name": "Premature Discharge of Battery",
-          "count": 15786
-        },
-        {
-          "name": "Over-Sensing",
-          "count": 12156
-        },
-        {
-          "name": "High impedance",
-          "count": 12066
-        },
-        {
-          "name": "Signal Artifact/Noise",
-          "count": 8701
-        }
-      ]
-    },
-    {
-      "slug": "carefusion-303-inc",
-      "name": "Carefusion 303, INC.",
-      "queryTerm": "CAREFUSION 303, INC.",
-      "total2025To2026": 120880,
-      "malfunctions": 120705,
-      "injuries": 105,
-      "deaths": 25,
-      "topProductCodes": [
-        {
-          "code": "BRY",
-          "count": 104120
-        },
-        {
-          "code": "FRN",
-          "count": 15894
-        },
-        {
-          "code": "CCK",
-          "count": 561
-        },
-        {
-          "code": "MEA",
-          "count": 361
-        },
-        {
-          "code": "BRY",
-          "count": 1
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Mechanical Problem",
-          "count": 20415
-        },
-        {
-          "name": "Application Program Problem",
-          "count": 12344
-        },
-        {
-          "name": "Loose or Intermittent Connection",
-          "count": 11420
-        },
-        {
-          "name": "Circuit Failure",
-          "count": 10713
+          "name": "Obstruction of Flow",
+          "count": 70384
         },
         {
           "name": "Break",
-          "count": 10407
+          "count": 40822
+        },
+        {
+          "name": "Adverse Event Without Identified Device or Use Problem",
+          "count": 33881
+        },
+        {
+          "name": "Battery Problem",
+          "count": 33796
+        },
+        {
+          "name": "Key or Button Unresponsive/not Working",
+          "count": 28473
         }
       ]
     },
@@ -2294,18 +2058,18 @@
       "slug": "insulet-corporation",
       "name": "Insulet Corporation",
       "queryTerm": "INSULET CORPORATION",
-      "total2025To2026": 114238,
-      "malfunctions": 130332,
-      "injuries": 15012,
-      "deaths": 147,
+      "total2025To2026": 154285,
+      "malfunctions": 137895,
+      "injuries": 16117,
+      "deaths": 152,
       "topProductCodes": [
         {
           "code": "QFG",
-          "count": 132207
+          "count": 140541
         },
         {
           "code": "LZG",
-          "count": 13358
+          "count": 13726
         },
         {
           "code": "KGX",
@@ -2323,152 +2087,99 @@
       "topProblems": [
         {
           "name": "Unintended Movement",
-          "count": 69638
+          "count": 73584
         },
         {
           "name": "Loss of or Failure to Bond",
-          "count": 64227
+          "count": 67823
         },
         {
           "name": "Material Twisted/Bent",
-          "count": 24086
+          "count": 25507
         },
         {
           "name": "Fluid/Blood Leak",
-          "count": 18166
+          "count": 19614
         },
         {
           "name": "Insufficient Device Problem Information",
-          "count": 15865
+          "count": 17101
         }
       ]
     },
     {
-      "slug": "medtronic-minimed",
-      "name": "Medtronic Minimed",
-      "queryTerm": "MEDTRONIC MINIMED",
-      "total2025To2026": 106871,
-      "malfunctions": 103800,
-      "injuries": 3039,
-      "deaths": 37,
+      "slug": "unomedical-devices-s-a-de-c-v",
+      "name": "Unomedical Devices S.A de C.V",
+      "queryTerm": "Unomedical Devices S.A de C.V",
+      "total2025To2026": 147268,
+      "malfunctions": 87648,
+      "injuries": 59275,
+      "deaths": 341,
       "topProductCodes": [
         {
-          "code": "PQF",
-          "count": 56722
+          "code": "FPA",
+          "count": 146989
         },
         {
-          "code": "OZP",
-          "count": 23822
+          "code": "FOZ",
+          "count": 176
         },
         {
-          "code": "PKU",
-          "count": 12300
+          "code": "FAP",
+          "count": 40
         },
         {
-          "code": "SFI",
-          "count": 5721
+          "code": "PFA",
+          "count": 37
         },
         {
-          "code": "MDS",
-          "count": 4577
+          "code": "FDA",
+          "count": 20
         }
       ],
       "topProblems": [
         {
-          "name": "Wireless Communication Problem",
-          "count": 76742
+          "name": "Premature Separation",
+          "count": 41069
         },
         {
-          "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 22872
+          "name": "Loss of or Failure to Bond",
+          "count": 37440
         },
         {
-          "name": "Calibration Problem",
-          "count": 5586
+          "name": "Material Twisted/Bent",
+          "count": 25522
         },
         {
-          "name": "Display or Visual Feedback Problem",
-          "count": 2319
+          "name": "Adverse Event Without Identified Device or Use Problem",
+          "count": 21579
         },
         {
-          "name": "Battery Problem",
-          "count": 2098
-        }
-      ]
-    },
-    {
-      "slug": "intuitive-surgical-inc",
-      "name": "Intuitive Surgical, INC",
-      "queryTerm": "INTUITIVE SURGICAL, INC",
-      "total2025To2026": 93562,
-      "malfunctions": 89053,
-      "injuries": 4981,
-      "deaths": 254,
-      "topProductCodes": [
-        {
-          "code": "NAY",
-          "count": 91608
-        },
-        {
-          "code": "GDW",
-          "count": 926
-        },
-        {
-          "code": "GCJ",
-          "count": 892
-        },
-        {
-          "code": "EOQ",
-          "count": 774
-        },
-        {
-          "code": "GEI",
-          "count": 157
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Material Split, Cut or Torn",
-          "count": 44405
-        },
-        {
-          "name": "Material Frayed",
-          "count": 9706
-        },
-        {
-          "name": "Material Fragmentation",
-          "count": 4534
-        },
-        {
-          "name": "Visual Prompts will not Clear",
-          "count": 4524
-        },
-        {
-          "name": "Break",
-          "count": 4016
+          "name": "Complete Blockage",
+          "count": 16135
         }
       ]
     },
     {
       "slug": "abbott-diabetes-care-ltd",
-      "name": "Abbott Diabetes Care LTD",
+      "name": "Abbott Diabetes Care Ltd",
       "queryTerm": "ABBOTT DIABETES CARE LTD",
-      "total2025To2026": 84767,
-      "malfunctions": 136479,
-      "injuries": 3855,
-      "deaths": 36,
+      "total2025To2026": 141235,
+      "malfunctions": 137210,
+      "injuries": 3984,
+      "deaths": 37,
       "topProductCodes": [
         {
           "code": "QBJ",
-          "count": 130933
+          "count": 131310
         },
         {
           "code": "QLG",
-          "count": 9129
+          "count": 9828
         },
         {
           "code": "PZE",
-          "count": 279
+          "count": 64
         },
         {
           "code": "PJT",
@@ -2482,152 +2193,560 @@
       "topProblems": [
         {
           "name": "Low Readings",
-          "count": 67857
+          "count": 67958
         },
         {
           "name": "Incorrect, Inadequate or Imprecise Result or Readings",
-          "count": 59173
+          "count": 59806
         },
         {
           "name": "Device Alarm System",
-          "count": 9356
+          "count": 9423
         },
         {
           "name": "Detachment of Device or Device Component",
-          "count": 1457
+          "count": 1469
         },
         {
           "name": "High Readings",
-          "count": 608
+          "count": 643
+        }
+      ]
+    },
+    {
+      "slug": "aizu-olympus-co-ltd",
+      "name": "AIZU OLYMPUS CO., LTD.",
+      "queryTerm": "AIZU OLYMPUS CO., LTD.",
+      "total2025To2026": 141209,
+      "malfunctions": 140430,
+      "injuries": 750,
+      "deaths": 27,
+      "topProductCodes": [
+        {
+          "code": "FDS",
+          "count": 54839
+        },
+        {
+          "code": "FDF",
+          "count": 48380
+        },
+        {
+          "code": "EOQ",
+          "count": 14711
+        },
+        {
+          "code": "FDT",
+          "count": 13149
+        },
+        {
+          "code": "GCJ",
+          "count": 4822
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Failure to Clean Adequately",
+          "count": 33736
+        },
+        {
+          "name": "Communication or Transmission Problem",
+          "count": 18109
+        },
+        {
+          "name": "No Display/Image",
+          "count": 17388
+        },
+        {
+          "name": "Poor Quality Image",
+          "count": 15775
+        },
+        {
+          "name": "Device Reprocessing Problem",
+          "count": 11155
+        }
+      ]
+    },
+    {
+      "slug": "respironics-inc",
+      "name": "Respironics, Inc.",
+      "queryTerm": "RESPIRONICS, INC.",
+      "total2025To2026": 138892,
+      "malfunctions": 131489,
+      "injuries": 6184,
+      "deaths": 1217,
+      "topProductCodes": [
+        {
+          "code": "BZD",
+          "count": 110349
+        },
+        {
+          "code": "CBK",
+          "count": 13865
+        },
+        {
+          "code": "MNT",
+          "count": 8394
+        },
+        {
+          "code": "MNS",
+          "count": 5733
+        },
+        {
+          "code": "CAW",
+          "count": 430
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Degraded",
+          "count": 113037
+        },
+        {
+          "name": "Electrical /Electronic Property Problem",
+          "count": 8185
+        },
+        {
+          "name": "Contamination",
+          "count": 6749
+        },
+        {
+          "name": "Circuit Failure",
+          "count": 4853
+        },
+        {
+          "name": "Failure to Calibrate",
+          "count": 3042
+        }
+      ]
+    },
+    {
+      "slug": "boston-scientific-corporation",
+      "name": "Boston Scientific Corporation",
+      "queryTerm": "BOSTON SCIENTIFIC CORPORATION",
+      "total2025To2026": 129383,
+      "malfunctions": 66462,
+      "injuries": 61251,
+      "deaths": 1610,
+      "topProductCodes": [
+        {
+          "code": "LWP",
+          "count": 24568
+        },
+        {
+          "code": "LWS",
+          "count": 19914
+        },
+        {
+          "code": "NVN",
+          "count": 12152
+        },
+        {
+          "code": "NVY",
+          "count": 7523
+        },
+        {
+          "code": "NIK",
+          "count": 4728
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Adverse Event Without Identified Device or Use Problem",
+          "count": 27997
+        },
+        {
+          "name": "Premature Discharge of Battery",
+          "count": 16844
+        },
+        {
+          "name": "Over-Sensing",
+          "count": 12744
+        },
+        {
+          "name": "High impedance",
+          "count": 12567
+        },
+        {
+          "name": "Signal Artifact/Noise",
+          "count": 9131
+        }
+      ]
+    },
+    {
+      "slug": "jjgc-s-a",
+      "name": "JJGC S.A.",
+      "queryTerm": "JJGC S.A.",
+      "total2025To2026": 127366,
+      "malfunctions": 0,
+      "injuries": 127366,
+      "deaths": 0,
+      "topProductCodes": [
+        {
+          "code": "DZE",
+          "count": 127351
+        },
+        {
+          "code": "OAT",
+          "count": 13
+        },
+        {
+          "code": "DZA",
+          "count": 2
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Failure to Osseointegrate",
+          "count": 101618
+        },
+        {
+          "name": "Loss of Osseointegration",
+          "count": 17367
+        },
+        {
+          "name": "Adverse Event Without Identified Device or Use Problem",
+          "count": 5975
+        },
+        {
+          "name": "Difficult to Insert",
+          "count": 1535
+        },
+        {
+          "name": "Fracture",
+          "count": 1023
+        }
+      ]
+    },
+    {
+      "slug": "carefusion-303-inc",
+      "name": "CareFusion 303, INC.",
+      "queryTerm": "CAREFUSION 303, INC.",
+      "total2025To2026": 126598,
+      "malfunctions": 126366,
+      "injuries": 99,
+      "deaths": 29,
+      "topProductCodes": [
+        {
+          "code": "BRY",
+          "count": 106377
+        },
+        {
+          "code": "FRN",
+          "count": 19131
+        },
+        {
+          "code": "CCK",
+          "count": 677
+        },
+        {
+          "code": "MEA",
+          "count": 411
+        },
+        {
+          "code": "DQA",
+          "count": 1
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Mechanical Problem",
+          "count": 21401
+        },
+        {
+          "name": "Application Program Problem",
+          "count": 12578
+        },
+        {
+          "name": "Loose or Intermittent Connection",
+          "count": 11461
+        },
+        {
+          "name": "Break",
+          "count": 11210
+        },
+        {
+          "name": "Circuit Failure",
+          "count": 11013
+        }
+      ]
+    },
+    {
+      "slug": "medtronic-minimed",
+      "name": "Medtronic Minimed",
+      "queryTerm": "MEDTRONIC MINIMED",
+      "total2025To2026": 110392,
+      "malfunctions": 106937,
+      "injuries": 3416,
+      "deaths": 37,
+      "topProductCodes": [
+        {
+          "code": "PQF",
+          "count": 57905
+        },
+        {
+          "code": "OZP",
+          "count": 24332
+        },
+        {
+          "code": "PKU",
+          "count": 12320
+        },
+        {
+          "code": "SFI",
+          "count": 6680
+        },
+        {
+          "code": "MDS",
+          "count": 4752
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Wireless Communication Problem",
+          "count": 78824
+        },
+        {
+          "name": "Incorrect, Inadequate or Imprecise Result or Readings",
+          "count": 23649
+        },
+        {
+          "name": "Calibration Problem",
+          "count": 5779
+        },
+        {
+          "name": "Display or Visual Feedback Problem",
+          "count": 2358
+        },
+        {
+          "name": "Battery Problem",
+          "count": 2148
+        }
+      ]
+    },
+    {
+      "slug": "intuitive-surgical-inc",
+      "name": "Intuitive Surgical Inc",
+      "queryTerm": "INTUITIVE SURGICAL, INC",
+      "total2025To2026": 97549,
+      "malfunctions": 91968,
+      "injuries": 5204,
+      "deaths": 264,
+      "topProductCodes": [
+        {
+          "code": "NAY",
+          "count": 94595
+        },
+        {
+          "code": "GDW",
+          "count": 972
+        },
+        {
+          "code": "GCJ",
+          "count": 950
+        },
+        {
+          "code": "EOQ",
+          "count": 832
+        },
+        {
+          "code": "GEI",
+          "count": 175
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Material Split, Cut or Torn",
+          "count": 45415
+        },
+        {
+          "name": "Material Frayed",
+          "count": 10040
+        },
+        {
+          "name": "Visual Prompts will not Clear",
+          "count": 4787
+        },
+        {
+          "name": "Material Fragmentation",
+          "count": 4613
+        },
+        {
+          "name": "Output Problem",
+          "count": 4263
         }
       ]
     },
     {
       "slug": "unomedical-a-s",
-      "name": "Unomedical A/s",
+      "name": "UNOMEDICAL A/S",
       "queryTerm": "UNOMEDICAL A/S",
-      "total2025To2026": 78769,
-      "malfunctions": 57463,
-      "injuries": 21247,
-      "deaths": 69,
+      "total2025To2026": 90512,
+      "malfunctions": 65925,
+      "injuries": 24510,
+      "deaths": 72,
       "topProductCodes": [
         {
           "code": "FPA",
-          "count": 78743
-        },
-        {
-          "code": "PFA",
-          "count": 24
+          "count": 90472
         },
         {
           "code": "FDA",
-          "count": 13
+          "count": 19
+        },
+        {
+          "code": "PFA",
+          "count": 16
         },
         {
           "code": "FAP",
           "count": 3
         },
         {
-          "code": "FOA",
-          "count": 1
+          "code": "FOZ",
+          "count": 2
         }
       ],
       "topProblems": [
         {
           "name": "Premature Separation",
-          "count": 37718
+          "count": 43594
         },
         {
           "name": "Loss of or Failure to Bond",
-          "count": 34827
+          "count": 40726
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 15891
+          "count": 18337
         },
         {
           "name": "Use of Incorrect Control/Treatment Settings",
-          "count": 7251
+          "count": 8517
         },
         {
-          "name": "Leak/Splash",
-          "count": 4784
+          "name": "Fluid/Blood Leak",
+          "count": 5299
         }
       ]
     },
     {
-      "slug": "unomedical-devices-s-a-de-c-v",
-      "name": "Unomedical Devices S.A de C.V",
-      "queryTerm": "Unomedical Devices S.A de C.V",
-      "total2025To2026": 65128,
-      "malfunctions": 76585,
-      "injuries": 51181,
-      "deaths": 324,
+      "slug": "medtronic-inc",
+      "name": "Medtronic, Inc.",
+      "queryTerm": "MEDTRONIC, INC.",
+      "total2025To2026": 79578,
+      "malfunctions": 74894,
+      "injuries": 4241,
+      "deaths": 405,
       "topProductCodes": [
         {
-          "code": "FPA",
-          "count": 127835
+          "code": "OSR",
+          "count": 67800
         },
         {
-          "code": "FOZ",
-          "count": 150
+          "code": "DTB",
+          "count": 1606
         },
         {
-          "code": "FAP",
-          "count": 40
+          "code": "KRG",
+          "count": 1350
         },
         {
-          "code": "PFA",
-          "count": 38
+          "code": "DTC",
+          "count": 1295
         },
         {
-          "code": "FDA",
-          "count": 18
+          "code": "DTE",
+          "count": 1143
         }
       ],
       "topProblems": [
         {
-          "name": "Premature Separation",
-          "count": 35540
+          "name": "Computer Software Problem",
+          "count": 52549
         },
         {
-          "name": "Loss of or Failure to Bond",
-          "count": 31930
+          "name": "Computer Operating System Problem",
+          "count": 44107
         },
         {
-          "name": "Material Twisted/Bent",
-          "count": 22488
+          "name": "Display or Visual Feedback Problem",
+          "count": 2598
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 19020
+          "count": 2091
         },
         {
-          "name": "Complete Blockage",
-          "count": 13683
+          "name": "Communication or Transmission Problem",
+          "count": 1101
+        }
+      ]
+    },
+    {
+      "slug": "beta-bionics-inc",
+      "name": "Beta Bionics, Inc.",
+      "queryTerm": "BETA BIONICS INC.",
+      "total2025To2026": 77154,
+      "malfunctions": 59829,
+      "injuries": 17282,
+      "deaths": 42,
+      "topProductCodes": [
+        {
+          "code": "QFG",
+          "count": 76416
+        },
+        {
+          "code": "FPA",
+          "count": 736
+        },
+        {
+          "code": "QJI",
+          "count": 2
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Insufficient Device Problem Information",
+          "count": 22641
+        },
+        {
+          "name": "Improper or Incorrect Procedure or Method",
+          "count": 16899
+        },
+        {
+          "name": "Intermittent Communication Failure",
+          "count": 8560
+        },
+        {
+          "name": "Fracture",
+          "count": 4536
+        },
+        {
+          "name": "Key or Button Unresponsive/not Working",
+          "count": 2973
         }
       ]
     },
     {
       "slug": "mis-implants-technologies-ltd",
-      "name": "Mis Implants Technologies LTD.",
+      "name": "MIS Implants Technologies Ltd.",
       "queryTerm": "MIS IMPLANTS TECHNOLOGIES LTD.",
-      "total2025To2026": 65013,
-      "malfunctions": 152,
-      "injuries": 72277,
+      "total2025To2026": 75749,
+      "malfunctions": 159,
+      "injuries": 75589,
       "deaths": 0,
       "topProductCodes": [
         {
           "code": "DZE",
-          "count": 72176
+          "count": 75479
         },
         {
           "code": "NHA",
-          "count": 151
+          "count": 162
         },
         {
           "code": "NDP",
-          "count": 96
+          "count": 102
         },
         {
           "code": "DEZ",
@@ -2641,152 +2760,46 @@
       "topProblems": [
         {
           "name": "Failure to Osseointegrate",
-          "count": 67924
+          "count": 68906
         },
         {
           "name": "Loss of Osseointegration",
-          "count": 3979
+          "count": 5643
         },
         {
           "name": "Osseointegration Problem",
-          "count": 185
+          "count": 833
         },
         {
           "name": "Fracture",
-          "count": 162
+          "count": 175
         },
         {
           "name": "Mechanical Problem",
-          "count": 52
-        }
-      ]
-    },
-    {
-      "slug": "shirakawa-olympus-co-ltd",
-      "name": "Shirakawa Olympus CO., LTD.",
-      "queryTerm": "SHIRAKAWA OLYMPUS CO., LTD.",
-      "total2025To2026": 64758,
-      "malfunctions": 64461,
-      "injuries": 292,
-      "deaths": 7,
-      "topProductCodes": [
-        {
-          "code": "FET",
-          "count": 28860
-        },
-        {
-          "code": "ODG",
-          "count": 10214
-        },
-        {
-          "code": "FAJ",
-          "count": 7683
-        },
-        {
-          "code": "PSV",
-          "count": 4920
-        },
-        {
-          "code": "NWB",
-          "count": 4670
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "No Display/Image",
-          "count": 11312
-        },
-        {
-          "name": "Detachment of Device or Device Component",
-          "count": 9295
-        },
-        {
-          "name": "Poor Quality Image",
-          "count": 7551
-        },
-        {
-          "name": "Communication or Transmission Problem",
-          "count": 6510
-        },
-        {
-          "name": "Material Split, Cut or Torn",
-          "count": 3182
-        }
-      ]
-    },
-    {
-      "slug": "medtronic-inc",
-      "name": "Medtronic, INC.",
-      "queryTerm": "MEDTRONIC, INC.",
-      "total2025To2026": 62118,
-      "malfunctions": 74597,
-      "injuries": 4106,
-      "deaths": 381,
-      "topProductCodes": [
-        {
-          "code": "OSR",
-          "count": 67662
-        },
-        {
-          "code": "DTB",
-          "count": 1581
-        },
-        {
-          "code": "KRG",
-          "count": 1322
-        },
-        {
-          "code": "DTC",
-          "count": 1245
-        },
-        {
-          "code": "DTE",
-          "count": 1090
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Computer Software Problem",
-          "count": 52460
-        },
-        {
-          "name": "Computer Operating System Problem",
-          "count": 44085
-        },
-        {
-          "name": "Display or Visual Feedback Problem",
-          "count": 2587
-        },
-        {
-          "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 1972
-        },
-        {
-          "name": "Communication or Transmission Problem",
-          "count": 1081
+          "count": 57
         }
       ]
     },
     {
       "slug": "dentsply-implants-manufacturing-gmbh",
-      "name": "Dentsply Implants Manufacturing GMBH",
+      "name": "Dentsply Implants Manufacturing GmbH",
       "queryTerm": "DENTSPLY IMPLANTS MANUFACTURING GMBH",
-      "total2025To2026": 59832,
-      "malfunctions": 1014,
-      "injuries": 69536,
+      "total2025To2026": 74413,
+      "malfunctions": 1049,
+      "injuries": 73351,
       "deaths": 0,
       "topProductCodes": [
         {
           "code": "DZE",
-          "count": 68987
+          "count": 72612
         },
         {
           "code": "NHA",
-          "count": 930
+          "count": 1020
         },
         {
           "code": "NDP",
-          "count": 636
+          "count": 770
         },
         {
           "code": "EJL",
@@ -2800,15 +2813,15 @@
       "topProblems": [
         {
           "name": "Failure to Osseointegrate",
-          "count": 39039
+          "count": 40899
         },
         {
           "name": "Loss of Osseointegration",
-          "count": 24910
+          "count": 26165
         },
         {
           "name": "Fracture",
-          "count": 5431
+          "count": 6025
         },
         {
           "name": "Off-Label Use",
@@ -2816,7 +2829,60 @@
         },
         {
           "name": "Mechanical Problem",
-          "count": 278
+          "count": 304
+        }
+      ]
+    },
+    {
+      "slug": "shirakawa-olympus-co-ltd",
+      "name": "SHIRAKAWA OLYMPUS CO., LTD.",
+      "queryTerm": "SHIRAKAWA OLYMPUS CO., LTD.",
+      "total2025To2026": 67888,
+      "malfunctions": 67581,
+      "injuries": 299,
+      "deaths": 7,
+      "topProductCodes": [
+        {
+          "code": "FET",
+          "count": 30288
+        },
+        {
+          "code": "ODG",
+          "count": 10780
+        },
+        {
+          "code": "FAJ",
+          "count": 8024
+        },
+        {
+          "code": "PSV",
+          "count": 5146
+        },
+        {
+          "code": "NWB",
+          "count": 4886
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "No Display/Image",
+          "count": 11917
+        },
+        {
+          "name": "Detachment of Device or Device Component",
+          "count": 9768
+        },
+        {
+          "name": "Poor Quality Image",
+          "count": 7967
+        },
+        {
+          "name": "Communication or Transmission Problem",
+          "count": 6899
+        },
+        {
+          "name": "Material Split, Cut or Torn",
+          "count": 3332
         }
       ]
     },
@@ -2824,67 +2890,243 @@
       "slug": "medline-industries-lp",
       "name": "Medline Industries, LP",
       "queryTerm": "Medline Industries, LP",
-      "total2025To2026": 52417,
-      "malfunctions": 60529,
-      "injuries": 1115,
-      "deaths": 28,
+      "total2025To2026": 62675,
+      "malfunctions": 61256,
+      "injuries": 1119,
+      "deaths": 29,
       "topProductCodes": [
         {
           "code": "ITJ",
-          "count": 12640
+          "count": 12842
         },
         {
           "code": "IOR",
-          "count": 6294
+          "count": 6376
         },
         {
           "code": "DXN",
-          "count": 5043
+          "count": 5139
         },
         {
           "code": "LLI",
-          "count": 4084
+          "count": 4376
         },
         {
           "code": "BTI",
-          "count": 3449
+          "count": 3541
         }
       ],
       "topProblems": [
         {
           "name": "Fracture",
-          "count": 9357
+          "count": 9444
         },
         {
           "name": "Material Twisted/Bent",
-          "count": 5722
+          "count": 5787
         },
         {
           "name": "Electrical /Electronic Property Problem",
-          "count": 4160
+          "count": 4310
         },
         {
           "name": "Activation Problem",
-          "count": 2490
+          "count": 2496
         },
         {
-          "name": "Loose or Intermittent Connection",
+          "name": "Detachment of Device or Device Component",
           "count": 2462
         }
       ]
     },
     {
+      "slug": "medtronic-puerto-rico-villalba",
+      "name": "Medtronic Puerto Rico Villalba",
+      "queryTerm": "MEDTRONIC PUERTO RICO VILLALBA",
+      "total2025To2026": 55168,
+      "malfunctions": 30551,
+      "injuries": 24153,
+      "deaths": 458,
+      "topProductCodes": [
+        {
+          "code": "DTB",
+          "count": 29245
+        },
+        {
+          "code": "LWS",
+          "count": 9940
+        },
+        {
+          "code": "NVN",
+          "count": 7758
+        },
+        {
+          "code": "OJX",
+          "count": 3574
+        },
+        {
+          "code": "NVY",
+          "count": 3507
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Under-Sensing",
+          "count": 13166
+        },
+        {
+          "name": "Over-Sensing",
+          "count": 11661
+        },
+        {
+          "name": "Adverse Event Without Identified Device or Use Problem",
+          "count": 8597
+        },
+        {
+          "name": "High Capture Threshold",
+          "count": 8271
+        },
+        {
+          "name": "Pacing Problem",
+          "count": 6670
+        }
+      ]
+    },
+    {
+      "slug": "nobel-biocare-ab",
+      "name": "Nobel Biocare AB",
+      "queryTerm": "Nobel Biocare AB",
+      "total2025To2026": 51822,
+      "malfunctions": 1,
+      "injuries": 51820,
+      "deaths": 0,
+      "topProductCodes": [
+        {
+          "code": "DZE",
+          "count": 51822
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Failure to Osseointegrate",
+          "count": 33903
+        },
+        {
+          "name": "Loss of Osseointegration",
+          "count": 13970
+        },
+        {
+          "name": "Osseointegration Problem",
+          "count": 3011
+        },
+        {
+          "name": "Fracture",
+          "count": 592
+        },
+        {
+          "name": "Migration",
+          "count": 295
+        }
+      ]
+    },
+    {
+      "slug": "biohorizons-inc",
+      "name": "BioHorizons Inc.",
+      "queryTerm": "BIOHORIZONS INC.",
+      "total2025To2026": 45377,
+      "malfunctions": 0,
+      "injuries": 45377,
+      "deaths": 0,
+      "topProductCodes": [
+        {
+          "code": "DZE",
+          "count": 45377
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Failure to Osseointegrate",
+          "count": 36363
+        },
+        {
+          "name": "Use of Device Problem",
+          "count": 10038
+        },
+        {
+          "name": "Fracture",
+          "count": 347
+        },
+        {
+          "name": "Connection Problem",
+          "count": 23
+        },
+        {
+          "name": "Manufacturing, Packaging or Shipping Problem",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "slug": "allergan-costa-rica",
+      "name": "Allergan (Costa Rica)",
+      "queryTerm": "ALLERGAN (COSTA RICA)",
+      "total2025To2026": 44042,
+      "malfunctions": 291,
+      "injuries": 43748,
+      "deaths": 3,
+      "topProductCodes": [
+        {
+          "code": "FTR",
+          "count": 32795
+        },
+        {
+          "code": "FWM",
+          "count": 10852
+        },
+        {
+          "code": "LCJ",
+          "count": 317
+        },
+        {
+          "code": "MRD",
+          "count": 65
+        }
+      ],
+      "topProblems": [
+        {
+          "name": "Device Appears to Trigger Rejection",
+          "count": 18885
+        },
+        {
+          "name": "Material Rupture",
+          "count": 18290
+        },
+        {
+          "name": "Fluid/Blood Leak",
+          "count": 6766
+        },
+        {
+          "name": "Adverse Event Without Identified Device or Use Problem",
+          "count": 2156
+        },
+        {
+          "name": "Migration",
+          "count": 1435
+        }
+      ]
+    },
+    {
       "slug": "carefusion-sd",
-      "name": "Carefusion Sd",
+      "name": "CAREFUSION SD",
       "queryTerm": "CAREFUSION SD",
-      "total2025To2026": 44041,
-      "malfunctions": 43815,
+      "total2025To2026": 44039,
+      "malfunctions": 43813,
       "injuries": 173,
       "deaths": 53,
       "topProductCodes": [
         {
           "code": "FRN",
-          "count": 41847
+          "count": 41845
         },
         {
           "code": "CCK",
@@ -2922,232 +3164,7 @@
         },
         {
           "name": "Corroded",
-          "count": 4319
-        }
-      ]
-    },
-    {
-      "slug": "medtronic-puerto-rico-villalba",
-      "name": "Medtronic Puerto Rico Villalba",
-      "queryTerm": "MEDTRONIC PUERTO RICO VILLALBA",
-      "total2025To2026": 41125,
-      "malfunctions": 28445,
-      "injuries": 22825,
-      "deaths": 443,
-      "topProductCodes": [
-        {
-          "code": "DTB",
-          "count": 27471
-        },
-        {
-          "code": "LWS",
-          "count": 9403
-        },
-        {
-          "code": "NVN",
-          "count": 7217
-        },
-        {
-          "code": "OJX",
-          "count": 3362
-        },
-        {
-          "code": "NVY",
-          "count": 3196
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Under-Sensing",
-          "count": 12286
-        },
-        {
-          "name": "Over-Sensing",
-          "count": 10985
-        },
-        {
-          "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 8064
-        },
-        {
-          "name": "High Capture Threshold",
-          "count": 7760
-        },
-        {
-          "name": "Pacing Problem",
-          "count": 6159
-        }
-      ]
-    },
-    {
-      "slug": "nobel-biocare-ab",
-      "name": "Nobel Biocare AB",
-      "queryTerm": "Nobel Biocare AB",
-      "total2025To2026": 38442,
-      "malfunctions": 528,
-      "injuries": 503946,
-      "deaths": 0,
-      "topProductCodes": [
-        {
-          "code": "DZE",
-          "count": 504475
-        },
-        {
-          "code": "NHA",
-          "count": 1
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Failure to Osseointegrate",
-          "count": 321685
-        },
-        {
-          "name": "Loss of Osseointegration",
-          "count": 144157
-        },
-        {
-          "name": "Osseointegration Problem",
-          "count": 28878
-        },
-        {
-          "name": "Fracture",
-          "count": 5883
-        },
-        {
-          "name": "Migration",
-          "count": 3160
-        }
-      ]
-    },
-    {
-      "slug": "beta-bionics-inc",
-      "name": "Beta Bionics INC.",
-      "queryTerm": "BETA BIONICS INC.",
-      "total2025To2026": 37340,
-      "malfunctions": 56519,
-      "injuries": 16217,
-      "deaths": 38,
-      "topProductCodes": [
-        {
-          "code": "QFG",
-          "count": 72029
-        },
-        {
-          "code": "FPA",
-          "count": 744
-        },
-        {
-          "code": "QJI",
-          "count": 2
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Insufficient Device Problem Information",
-          "count": 21741
-        },
-        {
-          "name": "Improper or Incorrect Procedure or Method",
-          "count": 15562
-        },
-        {
-          "name": "Intermittent Communication Failure",
-          "count": 7825
-        },
-        {
-          "name": "Fracture",
-          "count": 4370
-        },
-        {
-          "name": "Key or Button Unresponsive/not Working",
-          "count": 2863
-        }
-      ]
-    },
-    {
-      "slug": "allergan-costa-rica",
-      "name": "Allergan (costa Rica)",
-      "queryTerm": "ALLERGAN (COSTA RICA)",
-      "total2025To2026": 36186,
-      "malfunctions": 278,
-      "injuries": 42322,
-      "deaths": 3,
-      "topProductCodes": [
-        {
-          "code": "FTR",
-          "count": 31695
-        },
-        {
-          "code": "FWM",
-          "count": 10535
-        },
-        {
-          "code": "LCJ",
-          "count": 297
-        },
-        {
-          "code": "MRD",
-          "count": 63
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Device Appears to Trigger Rejection",
-          "count": 18293
-        },
-        {
-          "name": "Material Rupture",
-          "count": 17683
-        },
-        {
-          "name": "Fluid/Blood Leak",
-          "count": 6540
-        },
-        {
-          "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 2073
-        },
-        {
-          "name": "Migration",
-          "count": 1395
-        }
-      ]
-    },
-    {
-      "slug": "biohorizons-inc",
-      "name": "Biohorizons INC.",
-      "queryTerm": "BIOHORIZONS INC.",
-      "total2025To2026": 31466,
-      "malfunctions": 0,
-      "injuries": 42891,
-      "deaths": 0,
-      "topProductCodes": [
-        {
-          "code": "DZE",
-          "count": 42891
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Failure to Osseointegrate",
-          "count": 34284
-        },
-        {
-          "name": "Use of Device Problem",
-          "count": 9577
-        },
-        {
-          "name": "Fracture",
-          "count": 325
-        },
-        {
-          "name": "Connection Problem",
-          "count": 22
-        },
-        {
-          "name": "Manufacturing, Packaging or Shipping Problem",
-          "count": 19
+          "count": 4317
         }
       ]
     },
@@ -3155,503 +3172,426 @@
       "slug": "abbott-medical",
       "name": "Abbott Medical",
       "queryTerm": "ABBOTT MEDICAL",
-      "total2025To2026": 28277,
-      "malfunctions": 21119,
-      "injuries": 28714,
-      "deaths": 1243,
+      "total2025To2026": 35402,
+      "malfunctions": 11421,
+      "injuries": 22956,
+      "deaths": 991,
       "topProductCodes": [
         {
           "code": "LGW",
-          "count": 6739
-        },
-        {
-          "code": "NVN",
-          "count": 5335
+          "count": 7055
         },
         {
           "code": "NKM",
-          "count": 4291
+          "count": 4481
         },
         {
           "code": "MOM",
-          "count": 3993
+          "count": 3901
         },
         {
           "code": "PMP",
-          "count": 3657
+          "count": 3799
+        },
+        {
+          "code": "NPT",
+          "count": 3118
         }
       ],
       "topProblems": [
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 9515
-        },
-        {
-          "name": "Over-Sensing",
-          "count": 3962
-        },
-        {
-          "name": "High impedance",
-          "count": 3151
+          "count": 7790
         },
         {
           "name": "Migration",
-          "count": 2339
+          "count": 2415
+        },
+        {
+          "name": "High impedance",
+          "count": 2265
+        },
+        {
+          "name": "Incomplete Coaptation",
+          "count": 1981
         },
         {
           "name": "Material Frayed",
-          "count": 1902
-        }
-      ]
-    },
-    {
-      "slug": "st-jude-medical-inc-crm-sylmar",
-      "name": "St. Jude Medical, Inc.(crm-sylmar)",
-      "queryTerm": "ST. JUDE MEDICAL, INC.(CRM-SYLMAR)",
-      "total2025To2026": 26918,
-      "malfunctions": 14084,
-      "injuries": 12216,
-      "deaths": 620,
-      "topProductCodes": [
-        {
-          "code": "NVN",
-          "count": 9283
-        },
-        {
-          "code": "NIK",
-          "count": 5528
-        },
-        {
-          "code": "NVY",
-          "count": 3369
-        },
-        {
-          "code": "LWP",
-          "count": 2364
-        },
-        {
-          "code": "PNJ",
-          "count": 2240
-        }
-      ],
-      "topProblems": [
-        {
-          "name": "Over-Sensing",
-          "count": 6456
-        },
-        {
-          "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 3967
-        },
-        {
-          "name": "Failure to Capture",
-          "count": 2803
-        },
-        {
-          "name": "Device Dislodged or Dislocated",
-          "count": 2689
-        },
-        {
-          "name": "Capturing Problem",
-          "count": 2114
+          "count": 1920
         }
       ]
     },
     {
       "slug": "altatec-gmbh",
-      "name": "Altatec GMBH",
+      "name": "ALTATEC GmbH",
       "queryTerm": "ALTATEC GMBH",
-      "total2025To2026": 23670,
+      "total2025To2026": 29533,
       "malfunctions": 0,
-      "injuries": 27780,
+      "injuries": 29532,
       "deaths": 1,
       "topProductCodes": [
         {
           "code": "DZE",
-          "count": 27781
+          "count": 29533
         }
       ],
       "topProblems": [
         {
           "name": "Loss of Osseointegration",
-          "count": 16715
+          "count": 17752
         },
         {
           "name": "Failure to Osseointegrate",
-          "count": 9331
+          "count": 9937
         },
         {
           "name": "Adverse Event Without Identified Device or Use Problem",
-          "count": 766
+          "count": 809
         },
         {
           "name": "Fracture",
-          "count": 746
+          "count": 795
         },
         {
           "name": "Use of Device Problem",
-          "count": 228
+          "count": 247
         }
       ]
     }
   ],
   "recentSamples": [
     {
-      "reportNumber": "2955842-2026-43622",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Intuitive Surgical, INC",
-      "brandName": "da Vinci Xi",
-      "genericName": "Surgeon Side Console, Reconditioned",
-      "productCode": "NAY",
-      "specialty": "Gastroenterology, Urology",
-      "problems": [
-        "Unintended System Motion"
-      ],
-      "summary": "It was reported that prior to the start of a da Vinci-assisted Radical Transvesical Prostatectomy surgical procedure, the customer observed the left arm on the Surgeon Side Console (SSC) was drifting. It was noted that o"
-    },
-    {
-      "reportNumber": "2954323-2026-448743",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Abbott Diabetes Care Inc",
-      "brandName": "FreeStyle Libre 3 Plus",
-      "genericName": "Continuous Glucose Monitoring System",
-      "productCode": "QBJ",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Device Alarm System"
-      ],
-      "summary": "A customer reported a missing signal loss alarm issue with the Abbott Diabetes Care (ADC) device. There was no indication that the customer experienced an adverse event or required intervention as a result of the reporte"
-    },
-    {
-      "reportNumber": "2954323-2026-448742",
-      "dateReceived": "2026-10-30",
+      "reportNumber": "3006630150-2026-09196",
+      "dateReceived": "2026-11-30",
       "eventType": "Injury",
-      "manufacturer": "Abbott Diabetes Care Inc",
-      "brandName": "FreeStyle Libre 2 Plus",
-      "genericName": "Flash Glucose Monitoring System",
-      "productCode": "QBJ",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "High Readings"
-      ],
-      "summary": "A high readings issue with the Abbott Diabetes Care (ADC) device was reported. The customer received an unspecified high scan on the ADC device compared to unknown readings obtained on an unknown device. It is unknown wh"
-    },
-    {
-      "reportNumber": "3008642652-2026-10451",
-      "dateReceived": "2026-10-30",
-      "eventType": "Injury",
-      "manufacturer": "ZOLL Manufacturing Corporation",
-      "brandName": "LifeVest WCD 5100 System",
-      "genericName": "Wearable Cardioverter Defibrillator",
-      "productCode": "MVK",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "WaveWriter Alpha",
+      "genericName": "STIMULATOR, SPINAL-CORD, TOTALLY IMPLANTED FOR PAIN RELIEF",
+      "productCode": "LGW",
       "specialty": "Unknown",
       "problems": [
-        "Patient Device Interaction Problem"
+        "Inappropriate/Inadequate Shock/Stimulation",
+        "Unexpected Therapeutic Results"
       ],
-      "summary": "A US distributor contacted ZOLL to report that a patient developed a bruise under the LifeVest equipment. Patient described the area as a tiny bruise on the side of the body. There was no alleged device malfunction contr"
+      "summary": "It was reported by the patient that their current therapy is no longer adequate, and they have not felt any relief since their trial. The patient also report that they have been shocked several times and left in worse p…"
     },
     {
-      "reportNumber": "3012307300-2026-09773",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "ICU Medical, Inc.",
-      "brandName": "CADD-Solis VIP Ambulatory Infusion Pump",
-      "genericName": "Pump, Infusion",
-      "productCode": "FRN",
-      "specialty": "General Hospital",
-      "problems": [
-        "Detachment of Device or Device Component"
-      ],
-      "summary": "It was found during the investigation of the returned pump that the detached Downstream Occlusion (DSO) seal was identified through visual inspection. There was no patient involvement associated with this event, and no p"
-    },
-    {
-      "reportNumber": "3014585508-2026-79826",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Insulet Corporation",
-      "brandName": "Omnipod 5 Automated Insulin Delivery System",
-      "genericName": "Automated Insulin Delivery System",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow",
-        "Insufficient Device Problem Information"
-      ],
-      "summary": "It was reported by the legal guardian that the patient’s blood glucose level rose to 300 mg/dL while wearing the Pod between 5 and 24 hours. When removed from the infusion site (arm), the Pod’s cannula was found blocked "
-    },
-    {
-      "reportNumber": "9610595-2026-88175",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Aizu Olympus CO., LTD.",
-      "brandName": "Evis Exera Iii Colonovideoscope",
-      "genericName": "Colonovideoscope",
-      "productCode": "FDF",
-      "specialty": "Gastroenterology, Urology",
-      "problems": [
-        "Poor Quality Image"
-      ],
-      "summary": "The customer returned the colonovideoscope for a separate issue. During initial evaluation of the returned device, it was found that horizontal line in image. There was no patient involvement reported."
-    },
-    {
-      "reportNumber": "2015691-2026-19852",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Edwards Lifesciences PR",
-      "brandName": "Fogarty Safejaw",
-      "genericName": "Clamp, Vascular",
-      "productCode": "DXC",
-      "specialty": "Cardiovascular",
-      "problems": [
-        "Contamination"
-      ],
-      "summary": ""
-    },
-    {
-      "reportNumber": "2017865-2026-22823",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Abbott Medical (CRM-Sylmar)",
-      "brandName": "Gallant HF",
-      "genericName": "Defibrillator, Automatic Implantable Cardioverter, With Cardiac Resynchronizatio",
-      "productCode": "NIK",
+      "reportNumber": "3006630150-2026-09197",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "WaveWriter Alpha¿",
+      "genericName": "STIMULATOR, SPINAL-CORD, TOTALLY IMPLANTED FOR PAIN RELIEF",
+      "productCode": "LGW",
       "specialty": "Unknown",
       "problems": [
-        "Over-Sensing"
+        "Inappropriate/Inadequate Shock/Stimulation",
+        "Unexpected Therapeutic Results"
       ],
-      "summary": "It was reported during remote follow up that the Post-Paced T-wave Oversensing (PPTWOS). The product will continue to be monitored. There were no patient consequences."
+      "summary": "It was reported that the patient states that her stimulation is giving her shocking sensations on her artificial knee. The patient met with a representative for a reprograming. She was satisfied with therapy and confirm…"
     },
     {
-      "reportNumber": "3013756811-2026-197917",
-      "dateReceived": "2026-10-30",
+      "reportNumber": "3012563838-2026-00083",
+      "dateReceived": "2026-11-30",
       "eventType": "Injury",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "t:slim X2 Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow"
-      ],
-      "summary": "It was reported that pump issued occlusion alarms resulting in the customer going to the emergency room the next date, (b)(6) 2026. The customer was admitted to the hospital’s intensive care unit with a blood glucose lev"
-    },
-    {
-      "reportNumber": "3013111692-2026-46676",
-      "dateReceived": "2026-10-30",
-      "eventType": "Injury",
-      "manufacturer": "Dentsply Implants Manufacturing GmbH",
-      "brandName": "OsseoSpeed TX 4.5 - 9 mm",
-      "genericName": "Implant, Endosseous, Root-form",
-      "productCode": "DZE",
-      "specialty": "Dental",
-      "problems": [
-        "Failure to Osseointegrate"
-      ],
-      "summary": "It was reported that a patient experienced a dental implant loss due to mobility."
-    },
-    {
-      "reportNumber": "3013756811-2026-197914",
-      "dateReceived": "2026-10-30",
-      "eventType": "Injury",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "t:slim X2 Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow"
-      ],
-      "summary": "It was reported that pump displayed occlusion alarms. Customer¿s blood glucose level was displayed as ¿High,¿ with specific numerical value unknown. Customer gave correction insulin by injection Customer attempted to cha"
-    },
-    {
-      "reportNumber": "9614453-2026-04431",
-      "dateReceived": "2026-10-30",
-      "eventType": "Injury",
-      "manufacturer": "Medtronic Europe Sarl",
-      "brandName": "Aurora EV-ICD¿ MRI SureScan¿",
-      "genericName": "Implantable Cardioverter Defibrillator (non-crt)",
-      "productCode": "LWS",
+      "manufacturer": "Impulse Dynamics USA, Inc.",
+      "brandName": "OPTIMIZER Smart Mini",
+      "genericName": "Implantable Pulse Generator",
+      "productCode": "QFV",
       "specialty": "Unknown",
-      "problems": [
-        "Signal Artifact/Noise",
-        "Electromagnetic Interference",
-        "Device Sensing Problem"
-      ],
-      "summary": "It was reported that the Extravascular (EV) lead exhibited noise which was detected as Non-Sustained Ventricular Tachycardia. Reprogramming was done and the EV lead remains in use. The patient is a participant in a clini"
-    },
-    {
-      "reportNumber": "3013756811-2026-197913",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "Tandem Mobi Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow"
-      ],
-      "summary": "It was reported intermittent occlusion alarms occurred. There was no reported adverse impact to the customer¿s blood glucose level. The customer changed supplies and resumed insulin therapy. Technical Support advised cus"
-    },
-    {
-      "reportNumber": "2032227-2026-264260",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Medtronic Puerto Rico Operations Co.",
-      "brandName": "MiniMed 780G OUS System BLE Connect 3.0 mmol/L",
-      "genericName": "Automated Insulin Dosing Device System, Single Hormonal Control",
-      "productCode": "OZP",
-      "specialty": "Unknown",
-      "problems": [
-        "Key or Button Unresponsive/not Working"
-      ],
-      "summary": "It was reported to MiniMed that the customer experienced a Stuck Button alarm after airplane travel. The customer reported no adverse event. The event involved product(s) MMT-1885. Troubleshooting was performed, and the "
-    },
-    {
-      "reportNumber": "3013756811-2026-197915",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "t:slim X2 Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow"
-      ],
-      "summary": "Caller reported experiencing intermittent occlusion alarms. There was no adverse impact to the customer¿s blood glucose level. The customer changed supplies and resumed insulin. Upon follow-up with Technical support as s"
-    },
-    {
-      "reportNumber": "3004753838-2026-289462",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Dexcom, Inc.",
-      "brandName": "Dexcom G7 Continuous Glucose Monitoring System",
-      "genericName": "Continuous Glucose Monitor",
-      "productCode": "QBJ",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Wireless Communication Problem"
-      ],
-      "summary": "It was reported that a signal loss occurred. No product or data was provided for evaluation. The allegation and a probable cause could not be determined. No injury or medical intervention was reported."
-    },
-    {
-      "reportNumber": "3013756811-2026-197909",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "t:slim X2 Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow"
-      ],
-      "summary": "It was reported that customer experienced occlusion events while using Autosoft 30 infusion sets. There was no reported adverse impact to the customer¿s blood glucose level. Multiple attempts were made by Tandem Technica"
-    },
-    {
-      "reportNumber": "3013756811-2026-197912",
-      "dateReceived": "2026-10-30",
-      "eventType": "Injury",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "t:slim X2 Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow"
-      ],
-      "summary": "It was reported occlusion alarms occurred. The customer’s blood glucose level was displayed as \\\"High\\\"; a specific value was not provided. Elevated blood glucose was addressed with a manual dose injection. The customer "
-    },
-    {
-      "reportNumber": "3004753838-2026-289464",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Dexcom, Inc.",
-      "brandName": "Dexcom G7 Continuous Glucose Monitoring System",
-      "genericName": "Continuous Glucose Monitor",
-      "productCode": "QBJ",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Wireless Communication Problem"
-      ],
-      "summary": "It was reported that signal loss occurred. It was indicated that the patient was using an unsupported operating system, which is misuse of the device. Performance data was reviewed. The allegation was confirmed due to th"
-    },
-    {
-      "reportNumber": "3014585508-2026-79827",
-      "dateReceived": "2026-10-30",
-      "eventType": "Other",
-      "manufacturer": "Insulet Corporation",
-      "brandName": "Omnipod 5 Pod",
-      "genericName": "Automated Insulin Delivery System",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow"
-      ],
-      "summary": "It was reported the patient’s blood glucose level rose above 20 mmol/L (360 mg/dL) while wearing the Pod for an unspecified time. When removed from the infusion site (back), the Pod’s cannula was found blocked. As treatm"
-    },
-    {
-      "reportNumber": "3013756811-2026-197908",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "t:slim X2 Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow"
-      ],
-      "summary": "It was reported that patient experienced occlusions with supplies over approximately one and a half weeks. There was no reported impact to the customer¿s blood glucose level. Customer¿s relative was informed that patient"
-    },
-    {
-      "reportNumber": "3013756811-2026-197905",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "Tandem Mobi Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
-      "problems": [
-        "Obstruction of Flow"
-      ],
-      "summary": "It was reported that customer experienced occlusion alarms. There was no reported impact to the customer¿s blood glucose level. Technical support was unable to complete standard occlusion troubleshooting, multiple follow"
-    },
-    {
-      "reportNumber": "1645337-2026-11839",
-      "dateReceived": "2026-10-30",
-      "eventType": "Injury",
-      "manufacturer": "Mentor Texas",
-      "brandName": "MENTOR MemoryGel Breast Implant",
-      "genericName": "Prosthesis, breast, noninflatable, internal, silicone gel-filled",
-      "productCode": "FTR",
-      "specialty": "General, Plastic Surgery",
       "problems": [
         "Adverse Event Without Identified Device or Use Problem"
       ],
-      "summary": "A female patient who underwent a Breast Augmentation Primary with Mentor MemoryGel 535cc Silicone prosthesis experienced right sided capsular contracture grade III post operation. The MRI examination confirmed the issue."
+      "summary": "On (b)(6) 2026, an Impulse Dynamics field representative received a call that a patient's recent PPM upgrade (PPM.VR to PPM.DR) that occurred almost 3 weeks prior became infected and the doctor had ordered all systems,…"
     },
     {
-      "reportNumber": "3013756811-2026-197903",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "Tandem Mobi Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
+      "reportNumber": "3006630150-2026-09199",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "Vercise Gevia¿",
+      "genericName": "stimulator, electrical, implanted, for parkinsonian tremor",
+      "productCode": "MHY",
+      "specialty": "Unknown",
       "problems": [
-        "Obstruction of Flow"
+        "Inappropriate/Inadequate Shock/Stimulation"
       ],
-      "summary": "It was reported that occlusion alarms occurred on Tandem Mobi pump. There was no adverse impact to the customer¿s blood glucose level. Customer planned to check infusion site later and call back if needed."
+      "summary": "It was reported that the patient experienced a shocking sensation. She explained that after the initial shocking sensation she started to feel shaking again as if her Deep Brain Stimulator (DBS) was off. The Patient the…"
     },
     {
-      "reportNumber": "3013756811-2026-197899",
-      "dateReceived": "2026-10-30",
+      "reportNumber": "3006630150-2026-09198",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "Precision Montage MRI",
+      "genericName": "Stimulator, Spinal-Cord, Totally Implanted For Pain Relief",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation"
+      ],
+      "summary": "It was reported by the patient that they wanted their spinal cord stimulator (SCS) removed. The patient has other implants (pacemaker, defibrillator) and states that they cannot use their SCS because it shocks them. The…"
+    },
+    {
+      "reportNumber": "2017233-2026-08424",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "W. L. Gore & Associates, Inc.",
+      "brandName": "GORE® TAG® Thoracic Branch Endoprosthesis",
+      "genericName": "System, Endovascular Graft, Aortic Aneurysm Treatment",
+      "productCode": "MIH",
+      "specialty": "Unknown",
+      "problems": [
+        "Positioning Failure"
+      ],
+      "summary": "The following was reported to Gore:\\\\On (b)(6) 2026, the patient underwent an endovascular procedure utilizing the GORE® TAG® Thoracic Branch Endoprosthesis (TBE aortic component and 2 side branch devices).\\\\It was repo…"
+    },
+    {
+      "reportNumber": "3006630150-2026-09200",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "WaveWriter Alpha¿",
+      "genericName": "STIMULATOR, SPINAL-CORD, TOTALLY IMPLANTED FOR PAIN RELIEF",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation"
+      ],
+      "summary": "It was reported that the patient experienced intense and uncomfortable sensations due to the stimulation from her implant. The Patient states that as she was beginning to get ready to leave her residence, the stimulatio…"
+    },
+    {
+      "reportNumber": "3006630150-2026-09201",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "Precision Spectra ¿",
+      "genericName": "Stimulator, Spinal-Cord, Totally Implanted For Pain Relief",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation"
+      ],
+      "summary": "It was reported by the Patient that he was receiving a shocking sensation from his IPG. Patient was at work and did not have any devices with him, so we were unable to troubleshoot. Patient stated he last used is therap…"
+    },
+    {
+      "reportNumber": "3006630150-2026-09202",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "WaveWriter Alpha",
+      "genericName": "STIMULATOR, SPINAL-CORD, TOTALLY IMPLANTED FOR PAIN RELIEF",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation",
+        "Unexpected Therapeutic Results",
+        "Migration"
+      ],
+      "summary": "It was reported that on (b)(6) 2024, the representative met with the patient, who reported experiencing shocking stimulation with positional changes. The patient stated that while reclined at a salon, she experienced a…"
+    },
+    {
+      "reportNumber": "3006630150-2026-09203",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "WaveWriter Alpha",
+      "genericName": "STIMULATOR, SPINAL-CORD, TOTALLY IMPLANTED FOR PAIN RELIEF",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation"
+      ],
+      "summary": "It was reported by representative that patient reported falling and has felt intermittent shocks in her leg. She had no out of range impedances on her paddle lead. The Physician felt the intermittent shocks are due to i…"
+    },
+    {
+      "reportNumber": "2017233-2026-08425",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "W. L. Gore & Associates, Inc.",
+      "brandName": "GORE® TAG® Thoracic Branch Endoprosthesis",
+      "genericName": "System, Endovascular Graft, Aortic Aneurysm Treatment",
+      "productCode": "MIH",
+      "specialty": "Unknown",
+      "problems": [
+        "Difficult to Remove"
+      ],
+      "summary": "The following was reported to Gore:\\\\On (b)(6) 2026, the patient underwent an endovascular procedure utilizing the GORE® TAG® Thoracic Branch Endoprosthesis (TBE aortic component and 2 side branch devices).\\\\It was repo…"
+    },
+    {
+      "reportNumber": "3006630150-2026-09204",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "WaveWriter Alpha¿ 16",
+      "genericName": "STIMULATOR, SPINAL-CORD, TOTALLY IMPLANTED FOR PAIN RELIEF",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation"
+      ],
+      "summary": "The patient reported feeling like her IPG was shocking her and making her body shake. She got her leads x-rayed and those looked fine. Patient had to turn her IPG off last month because the shocking was too painful. Pat…"
+    },
+    {
+      "reportNumber": "3006630150-2026-09205",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "WaveWriter Alpha¿",
+      "genericName": "STIMULATOR, SPINAL-CORD, TOTALLY IMPLANTED FOR PAIN RELIEF",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation"
+      ],
+      "summary": "It was reported that the patient had a Cardioversion procedure performed while stimulator was powered on and the stimulator now needs to be shut off completely. The patient was experiencing a shocking feeling after the…"
+    },
+    {
+      "reportNumber": "1018233-2026-07495",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "C.R. Bard Inc. (Covington) -1018233",
+      "brandName": "PureWick Female External Catheter",
+      "genericName": "PureWick Female Catheter",
+      "productCode": "NZU",
+      "specialty": "Gastroenterology, Urology",
+      "problems": [
+        "Fluid/Blood Leak"
+      ],
+      "summary": "It was reported that the Customer says sometimes she experiences leaking with her wicks; she has tried both wicks and has the same issue. Rep went over placement with her as wicks themselves were fine. It's unclear if l…"
+    },
+    {
+      "reportNumber": "1018233-2026-07487",
+      "dateReceived": "2026-11-30",
+      "eventType": "Malfunction",
+      "manufacturer": "C.R. Bard Inc. (Covington) -1018233",
+      "brandName": "Bardex® All-Silicone Foley Catheter",
+      "genericName": "Silicone Foley Catheter",
+      "productCode": "GBM",
+      "specialty": "Gastroenterology, Urology",
+      "problems": [
+        "Material Rupture"
+      ],
+      "summary": "It was reported that the 14fr Bardex Silicone Indwelling Urinary Bladder Catheter was inserted into patient; within 5 minutes catheter balloon was noted to be deflated. Upon removal, slit in balloon was noted."
+    },
+    {
+      "reportNumber": "1018233-2026-07488",
+      "dateReceived": "2026-11-30",
+      "eventType": "Malfunction",
+      "manufacturer": "C.R. Bard Inc. (Covington) -1018233",
+      "brandName": "PureWick Urine Collection System",
+      "genericName": "PureWick",
+      "productCode": "NZU",
+      "specialty": "Gastroenterology, Urology",
+      "problems": [
+        "Decrease in Suction"
+      ],
+      "summary": "It was reported that the PureWick Urine Collection System suction was not working."
+    },
+    {
+      "reportNumber": "1018233-2026-07490",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "C.R. Bard Inc. (Covington) -1018233",
+      "brandName": "PureWick Flex Female External Catheter",
+      "genericName": "PureWick",
+      "productCode": "NZU",
+      "specialty": "Gastroenterology, Urology",
+      "problems": [
+        "Product Quality Problem"
+      ],
+      "summary": "It was reported that the Customer stated it didn¿t work very well Customer got a UTI and it's not the experience her mother had in the hospital at all I asked if they were making sure to do proper wick placement and she…"
+    },
+    {
+      "reportNumber": "1018233-2026-07496",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "C.R. Bard Inc. (Covington) -1018233",
+      "brandName": "PureWick Flex Female External Catheter",
+      "genericName": "PureWick Female Catheter",
+      "productCode": "NZU",
+      "specialty": "Gastroenterology, Urology",
+      "problems": [
+        "Fluid/Blood Leak"
+      ],
+      "summary": "It was reported that the Customer says sometimes she experiences leaking with her wicks she has tried both wicks and has the same issue. Rep went over placement with her as wicks themselves were fine. It's unclear if lo…"
+    },
+    {
+      "reportNumber": "2017233-2026-08426",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "W. L. Gore & Associates, Inc.",
+      "brandName": "GORE® TAG® Thoracic Branch Endoprosthesis",
+      "genericName": "System, Endovascular Graft, Aortic Aneurysm Treatment",
+      "productCode": "MIH",
+      "specialty": "Unknown",
+      "problems": [
+        "Difficult to Advance"
+      ],
+      "summary": "The following was reported to Gore:\\\\On (b)(6) 2026, the patient underwent an endovascular procedure utilizing the GORE® TAG® Thoracic Branch Endoprosthesis (TBE aortic component and 2 side branch devices).\\\\It was repo…"
+    },
+    {
+      "reportNumber": "2017865-2026-25347",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "Abbott Medical (CRM-Sylmar)",
+      "brandName": "UltiPace¿ Lead, 52cm MRI",
+      "genericName": "Drug Eluting Permanent Right Ventricular (Rv) Or Right Atrial (Ra) Pacemaker Electrodes",
+      "productCode": "NVN",
+      "specialty": "Unknown",
+      "problems": [
+        "Failure to Capture",
+        "High impedance",
+        "Device Dislodged or Dislocated"
+      ],
+      "summary": "It was reported that the patient presented after a pacemaker implantation procedure. Upon device interrogation, the right atrial (RA) lead exhibited loss of capture and high pacing impedance. The RA lead was found to be…"
+    },
+    {
+      "reportNumber": "3006630150-2026-09208",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "Spectra WaveWriter",
+      "genericName": "Stimulator, Spinal-Cord, Totally Implanted For Pain Relief",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation"
+      ],
+      "summary": "It was reported that patient would like reprogramming. The patient reports they were laying down, was shocked internally, and was not able to move for 2 minutes. No additional information available."
+    },
+    {
+      "reportNumber": "3006630150-2026-09206",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "Precision Spectra",
+      "genericName": "Stimulator, Spinal-Cord, Totally Implanted For Pain Relief",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation"
+      ],
+      "summary": "It was reported that the patient reported experiencing undesired shocking sensations, which reportedly began in (b)(6) 2024 and caused involuntary twitching. No specific location of the sensations or non-target stimulat…"
+    },
+    {
+      "reportNumber": "3006630150-2026-09207",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BOSTON SCIENTIFIC NEUROMODULATION CORPORATION",
+      "brandName": "WaveWriter Alpha 16",
+      "genericName": "STIMULATOR, SPINAL-CORD, TOTALLY IMPLANTED FOR PAIN RELIEF",
+      "productCode": "LGW",
+      "specialty": "Unknown",
+      "problems": [
+        "Inappropriate/Inadequate Shock/Stimulation",
+        "Unexpected Therapeutic Results"
+      ],
+      "summary": "It was reported that the patient is experiencing stimulation around the implant site randomly and with posture changes over the last few weeks. Patient describes the stimulation as a random jolt or \\\"shock\\\". Patient is…"
+    },
+    {
+      "reportNumber": "3013756811-2026-215984",
+      "dateReceived": "2026-11-30",
       "eventType": "Injury",
       "manufacturer": "Tandem Diabetes Care",
       "brandName": "t:slim X2 Insulin Pump with Control-IQ+ Technology",
@@ -3659,41 +3599,41 @@
       "productCode": "QFG",
       "specialty": "Clinical Chemistry",
       "problems": [
-        "Obstruction of Flow"
+        "Adverse Event Without Identified Device or Use Problem"
       ],
-      "summary": "It was reported that an occlusion alarm occurred. Customer¿s blood glucose level was reported as 600 mg/dL due to issue. Customer gave correction bolus via pump, changed supplies as necessary, and resumed insulin therapy"
+      "summary": "It was reported that the customer experienced an elevated blood glucose (BG) level displayed as \\\"High\\\"; although specific value was not provided. Reportedly, the cartridge had been reused. Tandem Technical Support edu…"
     },
     {
-      "reportNumber": "3004753838-2026-289468",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Dexcom, Inc.",
-      "brandName": "Dexcom G7 Continuous Glucose Monitoring System",
-      "genericName": "Continuous Glucose Monitor",
-      "productCode": "QBJ",
+      "reportNumber": "3013756811-2026-215986",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "Tandem Diabetes Care",
+      "brandName": "t:slim X2 Insulin Pump with Control-IQ Technology",
+      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
+      "productCode": "QFG",
       "specialty": "Clinical Chemistry",
       "problems": [
-        "Wireless Communication Problem"
+        "Adverse Event Without Identified Device or Use Problem"
       ],
-      "summary": "It was reported that a signal loss occurred. No product or data was provided for evaluation. The allegation and a probable cause could not be determined. No injury or medical intervention was reported."
+      "summary": "It was reported that the customer experienced an elevated blood glucose (BG) level displayed as \\\"High\\\"; although specific value was not provided. Cause was not known. Customer declined further troubleshooting for the…"
     },
     {
-      "reportNumber": "3004753838-2026-289479",
-      "dateReceived": "2026-10-30",
-      "eventType": "Malfunction",
-      "manufacturer": "Dexcom, Inc.",
-      "brandName": "Dexcom G7 Continuous Glucose Monitoring System",
-      "genericName": "Continuous Glucose Monitor",
-      "productCode": "QBJ",
+      "reportNumber": "3013756811-2026-215983",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "Tandem Diabetes Care",
+      "brandName": "t:slim X2 Insulin Pump with Control-IQ Technology",
+      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
+      "productCode": "QFG",
       "specialty": "Clinical Chemistry",
       "problems": [
-        "Wireless Communication Problem"
+        "Adverse Event Without Identified Device or Use Problem"
       ],
-      "summary": "It was reported that a signal loss occurred. No product or data was provided for evaluation. The allegation and a probable cause could not be determined. No injury or medical intervention was reported."
+      "summary": "It was reported that the customer experienced intermittent, on-going elevated blood glucose (BG) levels displayed as \\\"High\\\"; although specific value was not provided. Cause was not known. Customer performed a supply c…"
     },
     {
-      "reportNumber": "3013756811-2026-197895",
-      "dateReceived": "2026-10-30",
+      "reportNumber": "3013756811-2026-215985",
+      "dateReceived": "2026-11-30",
       "eventType": "Injury",
       "manufacturer": "Tandem Diabetes Care",
       "brandName": "t:slim X2 Insulin Pump with Control-IQ+ Technology",
@@ -3701,23 +3641,51 @@
       "productCode": "QFG",
       "specialty": "Clinical Chemistry",
       "problems": [
-        "Obstruction of Flow"
+        "Adverse Event Without Identified Device or Use Problem"
       ],
-      "summary": "It was reported an occlusion alarm occurred. The customer’s blood glucose level was displayed as \\\"High\\\"; a specific value was not provided. Elevated blood glucose was addressed with a manual dose injection. Technical S"
+      "summary": "It was reported that the customer experienced an elevated blood glucose (BG) level displayed as \\\"High\\\"; although specific value was not provided. Cause was not known. Customer administered a correction bolus via the p…"
     },
     {
-      "reportNumber": "3013756811-2026-197894",
-      "dateReceived": "2026-10-30",
+      "reportNumber": "1038671-2026-01591",
+      "dateReceived": "2026-11-30",
       "eventType": "Injury",
-      "manufacturer": "Tandem Diabetes Care",
-      "brandName": "t:slim X2 Insulin Pump with Control-IQ+ Technology",
-      "genericName": "Alternate Controller Enabled Insulin Infusion Pump",
-      "productCode": "QFG",
-      "specialty": "Clinical Chemistry",
+      "manufacturer": "Exactech, Inc.",
+      "brandName": "Equinoxe Reverse Shoulder Components",
+      "genericName": "Prosthesis, Shoulder, Non-Constrained, Metal/Polymer Cemented",
+      "productCode": "KWT",
+      "specialty": "Orthopedic",
       "problems": [
-        "Obstruction of Flow"
+        "Device Dislodged or Dislocated"
       ],
-      "summary": "It was reported occlusion alarms occurred. The customer’s blood glucose level was displayed as \\\"High\\\"; a specific value was not provided. Elevated blood glucose was addressed with a correction bolus via the pump. The c"
+      "summary": "As reported, approximately one week post the initial right reverse total shoulder arthroplasty, the patient dislocated. The patient was using their arm in a manner that didn't allow it enough time to properly heal. The…"
+    },
+    {
+      "reportNumber": "3012602431-2026-00122",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "BioProtect Ltd.",
+      "brandName": "BioProtect Balloon Implant System",
+      "genericName": "BioProtect Balloon Implant System",
+      "productCode": "OVB",
+      "specialty": "Radiology",
+      "problems": [
+        "Insufficient Device Problem Information"
+      ],
+      "summary": "Mfr Report #: 3014285231-2026-00020. Manufacturer complaint reference (b)(4). On (b)(6) 2026, Bio Protect was contacted through the Contact Us form on its website by a patient who reported experiencing rectal and urinar…"
+    },
+    {
+      "reportNumber": "1038671-2026-01592",
+      "dateReceived": "2026-11-30",
+      "eventType": "Injury",
+      "manufacturer": "Exactech, Inc.",
+      "brandName": "EQUINOXE HUMERAL STEM PRIMARY PRESS FIT 12MM",
+      "genericName": "Prosthesis, Shoulder, Hemi-, Humeral, Metallic Uncemented",
+      "productCode": "HSD",
+      "specialty": "Orthopedic",
+      "problems": [
+        "Loss of Osseointegration"
+      ],
+      "summary": "As reported, approximately one week post the initial right reverse total shoulder arthroplasty, the patient dislocated. The patient was using their arm in a manner that didn't allow it enough time to properly heal. The…"
     }
   ]
 }
