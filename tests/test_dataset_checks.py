@@ -14,6 +14,7 @@ import sys
 import tempfile
 import unittest
 from contextlib import redirect_stdout
+from datetime import date
 from pathlib import Path
 from unittest import mock
 
@@ -22,8 +23,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import validate_datasets  # noqa: E402
 from dataset_checks import FIGURE, Counts, Day, Flag, Many, Rate, Text, Whole  # noqa: E402
-from dataset_checks import Document, Items, RowsOf, Schema, Table, validate  # noqa: E402
-from dataset_checks import count, find, percent, total  # noqa: E402
+from dataset_checks import Document, Items, Row, RowsOf, Schema, Table, Validation, validate  # noqa: E402
+from dataset_checks import count, find, percent, places, total  # noqa: E402
 
 LEAK = "[object Object]"
 AREA = Text(values=frozenset({"Drugs", "Devices"}))
@@ -313,6 +314,48 @@ def texts(value, path=""):
             yield from texts(item, place)
 
 
+def changed_rows(rows, column, kind):
+    """Copies of the first rows, each with a value from another row in this column, or with an unlikely one."""
+    values = list({str(row[column]): row[column] for row in rows}.values())
+    if isinstance(kind, Day):
+        values.append(date.max)
+    if isinstance(kind, Text) and not kind.values:
+        values += [f"{value} 817-870-1234" for value in values]
+    for value in values:
+        for row in rows[:50]:
+            copy = Row(row.number, row.cells)
+            copy.update({**row, column: value})
+            yield copy
+
+
+def spoil(content, path):
+    """Make one mistake at a time in JSON content, in the values that a path such as "byYear[].count" names."""
+    for place, value, _ in list(places(content, path)):
+        *way, last = (int(part) if part.isdigit() else part for part in re.findall(r"\w+", place))
+        holder = content
+        for step in way:
+            holder = holder[step]
+        for wrong in wrong_values(value):
+            holder[last] = wrong
+            yield
+        holder[last] = value
+
+
+def wrong_values(value):
+    """Other values of the same kind. In a list or an object, only one thing differs."""
+    if isinstance(value, dict):
+        yield from ({**value, key: wrong} for key in value for wrong in wrong_values(value[key]))
+    elif isinstance(value, list):
+        for at, item in enumerate(value):
+            yield from ([*value[:at], wrong, *value[at + 1 :]] for wrong in wrong_values(item))
+    elif isinstance(value, bool):
+        yield not value
+    elif isinstance(value, (int, float)):
+        yield from (value + 1, 0)
+    else:
+        yield f"{value}x"
+
+
 class PublishedFiles(unittest.TestCase):
     """Each test makes one kind of mistake in every file at once, and the schema must notice all of them."""
 
@@ -326,6 +369,11 @@ class PublishedFiles(unittest.TestCase):
 
     def problems(self, files=(), readme=None):
         return validate(validate_datasets.SCHEMA, self.files | dict(files), readme or self.readme)
+
+    def validated(self):
+        validation = Validation(validate_datasets.SCHEMA, self.files)
+        validation.run(self.readme)
+        return validation
 
     def written(self, file, rows):
         """The rows as a CSV file, with quotation marks as in the published one."""
@@ -386,18 +434,31 @@ class PublishedFiles(unittest.TestCase):
 
         self.assert_noticed(set(mistakes), make)
 
-    def test_a_wrong_total(self):
-        """In each JSON file, for each total that the schema recomputes."""
-        contents = {file: json.loads(self.files[file]) for file in self.documents}
+    def test_each_rule_can_fail(self):
+        """A rule that held for every value would check nothing."""
+        data = self.validated().data
+        for file, table in self.tables.items():
+            for rule, holds in table.rules.items():
+                column = rule.split()[0]
+                rows = changed_rows(data[file], column, table.types()[column])
+                with self.subTest(file=file, rule=rule):
+                    self.assertFalse(all(holds(data, row) for row in rows))
 
-        def make(file, places):
-            wrong = {place: contents[file][place] + 1 for place in places}
-            return json.dumps(contents[file] | wrong).encode() + b"\n"
+    def test_each_recomputed_value_can_be_wrong(self):
+        """The same for the values that the schema recomputes in a JSON file."""
+        validation = self.validated()
 
-        self.assert_noticed({
-            (file, path) for file, document in self.documents.items() for path in document.equal
-            if isinstance(contents[file].get(path), int)
-        }, make)
+        def notices(file, check):
+            validation.problems.clear()
+            validation.check_equal(file, check)
+            return bool(validation.problems)
+
+        for file, document in self.documents.items():
+            for path, recompute in document.equal.items():
+                mistakes = spoil(validation.data.content[file], path)
+                with self.subTest(file=file, path=path):
+                    self.assertTrue(any(notices(file, Document({}, {path: recompute})) for _ in mistakes))
+                validation.data.content[file] = json.loads(self.files[file])
 
     def test_a_missing_last_row(self):
         problems = self.problems({file: self.written(file, rows[:-1]) for file, rows in self.rows.items()})

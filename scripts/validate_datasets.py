@@ -1239,7 +1239,8 @@ FILES[FACILITIES] = Table(
             r"(?<!\d)(\(\d{3}\) ?|\d{3}[-. ])\d{3}[-. ]\d{4}(?!\d)", " | ".join(map(str, r.values()))
         ),
         "state_name is not the only name for {state_code}":
-            lambda d, r: len({y["state_name"] for y in d[FACILITIES] if y["state_code"] == r["state_code"]}) == 1,
+            lambda d, r: count(d[FACILITIES], state_code=r["state_code"])
+            == count(d[FACILITIES], state_code=r["state_code"], state_name=r["state_name"]),
         "most_recent_registration is before the first registration on {initial_registration}":
             lambda d, r: r["most_recent_registration"] >= r["initial_registration"],
         **not_after_update("most_recent_registration", FACILITIES_JSON, "downloaded"),
@@ -1354,6 +1355,16 @@ MDR_GROUPS = {
     "Active & Software (Rules 9 to 13)": (9, 13), "Special Rules (Rules 14 to 22)": (14, 22),
 }
 
+
+
+def covers(row: dict, clause: str) -> bool:
+    """Whether a crosswalk row names this ISO 13485 clause, alone or in a range such as 7.4.1 to 7.4.3."""
+    at = [int(number) for number in clause.split(".")]
+    ranges = re.findall(r"(\d+(?:\.\d+)+)(?: to (\d+(?:\.\d+)+))?", row["iso_13485_clause"])
+    ends = [[[int(number) for number in end.split(".")] for end in (first, to or first)] for first, to in ranges]
+    return any(first <= at and at[:len(to)] <= to for first, to in ends)
+
+
 FILES[CROSSWALK] = Table(
     key="legacy_21_cfr_820", size=22,
     columns={
@@ -1364,6 +1375,12 @@ FILES[CROSSWALK] = Table(
         "fy2026_qmsr_citations": (COUNT, "fy2026QmsrCitations"),
         "what_changed": (TEXT, "whatChanged"),
         "seal_guide_url": (LINK, "sealGuideUrl"),
+    },
+    rules={
+        "fy2026_qmsr_citations is less than the enforcement summary gives for {iso_13485_clause}": lambda d, r: (
+            r["fy2026_qmsr_citations"]
+            >= sum(x["total"] for x in d[REPORT]["topQmsr"] if covers(r, x["reference"].split()[-1]))
+        ),
     },
 )
 FILES["qmsr-iso13485-crosswalk.json"] = Document({"source": TEXT, "canonicalUrl": LINK, "rows": RowsOf(CROSSWALK)})
@@ -1453,6 +1470,11 @@ FILES[GLOSSARY] = Table(
         "id": SLUG, **each(TEXT, "acronym term category definition regulatoryBasis"), **each(LINK, "sealUrl guideUrl"),
     }),
     equal={"sealUrl": lambda d, r: f"{SEAL}/gxp-glossary#{r['id']}"},
+    rules={
+        "guideUrl is not the page of a published clause": lambda d, r: (
+            "/regulatory-clauses/" not in r["guideUrl"] or r["guideUrl"] in (y["sealUrl"] for y in d[CLAUSES])
+        ),
+    },
 )
 FILES["gxp-regulatory-glossary.json"] = Document(
     {"updated": DATE, "total": COUNT, "terms": RowsOf(GLOSSARY)}, equal={"total": lambda d: len(d[GLOSSARY])}
@@ -1498,6 +1520,9 @@ FILES[REPORT] = Document(
             ) | {"href": path(r["seal_explorer_url"])}
             for r in sorted(select(d[CITED], area="Drugs"), key=lambda r: -r["fy2025_or_latest"])[:10]
         ],
+        "topQmsr[].total": lambda d, x: next(  # a crosswalk row can also name several clauses
+            (r["fy2026_qmsr_citations"] for r in d[CROSSWALK] if r["iso_13485_clause"] == x["reference"]), x["total"]
+        ),
         "wlWindow": lambda d: " to ".join(years(d[WARNINGS], "issued")),
         "totalWarningLetters": lambda d: len(d[WARNINGS]),
         "wlClosed": lambda d: count(d[WARNINGS], has_closeout=True),
@@ -1656,7 +1681,7 @@ def known(file: str, column: str, start: str, values: dict[str, str]) -> dict[tu
 
 
 KNOWN = {
-    # FDA's pages print these, although they are not one docket number.
+    # FDA's pages give these, although they are not one docket number. (The first cell omits a note on its second one.)
     **known(GUIDANCE, "docket", GUIDANCE_PAGE, {
         "ich-q3c-maintenance-procedures-guidance-industry-q3c-impurities-residual-solvents":
             "FDA-2010-N-0327 (Cumene) FDA-2015-D-3474",
