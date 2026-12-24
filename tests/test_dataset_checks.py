@@ -72,6 +72,7 @@ SMALL = Schema(
         r"{} letters": lambda d: len(d["letters.csv"]),
         r"{} areas": lambda d: len(d["areas.csv"]),
         r"{} citations for Acme": lambda d: find(d["letters.csv"], firm="Acme, Inc.")["citations"],
+        r"{} known problem": lambda d: 1,
     },
     claims_between=("## Data", "## Use"),
     not_claims=r"\b20\d\d\b",
@@ -101,7 +102,7 @@ Devices,1
     "README.md": """\
 # Letters
 ## Data
-[3 letters](data/letters.csv) in 2 areas, 2026, with 12 citations for Acme
+[3 letters](data/letters.csv) in 2 areas, 2026, with 12 citations for Acme and 1 known problem
 ## Use
 """,
 }
@@ -266,6 +267,7 @@ class SmallDataset(unittest.TestCase):
             ("2026", "2026, 9 sites", "line 3: nothing checks the figure 9"),
             ("12 citations", "1,200 citations",
              "line 3: says 1,200 in '1,200 citations for Acme', but letters.csv gives 12"),
+            ("1 known", "2 known", "line 3: says 2 in '2 known problem', but the schema gives 1"),
             ("2 areas", "areas", "has no text matching '{} areas'; update or remove that claim"),
             ("## Use", "## Usage", "lacks the headings '## Data' and '## Use'"),
             ("data/letters.csv", "data/letter.csv", "line 3: links to data/letter.csv, which does not exist"),

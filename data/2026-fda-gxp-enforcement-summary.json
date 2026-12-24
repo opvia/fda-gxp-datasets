@@ -97,65 +97,65 @@
     {
       "reference": "ISO 13485:2016 Clause 7.1",
       "short": "Product realization risk management processes not documented",
-      "total": 132,
+      "total": 182,
       "href": "/tools/fda-483-explorer/iso-13485-7-1"
     },
     {
       "reference": "ISO 13485:2016 Clause 8.5.2",
-      "short": "Corrective action not taken",
-      "total": 113,
+      "short": "Corrective action procedures not documented",
+      "total": 165,
       "href": "/tools/fda-483-explorer/iso-13485-8-5-2"
     },
     {
       "reference": "ISO 13485:2016 Clause 8.2.2",
       "short": "Complaint handling procedures not documented",
-      "total": 106,
+      "total": 146,
       "href": "/tools/fda-483-explorer/iso-13485-8-2-2"
     },
     {
       "reference": "ISO 13485:2016 Clause 7.4.1",
       "short": "Procedures for purchasing process not documented",
-      "total": 84,
+      "total": 110,
       "href": "/tools/fda-483-explorer/iso-13485-7-4-1"
     },
     {
       "reference": "ISO 13485:2016 Clause 7.5.6",
       "short": "Process for production and service provision not validated",
-      "total": 66,
+      "total": 94,
       "href": "/tools/fda-483-explorer/iso-13485-7-5-6"
     },
     {
       "reference": "ISO 13485:2016 Clause 8.3.1",
       "short": "Procedure for nonconforming product not documented",
-      "total": 52,
+      "total": 71,
       "href": "/tools/fda-483-explorer/iso-13485-8-3-1"
     },
     {
       "reference": "ISO 13485:2016 Clause 4.1.2",
       "short": "Risk-based approach not applied to QMS processes",
-      "total": 47,
+      "total": 68,
       "href": "/tools/fda-483-explorer/iso-13485-4-1-2"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 7.5.1",
+      "short": "Production controls not adequate",
+      "total": 59,
+      "href": "/tools/fda-483-explorer/iso-13485-7-5-1"
+    },
+    {
+      "reference": "ISO 13485:2016 Clause 8.2.4",
+      "short": "Internal audits not conducted to ensure QMS meets requirements and is effective",
+      "total": 57,
+      "href": "/tools/fda-483-explorer/iso-13485-8-2-4"
     },
     {
       "reference": "ISO 13485:2016 Clause 7.3.9",
       "short": "Procedures to control design and development changes not documented",
-      "total": 44,
+      "total": 54,
       "href": "/tools/fda-483-explorer/iso-13485-7-3-9"
-    },
-    {
-      "reference": "ISO 13485:2016 Clause 4.1.5",
-      "short": "External party controls do not include written quality agreements",
-      "total": 40,
-      "href": "/tools/fda-483-explorer/iso-13485-4-1-5"
-    },
-    {
-      "reference": "ISO 13485:2016 Clause 7.5.1",
-      "short": "Production and service provision not adequate",
-      "total": 40,
-      "href": "/tools/fda-483-explorer/iso-13485-7-5-1"
     }
   ],
-  "totalWarningLetters": 1608,
+  "totalWarningLetters": 1609,
   "wlWindow": "2021 to 2026",
   "wlClosed": 162,
   "wlByArea": [
@@ -165,7 +165,7 @@
     },
     {
       "area": "Devices",
-      "count": 261
+      "count": 262
     },
     {
       "area": "Clinical",
@@ -195,7 +195,7 @@
     },
     {
       "name": "Medical Devices (CDRH / QSR / QMSR)",
-      "total": 261,
+      "total": 262,
       "closed": 75,
       "href": "/tools/fda-warning-letters/medical-devices-qsr-qmsr"
     },
@@ -225,7 +225,7 @@
     },
     {
       "name": "Unapproved Drugs, OTC & Telehealth",
-      "total": 764,
+      "total": 765,
       "closed": 43,
       "href": "/tools/fda-warning-letters/unapproved-telehealth-otc"
     }

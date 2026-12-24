@@ -1147,8 +1147,15 @@ FILES[CITED_JSON] = Document(
 WARNINGS, WARNINGS_JSON = "fda-warning-letters-2021-2026.csv", "fda-warning-letters-2021-2026.json"
 WARNING_AREA = one_of("Drugs", "Devices", "Biologics", "Compounding", "Clinical")
 
+
+def same_kind_above(d: dict, r: dict) -> dict:
+    """The nearest letter above that has the same area and subject, or the letter itself if there is none."""
+    above = reversed(d[WARNINGS][:r.number - 2])  # row 2 of the file is the first letter
+    return next((x for x in above if (x["area"], x["subject"]) == (r["area"], r["subject"])), r)
+
+
 FILES[WARNINGS] = Table(
-    key="fda_url", at_least=1608, ranked_by="issued",
+    key="fda_url", at_least=1609, ranked_by="issued",
     columns={
         "issued": (DATE, "issued"),
         "posted": (DATE, "posted"),
@@ -1171,6 +1178,8 @@ FILES[WARNINGS] = Table(
         "posted is before the letter was issued on {issued}": lambda d, r: r["posted"] >= r["issued"],
         **not_after_update("posted", WARNINGS_JSON),
         "company does not fit {fda_url}": lambda d, r: fits_link(r["company"], r["fda_url"]),
+        "topics differs from the last letter above with the area {area} and the subject {subject}":
+            lambda d, r: r["topics"] == same_kind_above(d, r)["topics"],
         "issued is not the date in {fda_url}":
             lambda d, r: not re.search(r"-\d{8}$", r["fda_url"]) or r["fda_url"].endswith(f"{r['issued']:%m%d%Y}"),
     },
@@ -1673,8 +1682,11 @@ KNOWN = {
     **known(FIRMS, "total_recalls", FIRM_PAGE, {
         "jiangsu-shenli-medical-production-co-ltd-device": "88", "icu-medical-inc-device": "85",
     }),
-    # seal.run has no page for this group yet, so its link goes to the list.
+    # seal.run has no page for these yet, so their links go to the list.
     **known(BIOSIMILARS, "seal_url", "", {"simponi-aria-golimumab": f"{SEAL}/fda-purple-book"}),
+    **known(WARNINGS, "seal_brief_url", WARNING_PAGE, {
+        "robbins-instruments-llc-687984-01212025": f"{SEAL}/fda-warning-letters",
+    }),
 }
 
 # fmt: on

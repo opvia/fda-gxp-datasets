@@ -43,7 +43,7 @@ Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA insp
 | **FDA 510(k) Clearances, Panels & Review Times (2024–2026)** | [`panels csv`](data/fda-510k-specialty-panels-2024-2026.csv) \| [`codes csv`](data/fda-510k-top-50-product-codes-2024-2026.csv) \| [`json`](data/fda-510k-benchmarks-2024-2026.json) | 9,485 clearances, summarized for 19 panels & the top 50 product codes | openFDA Device 510(k) & Classification (`api.fda.gov`) | [FDA 510(k) Predicate Explorer](https://seal.run/tools/fda-510k-explorer) |
 | **Official FDA Drug Shortages & 503B Eligibility** | [`csv`](data/fda-drug-shortages.csv) \| [`json`](data/fda-drug-shortages.json) | 1,608 package listings across 234 drugs (70 currently in shortage, 53 of them injectable) | openFDA Drug Shortages API (`api.fda.gov`) | [FDA Drug Shortages Tracker](https://seal.run/tools/fda-drug-shortages) |
 | **FDA Form 483 Citations (FY2023–FY2025)** | [`csv`](data/fda-form-483-citations.csv) \| [`json`](data/fda-form-483-citations.json) | 273 cited sections of 21 CFR (185 drug, 88 device) | FDA Inspection Observations & FDA Data Dashboard | [FDA Form 483 Explorer](https://seal.run/tools/fda-483-explorer) |
-| **FDA GxP Warning Letters (2021–2026)** | [`csv`](data/fda-warning-letters-2021-2026.csv) \| [`json`](data/fda-warning-letters-2021-2026.json) | 1,608 letters (CDER, CBER, CDRH, 503B, BIMO) | FDA Warning Letters Index (`fda.gov`) | [FDA Warning Letters Explorer](https://seal.run/tools/fda-warning-letters) |
+| **FDA GxP Warning Letters (2021–2026)** | [`csv`](data/fda-warning-letters-2021-2026.csv) \| [`json`](data/fda-warning-letters-2021-2026.json) | 1,609 letters (CDER, CBER, CDRH, 503B, BIMO) | FDA Warning Letters Index (`fda.gov`) | [FDA Warning Letters Explorer](https://seal.run/tools/fda-warning-letters) |
 | **FDA Section 503B Outsourcing Facilities** | [`csv`](data/fda-503b-outsourcing-facilities.csv) \| [`json`](data/fda-503b-outsourcing-facilities.json) | 100 active sites across 28 US states | FDA Registered Outsourcing Facilities | [FDA 503B Directory](https://seal.run/tools/fda-503b-directory) |
 | **openFDA Drug & Device Recalls (2023–2026)** | [`causes csv`](data/openfda-recall-causes-2023-2026.csv) \| [`firms csv`](data/openfda-top-recalling-firms-2023-2026.csv) | 15,036 classified recall records (one per recalled product) across 16 root causes & top firms | openFDA Enforcement Reports (`api.fda.gov`) | [openFDA Recall Explorer](https://seal.run/tools/fda-recall-explorer) |
 | **21 CFR 820 to FDA QMSR (ISO 13485:2016) Crosswalk** | [`csv`](data/qmsr-iso13485-crosswalk.csv) \| [`json`](data/qmsr-iso13485-crosswalk.json) | 22 legacy QSR sections + FY2026 QMSR citation counts | FDA QMSR Final Rule (89 FR 7496) | [QMSR Crosswalk](https://seal.run/tools/qmsr-crosswalk) |
@@ -53,7 +53,7 @@ Clean, machine-readable **CC0 CSV & JSON** open datasets of official US FDA insp
 
 You can rebuild the 510(k), PMA, drug shortage and MAUDE files from FDA's public API with `python3 scripts/refresh_openfda.py 510k pma shortages maude`.
 
-`python3 scripts/validate_datasets.py` (Python 3.10 or later, no packages) checks every file in `data/` against a schema, and the figures in this section and the next against the files. `15` cells break a rule but stay as they are, mostly because FDA publishes them so; `KNOWN` in that script gives the reasons.
+`python3 scripts/validate_datasets.py` (Python 3.10 or later, no packages) checks every file in `data/` against a schema, and the figures in this section and the next against the files. `16` cells break a rule but stay as they are, mostly because FDA publishes them so; `KNOWN` in that script gives the reasons.
 
 ---
 
@@ -66,7 +66,7 @@ You can rebuild the 510(k), PMA, drug shortage and MAUDE files from FDA's public
 - **FDA 510(k) Review Times (2024–2026):** `9,485` clearances with an overall median of **`128` days** (`56d` Clinical Toxicology to `239d` Pathology, across `19` panels); #1 cleared product code is **`QIH`** (Automated Radiological Image Processing Software — `250` clearances, `21 CFR 892.2050`, median `139d`). Medians cover every clearance, and De Novo grants are excluded.
 - **Active US FDA Drug Shortages:** **`70` drugs in shortage** (`1,112` package listings), of which **`53` (`75.7%`) are injectable**. `eligible_503b` means the drug is on FDA's current shortage list, which is one of the Section 503B conditions for compounding it; it is not an FDA decision.
 - **Active FDA GxP Guidances:** **`1,851` official life-sciences guidances** (`1,524` Final, `327` Draft, `4` open for federal docket comments on 2 December 2026)
-- **Drug Form 483s:** +40% from FY2023 (510) to FY2025 (713); **Biologics Form 483s:** +144% (45 to 110); **FY2026 QMSR:** ISO 13485 Clause 7.1 (Risk management) ranked #1 with `132` citations
+- **Drug Form 483s:** +40% from FY2023 (510) to FY2025 (713); **Biologics Form 483s:** +144% (45 to 110); **FY2026 QMSR:** ISO 13485 Clause 7.1 (Risk management) ranked #1 with `182` citations
 
 ---
 

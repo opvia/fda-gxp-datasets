@@ -4,12 +4,12 @@
   "canonicalUrl": "https://seal.run/tools/fda-warning-letters",
   "lastUpdated": "2026-11-24",
   "window": "2021 to 2026",
-  "total": 1608,
+  "total": 1609,
   "withResponse": 0,
   "withCloseout": 162,
   "byArea": {
     "Drugs": 1116,
-    "Devices": 261,
+    "Devices": 262,
     "Biologics": 72,
     "Compounding": 62,
     "Clinical": 97
@@ -19,7 +19,7 @@
     "2022": 205,
     "2023": 218,
     "2024": 245,
-    "2025": 398,
+    "2025": 399,
     "2026": 328
   },
   "letters": [
@@ -10864,6 +10864,22 @@
       "hasCloseout": true,
       "fdaUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nubratori-inc-dba-nubratori-rx-700513-01222025",
       "sealBriefUrl": "https://seal.run/tools/fda-warning-letters/letter/nubratori-inc-dba-nubratori-rx-700513-01222025"
+    },
+    {
+      "issued": "2025-01-21",
+      "posted": "2025-02-18",
+      "company": "Robbins Instruments, LLC",
+      "area": "Devices",
+      "office": "ORP: Office of Regulatory Programs, Office of Product Evaluation and Quality",
+      "subject": "Medical Device/Misbranded/Unapproved Device/Quality System Regulation",
+      "topics": [
+        "medical-devices-qsr-qmsr",
+        "unapproved-telehealth-otc"
+      ],
+      "hasResponse": false,
+      "hasCloseout": false,
+      "fdaUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/robbins-instruments-llc-687984-01212025",
+      "sealBriefUrl": "https://seal.run/tools/fda-warning-letters"
     },
     {
       "issued": "2025-01-21",
