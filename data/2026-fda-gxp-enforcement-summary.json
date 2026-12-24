@@ -230,8 +230,8 @@
       "href": "/tools/fda-warning-letters/unapproved-telehealth-otc"
     }
   ],
-  "totalRecalls": 17206,
-  "totalClassI": 1846,
+  "totalRecalls": 15036,
+  "totalClassI": 1859,
   "topRecallCauses": [
     {
       "name": "Device Nonconforming Material & Manufacturing",

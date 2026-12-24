@@ -1020,7 +1020,7 @@
       "status": "Draft",
       "openForComment": false,
       "commentClose": "2026-07-30",
-      "docket": "FDA-2026- D-2839",
+      "docket": "FDA-2026-D-2839",
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -3387,7 +3387,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "Docket No. FDA-2022-D-0084",
+      "docket": "FDA-2022-D-0084",
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -10506,7 +10506,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "FDA-2019-D-4212.",
+      "docket": "FDA-2019-D-4212",
       "topics": [
         "biologics-cell-gene-therapy"
       ],
@@ -11386,7 +11386,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "FDA-2015-D-4750.",
+      "docket": "FDA-2015-D-4750",
       "topics": [
         "biologics-cell-gene-therapy"
       ],
@@ -11474,7 +11474,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -11540,7 +11540,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": "2018-10-10",
-      "docket": "2008-D-0205",
+      "docket": "FDA-2008-D-0205",
       "topics": [
         "biologics-cell-gene-therapy",
         "cmc-quality-submissions"
@@ -11557,7 +11557,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": "2018-10-18",
-      "docket": "FDA 2018-D-2238",
+      "docket": "FDA-2018-D-2238",
       "topics": [
         "biologics-cell-gene-therapy"
       ],
@@ -12875,7 +12875,7 @@
       "status": "Draft",
       "openForComment": false,
       "commentClose": null,
-      "docket": "FDA-2018-D-4525.",
+      "docket": "FDA-2018-D-4525",
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -15348,7 +15348,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "biologics-cell-gene-therapy",
         "cmc-quality-submissions"
@@ -21431,7 +21431,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -21582,7 +21582,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -22638,7 +22638,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -23859,7 +23859,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -24513,7 +24513,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -24659,7 +24659,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cgmp-manufacturing",
         "biologics-cell-gene-therapy",
@@ -25278,7 +25278,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "combination-products-labeling"
       ],
@@ -25393,7 +25393,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -25443,7 +25443,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "biologics-cell-gene-therapy"
       ],
@@ -26893,7 +26893,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -28416,7 +28416,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -28433,7 +28433,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cgmp-manufacturing",
         "inspections-enforcement"
@@ -28450,7 +28450,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "combination-products-labeling",
         "inspections-enforcement"
@@ -28467,7 +28467,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -28483,7 +28483,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -28516,7 +28516,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -28532,7 +28532,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cmc-quality-submissions"
       ],
@@ -29499,7 +29499,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -29631,7 +29631,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -30242,7 +30242,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "combination-products-labeling",
         "inspections-enforcement"
@@ -30259,7 +30259,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "combination-products-labeling",
         "inspections-enforcement"
@@ -30276,7 +30276,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -30292,7 +30292,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -30653,7 +30653,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "cgmp-manufacturing",
         "inspections-enforcement"
@@ -30753,7 +30753,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -30805,7 +30805,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -30838,7 +30838,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -30854,7 +30854,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -30870,7 +30870,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -30886,7 +30886,7 @@
       "status": "Final",
       "openForComment": false,
       "commentClose": null,
-      "docket": "None found",
+      "docket": null,
       "topics": [
         "inspections-enforcement"
       ],
@@ -31324,7 +31324,7 @@
       "pdfUrl": "https://www.fda.gov/media/73819/download"
     },
     {
-      "issued": "1900-01-01",
+      "issued": null,
       "title": "CPG Sec. 335.300 Hypnotherapy Devices - Self-Hypnotic Tape Recordings",
       "centers": [
         "CDRH",
@@ -31342,7 +31342,7 @@
       "pdfUrl": "https://www.fda.gov/media/83980/download"
     },
     {
-      "issued": "",
+      "issued": null,
       "title": "Formas posológicas orales sólidas de liberación inmediata Cambios de escala y posteriores a la aprobación: documentación química, de fabricación y controles, de pruebas de disolución in vitro y bioequivalencia in vivo.",
       "centers": [
         "CDER"
@@ -31358,7 +31358,7 @@
       "pdfUrl": null
     },
     {
-      "issued": "",
+      "issued": null,
       "title": "Guía para la Industria: Formas de dosificación oral de liberación prolongada: elaboración, evaluación y aplicación de correlaciones in vitro/in vivo",
       "centers": [
         "CDER"
@@ -31374,7 +31374,7 @@
       "pdfUrl": null
     },
     {
-      "issued": "",
+      "issued": null,
       "title": "Guía para la Industria: Pruebas de disolución de formas de dosificación oral sólidas de liberación inmediata.",
       "centers": [
         "CDER"
@@ -31390,7 +31390,7 @@
       "pdfUrl": null
     },
     {
-      "issued": "",
+      "issued": null,
       "title": "New/Revised/Withdrawn Guidances 2014",
       "centers": [
         "CDER"

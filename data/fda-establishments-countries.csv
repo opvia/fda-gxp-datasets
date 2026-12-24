@@ -1,16 +1,16 @@
 slug,kind,code,name,totalListings,manufacturers,contractManufacturers,contractSterilizers,complaintEstablishments,topProductCodes
-united-states,country,US,United States,158354,47063,25443,22537,28381,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-china,country,CN,China,43260,30110,12339,1307,354,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-germany,country,DE,Germany,21503,8801,8045,1207,1130,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-mexico,country,MX,Mexico,8544,3442,3561,534,101,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-pakistan,country,PK,Pakistan,8475,8158,1166,2,6,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-canada,country,CA,Canada,7573,1731,485,143,384,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-switzerland,country,CH,Switzerland,6936,2257,1595,882,1074,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-united-kingdom,country,GB,United Kingdom,6879,2672,656,1107,368,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-india,country,IN,India,6426,3905,904,123,1589,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-south-korea,country,KR,South Korea,6325,4535,374,93,174,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-japan,country,JP,Japan,6001,2986,618,125,691,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-taiwan,country,TW,Taiwan,5458,3333,1166,53,124,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-france,country,FR,France,5331,2163,1205,924,452,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-netherlands,country,NL,Netherlands,4838,396,263,197,351,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
-malaysia,country,MY,Malaysia,3972,1182,2235,310,45,[object Object]; [object Object]; [object Object]; [object Object]; [object Object]; [object Object]
+united-states,country,US,United States,158354,47063,25443,22537,28381,KWP (3675); HWC (3574); KWQ (3354); MNI (2770); MNH (2739); NKB (2631)
+china,country,CN,China,43260,30110,12339,1307,354,HQY (536); DXN (501); ITX (468); ISA (464); LYU (446); HQZ (444)
+germany,country,DE,Germany,21503,8801,8045,1207,1130,HWC (433); GCJ (410); GEI (393); HRS (366); LZO (274); HSB (216)
+mexico,country,MX,Mexico,8544,3442,3561,534,101,GEI (216); FPA (198); MBI (112); NAY (108); GCJ (107); DYB (94)
+pakistan,country,PK,Pakistan,8475,8158,1166,2,6,HTD (120); LRW (117); GDZ (105); FHQ (103); HDF (91); EIG (90)
+canada,country,CA,Canada,7573,1731,485,143,384,LLZ (136); EBF (135); LPL (114); LZA (112); EMA (109); ITX (108)
+switzerland,country,CH,Switzerland,6936,2257,1595,882,1074,HRS (654); HWC (577); KWP (456); KWQ (366); MNI (333); MNH (331)
+united-kingdom,country,GB,United Kingdom,6879,2672,656,1107,368,NAY (201); LPL (158); FRO (139); LZO (128); GEI (127); MVN (109)
+india,country,IN,India,6426,3905,904,123,1589,IYO (279); IYN (274); ITX (268); KWP (243); KWQ (181); MNH (174)
+south-korea,country,KR,South Korea,6325,4535,374,93,174,IYO (333); ITX (332); NHA (328); IYN (323); DZE (264); HWC (155)
+japan,country,JP,Japan,6001,2986,618,125,691,ITX (419); IYO (314); IYN (308); JAK (184); MQB (148); EOQ (142)
+taiwan,country,TW,Taiwan,5458,3333,1166,53,124,LPH (143); DXN (141); JWH (133); NBW (118); HWC (109); JDI (109)
+france,country,FR,France,5331,2163,1205,924,452,KWP (212); HWC (210); MNI (194); MNH (190); HRS (169); KWS (151)
+netherlands,country,NL,Netherlands,4838,396,263,197,351,MOS (157); HWC (136); NAY (124); GEI (117); NHA (103); GCJ (101)
+malaysia,country,MY,Malaysia,3972,1182,2235,310,45,LZA (691); LZC (422); LYY (256); KGO (245); HWC (235); HRS (175)
