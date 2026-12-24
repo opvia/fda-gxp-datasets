@@ -5,7 +5,7 @@
   "window": "2023-01-01 to 2026-11-18",
   "totalUniqueRecalls": 15036,
   "totalCategoryMatches": 17206,
-  "methodologyNote": "Official openFDA Enforcement Reports (2023-01-01 to 2026-11-18) contain 15,036 unique recall actions (3,494 Drugs + 11,542 Devices). The 16 root-cause buckets below are non-exclusive keyword queries against reason_for_recall (summing to 17,206 category matches) because a single recall can cite multiple quality defects.",
+  "methodologyNote": "openFDA's enforcement reports for 2023-01-01 to 2026-11-18 hold 15,036 classified recall records (3,494 drug and 11,542 device). FDA numbers each recalled product separately, so one recall can have several records. The 16 root causes below are keyword searches of reason_for_recall. A record can match more than one, so they add up to 17,206.",
   "totals": {
     "Drugs": {
       "2023": {

@@ -11,11 +11,11 @@
   "euNcrCount": 81,
   "ukMhraNcrCount": 8,
   "prohibitionOfSupplyCount": 44,
-  "sterilityOrContaminationCount": 69,
+  "sterilityOrContaminationCount": 67,
   "dataIntegrityOrPqsCount": 66,
   "uniqueManufacturers": 79,
   "uniqueCountries": 25,
-  "uniqueAuthorities": 21,
+  "uniqueAuthorities": 26,
   "byYear": [
     {
       "year": "2019",
@@ -73,19 +73,24 @@
       "count": 44
     },
     {
+      "slug": "suspension-revocation-ma",
+      "label": "Marketing Authorisation Action",
+      "count": 37
+    },
+    {
       "slug": "batch-recall",
       "label": "Batch Recall Assessment / Action",
       "count": 37
     },
     {
-      "slug": "suspension-revocation-ma",
-      "label": "Marketing Authorisation Action",
-      "count": 26
-    },
-    {
       "slug": "withdrawal-gmpc",
       "label": "Withdrawal of GMP Certificate",
-      "count": 23
+      "count": 36
+    },
+    {
+      "slug": "other",
+      "label": "Other",
+      "count": 25
     },
     {
       "slug": "suspension-revocation-mia",
@@ -96,6 +101,11 @@
       "slug": "cep-suspension",
       "label": "EDQM CEP Suspension / Voiding",
       "count": 18
+    },
+    {
+      "slug": "suspension-clinical-trials",
+      "label": "Suspension of Clinical Trials",
+      "count": 5
     }
   ],
   "deficiencies": [
@@ -1149,9 +1159,9 @@
         "Validate aseptic process simulations (media fills), airflow smoke studies and worst-case interventions against commercial batch duration and crew size.",
         "Investigate every Grade A/B microbial excursion and operator glove-print recovery immediately with documented batch impact before QP release."
       ],
-      "ncrCount": 38,
-      "ncrSharePct": 43,
-      "euNcrCount": 37,
+      "ncrCount": 36,
+      "ncrSharePct": 40,
+      "euNcrCount": 35,
       "ukNcrCount": 1,
       "mhraTotalCitations": 777,
       "mhra2019Citations": 329,
@@ -1308,7 +1318,6 @@
         "eu-182734-hebei-shengxue-dacheng-pharmaceutica",
         "eu-180165-indeus-life-sciences-private-limited",
         "eu-180341-zim-laboratories-limited",
-        "eu-177879-emix-limited",
         "eu-177178-nectar-life-sciences-limited",
         "eu-184843-ceph-lifesciences-private-limited",
         "eu-174931-yung-shin-pharm-ind-co-ltd",
@@ -1318,7 +1327,6 @@
         "eu-167786-haimen-pharma-inc",
         "eu-163487-beximco-pharmaceuticals-limited",
         "mhra-insp-gmp-5174718953344-0001-ncr",
-        "eu-159255-biogalenica-project-and-consulting-s",
         "eu-125802-legacy-pharmaceuticals-switzerland-g",
         "eu-63181-vakos-xt-a-s",
         "eu-57137-jiangxi-dongfeng-pharmaceutical-co-l"
