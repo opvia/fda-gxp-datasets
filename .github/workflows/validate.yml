@@ -18,3 +18,5 @@ jobs:
           persist-credentials: false
       - name: Run dataset schema & integrity checks
         run: python3 scripts/validate_datasets.py
+      - name: Check that the scripts reject bad data
+        run: python3 -m unittest discover -s tests
