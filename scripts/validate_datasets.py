@@ -608,6 +608,15 @@ FILES[CLIFFS] = Table(
         "notable_rlds": (Many(TEXT), lambda x: [y["tradeName"] for y in x["topDrugs"][:5]]),
     },
 )
+
+
+def exclusivity_category(d: dict, code: str) -> str:
+    """The letters of a code such as I-913, if the file sums up that category."""
+    letters = re.match(r"[A-Z]+\*?", code)[0]
+    category = {"NDF": "NP", "NS": "NP"}.get(letters, letters)  # a new dosage form or strength is a new product
+    return category if category in {x["code"] for x in d[ORANGE]["exclusivitySummaries"]} else "OTHER"
+
+
 FILES[ORANGE] = Document(
     {
         "source": TEXT, "sourceUrl": LINK, "lastUpdated": DATE,
@@ -643,6 +652,7 @@ FILES[ORANGE] = Document(
             }
             for r in [find(d[RLDS], seal_url=f"{SEAL}/fda-orange-book/drug/{x['slug']}", cliff_year=p["year"])]
         ][0],
+        "drugs[].exclusivities[].category": lambda d, p, x: exclusivity_category(d, x["code"]),
         # The lists stop at 12 patents and 8 exclusivities, so a full list may lack the latest one.
         "drugs[].earliestPatentExpiry": lambda d, x: min((y["expireDate"] for y in x["patents"]), default=None),
         "drugs[].latestPatentExpiry": lambda d, x: (
