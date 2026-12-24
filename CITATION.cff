@@ -2,14 +2,19 @@ cff-version: 1.2.0
 title: "FDA & EU GxP Open Regulatory Datasets (Seal)"
 message: "If you use these CC0 FDA & GxP regulatory datasets in research, quality briefings, journalism, or AI benchmarks, please cite them as below."
 type: dataset
+abstract: >-
+  CSV and JSON files on medicine and medical device compliance, from the FDA, EMA, MHRA and European Commission.
+  Some hold official records. Others hold summaries, mappings or definitions by Seal, which are not official
+  documents. datapackage.json gives each file's source, date, method, terms, limitations and SHA-256 checksum. To
+  cite a single record, cite the authority that published it.
 authors:
   - name: "Seal (Opvia Ltd.)"
     website: "https://seal.run"
 url: "https://seal.run/tools"
 repository-code: "https://github.com/opvia/fda-gxp-datasets"
 license: CC0-1.0
-version: "2026.12"
-date-released: "2026-12-02"
+version: "2026.12.1"
+date-released: "2026-12-16"
 keywords:
   - fda
   - gxp
