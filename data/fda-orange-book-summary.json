@@ -1,24 +1,24 @@
 {
   "source": "U.S. FDA Orange Book (Approved Drug Products with Therapeutic Equivalence Evaluations)",
   "sourceUrl": "https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files",
-  "lastUpdated": "2026-11-13",
-  "editionFilename": "EOBZIP_2026_10.zip",
-  "totalProducts": 48990,
-  "activeRxProducts": 24869,
-  "activeOtcProducts": 791,
-  "discontinuedProducts": 23330,
-  "totalNdaCount": 5551,
-  "totalAndaCount": 21942,
-  "totalRldCount": 4047,
-  "totalPatentListings": 22599,
-  "activePatentListings": 22354,
-  "totalExclusivityListings": 2462,
-  "activeExclusivityListings": 2408,
+  "lastUpdated": "2026-12-11",
+  "editionFilename": "EOBZIP_2026_11.zip",
+  "totalProducts": 49166,
+  "activeRxProducts": 24972,
+  "activeOtcProducts": 789,
+  "discontinuedProducts": 23405,
+  "totalNdaCount": 5568,
+  "totalAndaCount": 22000,
+  "totalRldCount": 4064,
+  "totalPatentListings": 22833,
+  "activePatentListings": 21476,
+  "totalExclusivityListings": 2480,
+  "activeExclusivityListings": 1870,
   "cliffYears": [
     {
       "year": 2026,
-      "rldCount": 40,
-      "patentExpiryCount": 551,
+      "rldCount": 39,
+      "patentExpiryCount": 550,
       "exclusivityExpiryCount": 588,
       "topDrugs": [
         {
@@ -96,8 +96,8 @@
     {
       "year": 2027,
       "rldCount": 42,
-      "patentExpiryCount": 743,
-      "exclusivityExpiryCount": 556,
+      "patentExpiryCount": 749,
+      "exclusivityExpiryCount": 559,
       "topDrugs": [
         {
           "slug": "oxtellar-xr-oxcarbazepine",
@@ -174,7 +174,7 @@
     {
       "year": 2028,
       "rldCount": 60,
-      "patentExpiryCount": 549,
+      "patentExpiryCount": 554,
       "exclusivityExpiryCount": 444,
       "topDrugs": [
         {
@@ -252,8 +252,8 @@
     {
       "year": 2029,
       "rldCount": 65,
-      "patentExpiryCount": 704,
-      "exclusivityExpiryCount": 311,
+      "patentExpiryCount": 707,
+      "exclusivityExpiryCount": 316,
       "topDrugs": [
         {
           "slug": "jakafi-ruxolitinib-phosphate",
@@ -277,18 +277,18 @@
           "latestExpiry": "2029-10-02"
         },
         {
-          "slug": "verkazia-cyclosporine",
-          "tradeName": "Verkazia",
-          "ingredient": "Cyclosporine",
-          "applicant": "Harrow Eye Llc",
-          "latestExpiry": "2029-06-02"
-        },
-        {
           "slug": "ofev-nintedanib-esylate",
           "tradeName": "Ofev",
           "ingredient": "Nintedanib Esylate",
           "applicant": "Boehringer Ingelheim Pharmaceuticals Inc",
           "latestExpiry": "2029-12-07"
+        },
+        {
+          "slug": "verkazia-cyclosporine",
+          "tradeName": "Verkazia",
+          "ingredient": "Cyclosporine",
+          "applicant": "Harrow Eye Llc",
+          "latestExpiry": "2029-06-02"
         },
         {
           "slug": "opsumit-macitentan",
@@ -330,7 +330,7 @@
     {
       "year": 2030,
       "rldCount": 51,
-      "patentExpiryCount": 724,
+      "patentExpiryCount": 723,
       "exclusivityExpiryCount": 193,
       "topDrugs": [
         {
@@ -408,8 +408,8 @@
     {
       "year": 2031,
       "rldCount": 81,
-      "patentExpiryCount": 651,
-      "exclusivityExpiryCount": 213,
+      "patentExpiryCount": 652,
+      "exclusivityExpiryCount": 220,
       "topDrugs": [
         {
           "slug": "orkambi-ivacaftor",
@@ -485,9 +485,9 @@
     },
     {
       "year": 2032,
-      "rldCount": 62,
-      "patentExpiryCount": 487,
-      "exclusivityExpiryCount": 72,
+      "rldCount": 63,
+      "patentExpiryCount": 489,
+      "exclusivityExpiryCount": 73,
       "topDrugs": [
         {
           "slug": "tasigna-nilotinib-hydrochloride",
@@ -568,17 +568,17 @@
       "slug": "nce",
       "label": "New Chemical Entity (NCE)",
       "statutoryTerm": "5 years (21 CFR 314.108)",
-      "activeEntries": 433,
-      "distinctApplications": 210,
-      "latestExpiry": "2031-09-28"
+      "activeEntries": 370,
+      "distinctApplications": 174,
+      "latestExpiry": "2031-11-12"
     },
     {
       "code": "ODE",
       "slug": "ode",
       "label": "Orphan Drug Exclusivity (ODE)",
       "statutoryTerm": "7 years (21 CFR 316.31)",
-      "activeEntries": 601,
-      "distinctApplications": 246,
+      "activeEntries": 514,
+      "distinctApplications": 218,
       "latestExpiry": "2033-09-09"
     },
     {
@@ -586,8 +586,8 @@
       "slug": "ped",
       "label": "Pediatric Exclusivity (PED)",
       "statutoryTerm": "+6 months added to existing patents/exclusivities",
-      "activeEntries": 533,
-      "distinctApplications": 126,
+      "activeEntries": 286,
+      "distinctApplications": 77,
       "latestExpiry": "2031-11-29"
     },
     {
@@ -595,8 +595,8 @@
       "slug": "new-indication",
       "label": "New Clinical Indication (I-codes)",
       "statutoryTerm": "3 years (new clinical investigations)",
-      "activeEntries": 245,
-      "distinctApplications": 94,
+      "activeEntries": 181,
+      "distinctApplications": 71,
       "latestExpiry": "2029-10-07"
     },
     {
@@ -604,18 +604,18 @@
       "slug": "new-product",
       "label": "New Product / Dosage Form (NP / NDF / NS)",
       "statutoryTerm": "3 years (new formulation, route or strength)",
-      "activeEntries": 155,
-      "distinctApplications": 98,
-      "latestExpiry": "2029-10-08"
+      "activeEntries": 103,
+      "distinctApplications": 70,
+      "latestExpiry": "2029-10-16"
     },
     {
       "code": "CGT",
       "slug": "cgt",
       "label": "Competitive Generic Therapy (CGT)",
       "statutoryTerm": "180 days (first approved generic for inadequate competition)",
-      "activeEntries": 42,
-      "distinctApplications": 28,
-      "latestExpiry": "2027-04-24"
+      "activeEntries": 10,
+      "distinctApplications": 8,
+      "latestExpiry": "2027-05-10"
     },
     {
       "code": "GAIN",
@@ -631,15 +631,15 @@
       "slug": "new-dosing-clinical",
       "label": "New Dosing / Clinical Data (D-codes)",
       "statutoryTerm": "3 years (new clinical investigations supporting dosing or regimen)",
-      "activeEntries": 25,
-      "distinctApplications": 18,
+      "activeEntries": 12,
+      "distinctApplications": 10,
       "latestExpiry": "2029-02-19"
     }
   ],
   "topApplicants": [
     {
       "name": "Aurobindo Pharma Ltd",
-      "activeProducts": 966,
+      "activeProducts": 972,
       "rldCount": 0
     },
     {
@@ -649,28 +649,28 @@
     },
     {
       "name": "Alembic Pharmaceuticals Ltd",
-      "activeProducts": 491,
+      "activeProducts": 494,
       "rldCount": 1
     },
     {
       "name": "Hikma Pharmaceuticals Usa Inc",
-      "activeProducts": 479,
+      "activeProducts": 481,
       "rldCount": 44
+    },
+    {
+      "name": "DR Reddys Laboratories Ltd",
+      "activeProducts": 421,
+      "rldCount": 1
+    },
+    {
+      "name": "Sandoz Inc",
+      "activeProducts": 417,
+      "rldCount": 34
     },
     {
       "name": "Fresenius Kabi Usa Llc",
       "activeProducts": 417,
       "rldCount": 33
-    },
-    {
-      "name": "DR Reddys Laboratories Ltd",
-      "activeProducts": 413,
-      "rldCount": 0
-    },
-    {
-      "name": "Sandoz Inc",
-      "activeProducts": 412,
-      "rldCount": 34
     },
     {
       "name": "Chartwell Rx Sciences Llc",
@@ -679,7 +679,7 @@
     },
     {
       "name": "Macleods Pharmaceuticals Ltd",
-      "activeProducts": 377,
+      "activeProducts": 379,
       "rldCount": 0
     },
     {
@@ -689,18 +689,23 @@
     },
     {
       "name": "Apotex Inc",
-      "activeProducts": 329,
+      "activeProducts": 328,
       "rldCount": 10
     },
     {
       "name": "Mylan Pharmaceuticals Inc",
-      "activeProducts": 304,
+      "activeProducts": 306,
       "rldCount": 5
     },
     {
       "name": "Rising Pharma Holdings Inc",
-      "activeProducts": 300,
+      "activeProducts": 301,
       "rldCount": 6
+    },
+    {
+      "name": "Msn Laboratories Private Ltd",
+      "activeProducts": 283,
+      "rldCount": 0
     },
     {
       "name": "Baxter Healthcare Corp",
@@ -713,9 +718,9 @@
       "rldCount": 53
     },
     {
-      "name": "Msn Laboratories Private Ltd",
+      "name": "Lupin Ltd",
       "activeProducts": 272,
-      "rldCount": 0
+      "rldCount": 3
     },
     {
       "name": "Teva Pharmaceuticals Usa Inc",
@@ -723,33 +728,23 @@
       "rldCount": 1
     },
     {
-      "name": "Lupin Ltd",
-      "activeProducts": 266,
-      "rldCount": 2
-    },
-    {
       "name": "Accord Healthcare Inc",
       "activeProducts": 257,
       "rldCount": 3
     },
     {
-      "name": "Pharmazone",
-      "activeProducts": 253,
-      "rldCount": 0
-    },
-    {
       "name": "Prinston Pharmaceutical Inc",
-      "activeProducts": 246,
-      "rldCount": 0
-    },
-    {
-      "name": "Glenmark Pharmaceuticals Ltd",
-      "activeProducts": 235,
+      "activeProducts": 249,
       "rldCount": 0
     },
     {
       "name": "Sciegen Pharmaceuticals Inc",
-      "activeProducts": 235,
+      "activeProducts": 238,
+      "rldCount": 0
+    },
+    {
+      "name": "Glenmark Pharmaceuticals Ltd",
+      "activeProducts": 231,
       "rldCount": 0
     },
     {
@@ -759,8 +754,13 @@
     },
     {
       "name": "Sun Pharmaceutical Industries Ltd",
-      "activeProducts": 221,
+      "activeProducts": 222,
       "rldCount": 8
+    },
+    {
+      "name": "Epic Pharma Llc",
+      "activeProducts": 221,
+      "rldCount": 0
     }
   ],
   "drugs": [
@@ -1397,7 +1397,7 @@
       "rld": true,
       "rs": true,
       "marketType": "RX",
-      "genericCount": 12,
+      "genericCount": 11,
       "earliestPatentExpiry": "2027-05-31",
       "latestPatentExpiry": "2033-06-28",
       "latestExclusivityExpiry": null,
@@ -1603,7 +1603,7 @@
       "exclusivities": [
         {
           "code": "M-14",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2027-12-13"
         },
         {
@@ -1755,12 +1755,12 @@
         },
         {
           "code": "M-311",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2027-09-27"
         },
         {
           "code": "M-312",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2027-09-27"
         },
         {
@@ -1897,7 +1897,7 @@
         },
         {
           "code": "M-313",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2027-12-20"
         },
         {
@@ -1945,7 +1945,7 @@
       "rld": true,
       "rs": true,
       "marketType": "RX",
-      "genericCount": 2,
+      "genericCount": 1,
       "earliestPatentExpiry": "2026-06-07",
       "latestPatentExpiry": "2042-12-30",
       "latestExclusivityExpiry": "2026-06-17",
@@ -2178,7 +2178,7 @@
       "rld": true,
       "rs": true,
       "marketType": "RX",
-      "genericCount": 15,
+      "genericCount": 14,
       "earliestPatentExpiry": "2026-04-04",
       "latestPatentExpiry": "2041-10-01",
       "latestExclusivityExpiry": "2027-12-12",
@@ -2272,7 +2272,7 @@
       "exclusivities": [
         {
           "code": "M-298",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2026-05-08"
         },
         {
@@ -2530,7 +2530,7 @@
       "exclusivities": [
         {
           "code": "M-270",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2026-10-20"
         },
         {
@@ -2662,7 +2662,7 @@
         },
         {
           "code": "M-301",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2026-07-13"
         },
         {
@@ -2862,14 +2862,14 @@
           "useCode": "U-1470"
         },
         {
-          "patentNo": "8334270*PED",
+          "patentNo": "8580765*PED",
           "expireDate": "2028-09-21",
           "substance": false,
           "product": false,
           "useCode": ""
         },
         {
-          "patentNo": "8580765*PED",
+          "patentNo": "8334270*PED",
           "expireDate": "2028-09-21",
           "substance": false,
           "product": false,
@@ -3676,18 +3676,18 @@
           "useCode": "U-4006"
         },
         {
-          "patentNo": "11896572",
+          "patentNo": "12766122",
           "expireDate": "2037-07-21",
           "substance": false,
-          "product": true,
-          "useCode": ""
+          "product": false,
+          "useCode": "U-4652"
         },
         {
-          "patentNo": "11839597",
+          "patentNo": "12478604",
           "expireDate": "2037-07-21",
           "substance": false,
-          "product": true,
-          "useCode": ""
+          "product": false,
+          "useCode": "U-4654"
         }
       ],
       "exclusivities": [
@@ -4958,7 +4958,7 @@
         },
         {
           "code": "M-14",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2029-07-01"
         },
         {
@@ -5445,7 +5445,7 @@
         },
         {
           "code": "M-14",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2029-07-01"
         },
         {
@@ -5648,7 +5648,7 @@
         },
         {
           "code": "M-318",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2028-10-02"
         },
         {
@@ -5732,14 +5732,14 @@
           "useCode": "U-2040"
         },
         {
-          "patentNo": "8580765*PED",
+          "patentNo": "8334270*PED",
           "expireDate": "2028-09-21",
           "substance": false,
           "product": false,
           "useCode": ""
         },
         {
-          "patentNo": "8334270*PED",
+          "patentNo": "8580765*PED",
           "expireDate": "2028-09-21",
           "substance": false,
           "product": false,
@@ -5898,7 +5898,7 @@
         },
         {
           "code": "M-305",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2027-04-24"
         },
         {
@@ -6072,7 +6072,7 @@
       "genericCount": 0,
       "earliestPatentExpiry": "2027-11-18",
       "latestPatentExpiry": "2038-12-14",
-      "latestExclusivityExpiry": "2032-07-28",
+      "latestExclusivityExpiry": "2033-08-20",
       "cliffYear": 2038,
       "patents": [
         {
@@ -6156,7 +6156,7 @@
       "exclusivities": [
         {
           "code": "M-288",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2026-02-08"
         },
         {
@@ -6183,6 +6183,16 @@
           "code": "ODE-539",
           "category": "ODE",
           "expireDate": "2032-07-28"
+        },
+        {
+          "code": "ODE-563",
+          "category": "ODE",
+          "expireDate": "2033-08-20"
+        },
+        {
+          "code": "ODE-564",
+          "category": "ODE",
+          "expireDate": "2033-08-20"
         }
       ]
     },
@@ -6415,7 +6425,7 @@
         },
         {
           "code": "M-299",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2026-07-20"
         },
         {
@@ -6950,7 +6960,7 @@
       "exclusivities": [
         {
           "code": "M-296",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2026-06-20"
         },
         {
@@ -7697,7 +7707,7 @@
       "exclusivities": [
         {
           "code": "M-232",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2026-08-23"
         },
         {
@@ -8513,7 +8523,7 @@
         },
         {
           "code": "M-306",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2027-06-21"
         },
         {
@@ -9125,7 +9135,7 @@
       "rld": true,
       "rs": true,
       "marketType": "RX",
-      "genericCount": 5,
+      "genericCount": 6,
       "earliestPatentExpiry": "2027-03-04",
       "latestPatentExpiry": "2028-01-31",
       "latestExclusivityExpiry": "2027-01-24",
@@ -9503,7 +9513,7 @@
       "rld": true,
       "rs": true,
       "marketType": "RX",
-      "genericCount": 9,
+      "genericCount": 10,
       "earliestPatentExpiry": "2026-01-08",
       "latestPatentExpiry": "2029-12-07",
       "latestExclusivityExpiry": "2027-03-06",
@@ -9736,7 +9746,7 @@
       "exclusivities": [
         {
           "code": "M-14",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2028-12-18"
         },
         {
@@ -10410,7 +10420,7 @@
       "exclusivities": [
         {
           "code": "M-187",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2028-02-28"
         },
         {
@@ -10438,7 +10448,7 @@
       "rld": true,
       "rs": true,
       "marketType": "RX",
-      "genericCount": 20,
+      "genericCount": 21,
       "earliestPatentExpiry": "2026-01-27",
       "latestPatentExpiry": "2026-07-27",
       "latestExclusivityExpiry": "2028-06-12",
@@ -11115,7 +11125,7 @@
       "rld": true,
       "rs": true,
       "marketType": "RX",
-      "genericCount": 12,
+      "genericCount": 11,
       "earliestPatentExpiry": "2029-05-14",
       "latestPatentExpiry": "2030-06-03",
       "latestExclusivityExpiry": "2027-09-01",
@@ -12484,7 +12494,7 @@
       "exclusivities": [
         {
           "code": "M-287",
-          "category": "PED",
+          "category": "OTHER",
           "expireDate": "2026-01-31"
         }
       ]
